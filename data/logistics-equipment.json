@@ -1,0 +1,411 @@
+[
+  {
+    "id": "transport-belt",
+    "nameFr": "Convoyeur",
+    "nameEn": "Transport belt",
+    "edition": "base",
+    "family": "belt",
+    "prototypeType": "transport-belt",
+    "speedTilesPerSecond": 1.875,
+    "throughputItemsPerSecond": 15,
+    "throughputItemsPerMinute": 900,
+    "lanes": 2,
+    "undergroundReachTiles": null,
+    "stackCapacityLevel1ItemsPerSecond": 15,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_belts/Physics",
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "fast-transport-belt",
+    "nameFr": "Convoyeur rapide",
+    "nameEn": "Fast transport belt",
+    "edition": "base",
+    "family": "belt",
+    "prototypeType": "transport-belt",
+    "speedTilesPerSecond": 3.75,
+    "throughputItemsPerSecond": 30,
+    "throughputItemsPerMinute": 1800,
+    "lanes": 2,
+    "undergroundReachTiles": null,
+    "stackCapacityLevel1ItemsPerSecond": 30,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "express-transport-belt",
+    "nameFr": "Convoyeur express",
+    "nameEn": "Express transport belt",
+    "edition": "base",
+    "family": "belt",
+    "prototypeType": "transport-belt",
+    "speedTilesPerSecond": 5.625,
+    "throughputItemsPerSecond": 45,
+    "throughputItemsPerMinute": 2700,
+    "lanes": 2,
+    "undergroundReachTiles": null,
+    "stackCapacityLevel1ItemsPerSecond": 45,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "turbo-transport-belt",
+    "nameFr": "Convoyeur turbo",
+    "nameEn": "Turbo transport belt",
+    "edition": "space-age",
+    "family": "belt",
+    "prototypeType": "transport-belt",
+    "speedTilesPerSecond": 7.5,
+    "throughputItemsPerSecond": 60,
+    "throughputItemsPerMinute": 3600,
+    "lanes": 2,
+    "undergroundReachTiles": null,
+    "stackCapacityLevel1ItemsPerSecond": 60,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "underground-belt",
+    "nameFr": "Convoyeur souterrain",
+    "nameEn": "Underground belt",
+    "edition": "base",
+    "family": "underground-belt",
+    "prototypeType": "underground-belt",
+    "tier": "basic",
+    "throughputItemsPerSecond": 15,
+    "maximumGapTiles": 4,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "fast-underground-belt",
+    "nameFr": "Convoyeur souterrain rapide",
+    "nameEn": "Fast underground belt",
+    "edition": "base",
+    "family": "underground-belt",
+    "prototypeType": "underground-belt",
+    "tier": "fast",
+    "throughputItemsPerSecond": 30,
+    "maximumGapTiles": 6,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "express-underground-belt",
+    "nameFr": "Convoyeur souterrain express",
+    "nameEn": "Express underground belt",
+    "edition": "base",
+    "family": "underground-belt",
+    "prototypeType": "underground-belt",
+    "tier": "express",
+    "throughputItemsPerSecond": 45,
+    "maximumGapTiles": 8,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "turbo-underground-belt",
+    "nameFr": "Convoyeur souterrain turbo",
+    "nameEn": "Turbo underground belt",
+    "edition": "space-age",
+    "family": "underground-belt",
+    "prototypeType": "underground-belt",
+    "tier": "turbo",
+    "throughputItemsPerSecond": 60,
+    "maximumGapTiles": 10,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "splitter",
+    "nameFr": "Répartiteur",
+    "nameEn": "Splitter",
+    "edition": "base",
+    "family": "splitter",
+    "prototypeType": "splitter",
+    "tier": "basic",
+    "throughputItemsPerSecond": 15,
+    "outputLanes": 2,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "fast-splitter",
+    "nameFr": "Répartiteur rapide",
+    "nameEn": "Fast splitter",
+    "edition": "base",
+    "family": "splitter",
+    "prototypeType": "splitter",
+    "tier": "fast",
+    "throughputItemsPerSecond": 30,
+    "outputLanes": 2,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "express-splitter",
+    "nameFr": "Répartiteur express",
+    "nameEn": "Express splitter",
+    "edition": "base",
+    "family": "splitter",
+    "prototypeType": "splitter",
+    "tier": "express",
+    "throughputItemsPerSecond": 45,
+    "outputLanes": 2,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "turbo-splitter",
+    "nameFr": "Répartiteur turbo",
+    "nameEn": "Turbo splitter",
+    "edition": "space-age",
+    "family": "splitter",
+    "prototypeType": "splitter",
+    "tier": "turbo",
+    "throughputItemsPerSecond": 60,
+    "outputLanes": 2,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Transport_network"
+    ]
+  },
+  {
+    "id": "burner-inserter",
+    "nameFr": "Bras thermique",
+    "nameEn": "Burner inserter",
+    "edition": "base",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.013,
+    "turnsPerSecond": 0.7895,
+    "fullTurnSeconds": 1.267,
+    "baseHandSize": 1,
+    "energySource": "burner",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Inserters"
+    ]
+  },
+  {
+    "id": "inserter",
+    "nameFr": "Bras mécanique",
+    "nameEn": "Inserter",
+    "edition": "base",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.014,
+    "turnsPerSecond": 0.857,
+    "fullTurnSeconds": 1.167,
+    "baseHandSize": 1,
+    "energySource": "electric",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Inserters",
+      "https://wiki.factorio.com/Inserter"
+    ]
+  },
+  {
+    "id": "long-handed-inserter",
+    "nameFr": "Bras long",
+    "nameEn": "Long-handed inserter",
+    "edition": "base",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.02,
+    "turnsPerSecond": 1.25,
+    "fullTurnSeconds": 0.8,
+    "baseHandSize": 1,
+    "energySource": "electric",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Inserters"
+    ]
+  },
+  {
+    "id": "fast-inserter",
+    "nameFr": "Bras rapide",
+    "nameEn": "Fast inserter",
+    "edition": "base",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.04,
+    "turnsPerSecond": 2.5,
+    "fullTurnSeconds": 0.4,
+    "baseHandSize": 1,
+    "energySource": "electric",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Inserters"
+    ]
+  },
+  {
+    "id": "bulk-inserter",
+    "nameFr": "Bras empileur",
+    "nameEn": "Bulk inserter",
+    "edition": "base",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.04,
+    "turnsPerSecond": 2.5,
+    "fullTurnSeconds": 0.4,
+    "baseHandSize": 1,
+    "energySource": "electric",
+    "notes": [
+      "La taille de prise dépend des bonus de capacité de bras débloqués."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Inserters"
+    ]
+  },
+  {
+    "id": "stack-inserter",
+    "nameFr": "Bras empileur",
+    "nameEn": "Stack inserter",
+    "edition": "space-age",
+    "family": "inserter",
+    "prototypeType": "inserter",
+    "rotationTurnsPerTick": 0.04,
+    "turnsPerSecond": 2.5,
+    "fullTurnSeconds": 0.4,
+    "baseHandSize": 1,
+    "energySource": "electric",
+    "notes": [
+      "Peut créer des piles sur les convoyeurs; taille de prise évolutive avec les bonus de capacité."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Stack_inserter",
+      "https://wiki.factorio.com/Inserters"
+    ]
+  },
+  {
+    "id": "pipe",
+    "nameFr": "Tuyau",
+    "nameEn": "Pipe",
+    "edition": "base",
+    "family": "fluid-pipe",
+    "prototypeType": "pipe",
+    "fluidThroughputPerSecond": null,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Fluid_system"
+    ]
+  },
+  {
+    "id": "pipe-to-ground",
+    "nameFr": "Tuyau souterrain",
+    "nameEn": "Pipe to ground",
+    "edition": "base",
+    "family": "fluid-pipe",
+    "prototypeType": "pipe-to-ground",
+    "fluidThroughputPerSecond": null,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Fluid_system"
+    ]
+  },
+  {
+    "id": "pump",
+    "nameFr": "Pompe",
+    "nameEn": "Pump",
+    "edition": "base",
+    "family": "fluid-pump",
+    "prototypeType": "pump",
+    "throughputFluidPerSecond": 1200,
+    "connectionSides": [
+      "front",
+      "back"
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Pump"
+    ]
+  },
+  {
+    "id": "storage-tank",
+    "nameFr": "Réservoir",
+    "nameEn": "Storage tank",
+    "edition": "base",
+    "family": "fluid-storage",
+    "prototypeType": "storage-tank",
+    "capacityFluid": 25000,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Storage_tank"
+    ]
+  },
+  {
+    "id": "locomotive",
+    "nameFr": "Locomotive",
+    "nameEn": "Locomotive",
+    "edition": "base",
+    "family": "rail-vehicle",
+    "prototypeType": "locomotive",
+    "fuelType": "burnable-fuel",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Locomotive"
+    ]
+  },
+  {
+    "id": "cargo-wagon",
+    "nameFr": "Wagon de marchandises",
+    "nameEn": "Cargo wagon",
+    "edition": "base",
+    "family": "rail-vehicle",
+    "prototypeType": "cargo-wagon",
+    "inventorySlots": 40,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Cargo_wagon"
+    ]
+  },
+  {
+    "id": "fluid-wagon",
+    "nameFr": "Wagon-citerne",
+    "nameEn": "Fluid wagon",
+    "edition": "base",
+    "family": "rail-vehicle",
+    "prototypeType": "fluid-wagon",
+    "capacityFluid": 50000,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Fluid_wagon"
+    ]
+  },
+  {
+    "id": "artillery-wagon",
+    "nameFr": "Wagon d'artillerie",
+    "nameEn": "Artillery wagon",
+    "edition": "base",
+    "family": "rail-vehicle",
+    "prototypeType": "artillery-wagon",
+    "capacityShells": 100,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Artillery_wagon"
+    ]
+  },
+  {
+    "id": "logistic-robot",
+    "nameFr": "Robot logistique",
+    "nameEn": "Logistic robot",
+    "edition": "base",
+    "family": "robot",
+    "prototypeType": "logistic-robot",
+    "baseSpeedTilesPerSecond": 1,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Logistic_robot"
+    ]
+  },
+  {
+    "id": "construction-robot",
+    "nameFr": "Robot de construction",
+    "nameEn": "Construction robot",
+    "edition": "base",
+    "family": "robot",
+    "prototypeType": "construction-robot",
+    "baseSpeedTilesPerSecond": 1,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Construction_robot"
+    ]
+  }
+]
