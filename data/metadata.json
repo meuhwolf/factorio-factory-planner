@@ -56,5 +56,17 @@
       "base": 216,
       "space-age": 443
     }
+  },
+  "validation": {
+    "missingIngredientOrProductReferences": 0,
+    "duplicateIds": {
+      "materials": 0,
+      "recipes": 0,
+      "machines": 0
+    },
+    "hiddenRecipes": 319,
+    "recipesWithSurfaceConditions": 36,
+    "parameterPlaceholderRecipes": 10,
+    "note": "Contrôles structurels réalisés à l'import. Les recettes paramétriques sont des entrées techniques sans ingrédients ni produits; elles ne doivent pas être traitées comme des recettes de fabrication ordinaires."
   }
 }
