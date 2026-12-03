@@ -1,0 +1,8 @@
+[
+  {"id":"nauvis","name":"Nauvis","status":"in-progress"},
+  {"id":"vulcanus","name":"Vulcanus","status":"planned"},
+  {"id":"fulgora","name":"Fulgora","status":"planned"},
+  {"id":"gleba","name":"Gleba","status":"planned"},
+  {"id":"aquilo","name":"Aquilo","status":"planned"},
+  {"id":"space-platform","name":"Plateforme spatiale","status":"planned"}
+]
