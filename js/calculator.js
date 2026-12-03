@@ -42,14 +42,18 @@ function renderProducts(filter=""){
  const list=items.filter(x=>(activeCategory==="all"||categoryOf(x)===activeCategory)&&(!q||x.nameFr.toLocaleLowerCase("fr").includes(q)||x.nameEn.toLocaleLowerCase("en").includes(q)||x.id.includes(q))).sort((a,b)=>a.nameFr.localeCompare(b.nameFr,"fr"));
  $("item-count").textContent=list.length+" objets";
  $("item-grid").innerHTML=list.length?list.map(x=>'<button type="button" class="item-card '+(selectedProductId===x.id?"selected":"")+'" data-item="'+esc(x.id)+'">'+(x.icon?'<img src="'+esc(x.icon)+'" alt="" loading="lazy" onerror="this.classList.add(\'icon-missing\');this.removeAttribute(\'src\')">':'<span class="item-icon-fallback">?</span>')+'<span class="item-name">'+esc(x.nameFr)+'</span></button>').join(""):'<p class="muted">Aucun élément dans cette catégorie.</p>';
- $("item-grid").querySelectorAll("[data-item]").forEach(b=>b.addEventListener("click",()=>{selectedProductId=b.dataset.item;const found=getProductRecipes();selectedRecipeId=found[0]?.id||"";showRecipes=false;renderProducts($("product-search").value);renderSelected();renderRecipePicker();}));
+ $("item-grid").querySelectorAll("[data-item]").forEach(b=>b.addEventListener("click",()=>{selectedProductId=b.dataset.item;selectedRecipeId="";showRecipes=true;renderProducts($("product-search").value);renderSelected();renderRecipePicker();}));
 }
-function getProductRecipes(){return recipes.filter(r=>!r.isParameter&&!r.hidden&&r.products?.some(p=>p.id===selectedProductId)).sort((a,b)=>(a.enabled===b.enabled?0:a.enabled?-1:1)||a.nameFr.localeCompare(b.nameFr,"fr"));}
+function recipeAvailableOnNauvis(r){
+ const properties={pressure:1000,gravity:10};
+ return (r.surfaceConditions||[]).every(condition=>properties[condition.property]!==undefined&&properties[condition.property]>=condition.min&&properties[condition.property]<=condition.max);
+}
+function getProductRecipes(){return recipes.filter(r=>!r.isParameter&&!r.hidden&&recipeAvailableOnNauvis(r)&&r.products?.some(p=>p.id===selectedProductId)).sort((a,b)=>a.nameFr.localeCompare(b.nameFr,"fr"));}
 function renderSelected(){
  const x=items.find(i=>i.id===selectedProductId);if(!x){$("selected-product").innerHTML="";return;}
  const recipe=recipes.find(r=>r.id===selectedRecipeId);
  $("selected-product").innerHTML='<div class="selected-product-card">'+(x.icon?'<img src="'+esc(x.icon)+'" alt="">':'')+'<div><small>PRODUIT SÉLECTIONNÉ</small><strong>'+esc(x.nameFr)+'</strong><span>'+(x.type==="fluid"?"Fluide":categoryLabel(categoryOf(x)))+'</span></div><button type="button" class="change-selection" id="clear-selection">Changer de produit</button></div>'+
- (recipe?'<div class="selected-recipe-card"><div><small>RECETTE CHOISIE</small><strong>'+esc(recipe.nameFr||recipe.nameEn||recipe.id)+'</strong><span>'+esc(recipe.category)+' · '+recipe.time+' s</span></div><button type="button" class="change-recipe" id="change-recipe">Changer de recette</button></div>':'<p class="muted">Aucune recette standard trouvée pour cet élément.</p>');
+ (recipe?'<div class="selected-recipe-card"><div><small>RECETTE CHOISIE</small><strong>'+esc(recipe.nameFr||recipe.nameEn||recipe.id)+'</strong><span>'+esc(recipe.category)+' · '+recipe.time+' s</span></div><button type="button" class="change-recipe" id="change-recipe">Changer de recette</button></div>':'<p class="muted">Choisis une recette pour ce produit sur Nauvis.</p>');
  $("clear-selection").addEventListener("click",()=>{selectedProductId="";selectedRecipeId="";renderProducts($("product-search").value);renderSelected();renderRecipePicker();});
  const btn=$("change-recipe");if(btn)btn.addEventListener("click",()=>{showRecipes=!showRecipes;renderRecipePicker();});
 }
