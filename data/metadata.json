@@ -1,9 +1,34 @@
 {
   "project": "Factorio Factory Planner",
   "game": "Factorio",
-  "game_version": "2.0",
-  "expansions": ["Space Age"],
-  "initial_planet": "nauvis",
-  "data_status": "prototype",
-  "note": "Le catalogue complet doit être extrait et vérifié avant d'être considéré comme complet."
+  "game_version": "2.0.77",
+  "expansion": "Space Age",
+  "active_planet": "nauvis",
+  "catalogue": "Nauvis / recettes de l'édition de base",
+  "source": {
+    "url": "https://raw.githubusercontent.com/0sdknum/factorio-live-planner/main/internal/entities/factorio-recipe/config/catalog-2.0.77.json",
+    "distribution": "official-headless",
+    "mods": [
+      "base",
+      "elevated-rails",
+      "quality",
+      "space-age"
+    ]
+  },
+  "note": "Données de prototypes 2.0.77 filtrées sur les recettes de l'édition base. Les recettes non débloquées restent présentes et sont signalées comme verrouillées. Vérification en jeu à poursuivre.",
+  "rawMaterialIds": [
+    "calcite",
+    "coal",
+    "copper-ore",
+    "crude-oil",
+    "heavy-oil",
+    "iron-ore",
+    "raw-fish",
+    "spoilage",
+    "stone",
+    "sulfuric-acid",
+    "uranium-ore",
+    "water",
+    "wood"
+  ]
 }
