@@ -59,3 +59,25 @@
 .recipe-options{display:grid;gap:7px}.recipe-option{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);border-radius:8px;background:#151c21;color:var(--text);padding:10px}
 .recipe-option.selected{border-color:var(--orange);background:#33271c}.recipe-option span:first-child{display:flex;flex-direction:column;gap:3px}.recipe-option small{font-size:10px;color:var(--muted)}.recipe-option>span:last-child{font-size:11px;color:var(--orange)}
 @media(max-width:600px){.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.main-tab{grid-template-columns:1fr;gap:3px;min-height:86px}.main-tab .step{border:0;padding:0;font-size:11px}.main-tab .tab-icon{font-size:22px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.item-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.item-card{min-height:105px}.selected-product-card,.selected-recipe-card{flex-wrap:wrap}}
+
+/* Sélecteur de machines compatibles */
+.machine-context{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.machine-context>div{display:flex;flex-direction:column;gap:4px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#151c21;min-width:0}
+.machine-context small{font-size:9px;letter-spacing:1px;color:var(--orange)}
+.machine-context strong{font-size:13px;overflow-wrap:anywhere}
+.machine-context span{font-size:10px;color:var(--muted)}
+.machine-heading{display:flex;justify-content:space-between;align-items:center;margin:14px 0 10px}
+.machine-heading span{font-size:11px;color:var(--muted)}
+.machine-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.machine-card{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;min-height:160px;padding:12px 7px;border:1px solid var(--line);border-radius:9px;background:#151c21;color:var(--text);text-align:center}
+.machine-card.selected{border-color:var(--orange);background:#33271c;box-shadow:inset 0 0 0 1px #a76c36}
+.machine-card img{width:58px;height:58px;object-fit:contain;image-rendering:pixelated}
+.machine-card strong{font-size:12px;line-height:1.25}
+.machine-speed{font-size:12px;color:#f0b575;font-weight:700}
+.machine-meta{font-size:10px;color:var(--muted);line-height:1.3}
+.machine-edition{font-size:9px;color:var(--orange);letter-spacing:1px}
+.machine-confirm{display:flex;align-items:center;gap:10px;margin-top:14px;padding:12px;border:1px solid #80572f;border-radius:8px;background:#2c241c}
+.machine-confirm span{font-size:11px;color:var(--muted)}
+.machine-confirm strong{font-size:13px;flex:1}
+.machine-confirm button{border:1px solid #80572f;background:#1b2228;color:#f0b575;border-radius:6px;padding:8px;font-size:11px}
+@media(max-width:600px){.machine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.machine-card{min-height:150px}.machine-context{grid-template-columns:1fr}}
