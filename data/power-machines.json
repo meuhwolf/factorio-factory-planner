@@ -1,0 +1,307 @@
+[
+  {
+    "id": "boiler",
+    "nameFr": "Chaudière",
+    "nameEn": "Boiler",
+    "edition": "base",
+    "role": "fuel-to-steam",
+    "prototypeType": "boiler",
+    "footprint": {
+      "width": 2,
+      "height": 3
+    },
+    "fuelEnergyInputMW": 1.8,
+    "fluidInputs": [
+      {
+        "id": "water",
+        "ratePerSecond": 6
+      }
+    ],
+    "fluidOutputs": [
+      {
+        "id": "steam",
+        "ratePerSecond": 60,
+        "temperatureC": 165
+      }
+    ],
+    "heatOutputMW": 1.8,
+    "energySource": "burner",
+    "pollutionPerMinute": 30,
+    "notes": [
+      "Convertit 1 unité d'eau en 10 unités de vapeur à 165 °C.",
+      "La consommation de carburant dépend de la production de vapeur demandée."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Boiler",
+      "https://wiki.factorio.com/Power_production"
+    ]
+  },
+  {
+    "id": "steam-engine",
+    "nameFr": "Machine à vapeur",
+    "nameEn": "Steam engine",
+    "edition": "base",
+    "role": "steam-generator",
+    "prototypeType": "generator",
+    "footprint": {
+      "width": 3,
+      "height": 5
+    },
+    "electricOutputMW": 0.9,
+    "fluidInputs": [
+      {
+        "id": "steam",
+        "ratePerSecond": 30,
+        "temperatureC": 165
+      }
+    ],
+    "maxTemperatureC": 165,
+    "energySource": "fluid",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Steam_engine"
+    ]
+  },
+  {
+    "id": "solar-panel",
+    "nameFr": "Panneau solaire",
+    "nameEn": "Solar panel",
+    "edition": "base",
+    "role": "solar-generator",
+    "prototypeType": "solar-panel",
+    "footprint": {
+      "width": 3,
+      "height": 3
+    },
+    "peakOutputMW": 0.06,
+    "averageOutputMWOnNauvis": 0.042,
+    "energySource": "solar",
+    "pollutionPerMinute": 0,
+    "notes": [
+      "60 kW en plein jour; moyenne de 42 kW sur un cycle complet de Nauvis.",
+      "La puissance varie selon la planète, la position dans le cycle jour/nuit et la qualité."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Solar_panel"
+    ]
+  },
+  {
+    "id": "accumulator",
+    "nameFr": "Accumulateur",
+    "nameEn": "Accumulator",
+    "edition": "base",
+    "role": "electric-storage",
+    "prototypeType": "accumulator",
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "capacityMJ": 5,
+    "maxChargeMW": 0.3,
+    "maxDischargeMW": 0.3,
+    "energySource": "electric-storage",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Accumulator"
+    ]
+  },
+  {
+    "id": "nuclear-reactor",
+    "nameFr": "Réacteur nucléaire",
+    "nameEn": "Nuclear reactor",
+    "edition": "base",
+    "role": "heat-generator",
+    "prototypeType": "reactor",
+    "footprint": {
+      "width": 5,
+      "height": 5
+    },
+    "heatOutputMW": 40,
+    "fuelItemId": "uranium-fuel-cell",
+    "energyPerFuelCellGJ": 8,
+    "maximumTemperatureC": 1000,
+    "neighborBonusPercentPerAdjacent": 100,
+    "energySource": "burner",
+    "notes": [
+      "Produit 40 MW de chaleur sans bonus de voisinage.",
+      "Chaque réacteur adjacent actif ajoute un bonus de 100 % à la production de chaleur."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Nuclear_power",
+      "https://wiki.factorio.com/Power_production"
+    ]
+  },
+  {
+    "id": "heat-exchanger",
+    "nameFr": "Échangeur de chaleur",
+    "nameEn": "Heat exchanger",
+    "edition": "base",
+    "role": "heat-to-steam",
+    "prototypeType": "boiler",
+    "footprint": {
+      "width": 2,
+      "height": 3
+    },
+    "heatInputMW": 10,
+    "fluidInputs": [
+      {
+        "id": "water",
+        "ratePerSecond": 10.3
+      }
+    ],
+    "fluidOutputs": [
+      {
+        "id": "steam",
+        "ratePerSecond": 103,
+        "temperatureC": 500
+      }
+    ],
+    "maximumTemperatureC": 1000,
+    "energySource": "heat",
+    "sourceUrls": [
+      "https://wiki.factorio.com/Heat_exchanger"
+    ]
+  },
+  {
+    "id": "steam-turbine",
+    "nameFr": "Turbine à vapeur",
+    "nameEn": "Steam turbine",
+    "edition": "base",
+    "role": "steam-generator",
+    "prototypeType": "generator",
+    "footprint": {
+      "width": 3,
+      "height": 5
+    },
+    "electricOutputMW": 5.82,
+    "fluidInputs": [
+      {
+        "id": "steam",
+        "ratePerSecond": 60,
+        "temperatureC": 500
+      }
+    ],
+    "maxTemperatureC": 500,
+    "energySource": "fluid",
+    "notes": [
+      "À vapeur de 165 °C, elle produit 1,8 MW pour 60 vapeur/s; la puissance dépend de la température réelle de la vapeur."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Steam_turbine"
+    ]
+  },
+  {
+    "id": "heat-pipe",
+    "nameFr": "Tuyau de chaleur",
+    "nameEn": "Heat pipe",
+    "edition": "base",
+    "role": "heat-transfer",
+    "prototypeType": "heat-pipe",
+    "footprint": {
+      "width": 1,
+      "height": 1
+    },
+    "heatCapacityMJPerC": 1,
+    "temperatureRangeC": {
+      "min": 500,
+      "max": 1000
+    },
+    "energySource": "heat-transfer",
+    "notes": [
+      "Transporte la chaleur entre réacteurs et échangeurs; ce n'est pas un générateur."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Electric_system",
+      "https://wiki.factorio.com/Nuclear_power"
+    ]
+  },
+  {
+    "id": "heating-tower",
+    "nameFr": "Tour de chauffage",
+    "nameEn": "Heating tower",
+    "edition": "space-age",
+    "role": "fuel-to-heat",
+    "prototypeType": "reactor",
+    "footprint": {
+      "width": 3,
+      "height": 3
+    },
+    "fuelInputMW": 16,
+    "heatOutputMW": 40,
+    "efficiencyPercent": 250,
+    "maximumTemperatureC": 1000,
+    "pollutionPerMinute": 100,
+    "energySource": "burner",
+    "notes": [
+      "Brûle les carburants à 250 % de leur valeur énergétique pour produire de la chaleur.",
+      "La chaleur peut alimenter des échangeurs de chaleur; pas de bonus de voisinage."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Heating_tower",
+      "https://wiki.factorio.com/Power_production"
+    ]
+  },
+  {
+    "id": "fusion-reactor",
+    "nameFr": "Réacteur à fusion",
+    "nameEn": "Fusion reactor",
+    "edition": "space-age",
+    "role": "fusion-plasma-generator",
+    "prototypeType": "fusion-reactor",
+    "footprint": {
+      "width": 6,
+      "height": 6
+    },
+    "electricDrainMW": 10,
+    "plasmaOutputMW": 100,
+    "fluidInputs": [
+      {
+        "id": "fluoroketone",
+        "temperature": "cold",
+        "ratePerSecond": 4
+      }
+    ],
+    "fuelItemId": "fusion-power-cell",
+    "maxFuelCellDurationSeconds": 400,
+    "neighborBonusPercentPerAdjacent": 100,
+    "energySource": "fusion",
+    "notes": [
+      "Produit du plasma à partir de cellules de fusion, de fluorocétone froide et d'électricité.",
+      "La cellule de fusion est consommée selon la demande; le réacteur nécessite 10 MW pour démarrer."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Fusion_reactor"
+    ]
+  },
+  {
+    "id": "fusion-generator",
+    "nameFr": "Générateur à fusion",
+    "nameEn": "Fusion generator",
+    "edition": "space-age",
+    "role": "plasma-to-electricity",
+    "prototypeType": "fusion-generator",
+    "footprint": {
+      "width": 3,
+      "height": 5
+    },
+    "electricOutputMW": 50,
+    "fluidInputs": [
+      {
+        "id": "plasma",
+        "ratePerSecond": 2
+      }
+    ],
+    "fluidOutputs": [
+      {
+        "id": "fluoroketone",
+        "temperature": "hot",
+        "ratePerSecond": 2
+      }
+    ],
+    "energySource": "fusion",
+    "notes": [
+      "Puissance maximale de 50 MW à plasma de 1 million °C; le débit de plasma dépend de sa température."
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Fusion_generator"
+    ]
+  }
+]
