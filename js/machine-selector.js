@@ -39,6 +39,7 @@ function renderMachineChoices(){
   if(clear)clear.addEventListener('click',()=>{selectedMachineId='';renderMachineChoices();});
 }
 document.addEventListener('click',event=>{
+  if(event.target.closest('[data-item],[data-recipe]'))selectedMachineId='';
   if(event.target.closest('[data-item],[data-recipe],#change-recipe,#clear-selection')){
     setTimeout(renderMachineChoices,0);
   }
