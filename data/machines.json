@@ -18,7 +18,14 @@
     "width": 3,
     "height": 3,
     "itemId": "assembling-machine-1",
-    "icon": "assets/factorio/generated-icons/assembling-machine-1.png"
+    "icon": "assets/factorio/generated-icons/assembling-machine-1.png",
+    "energyConsumptionW": 75000,
+    "energyDrainW": 2500,
+    "pollutionPerMinute": 4,
+    "energySource": "electric",
+    "moduleEffectsAllowed": false,
+    "beaconEffectsAllowed": false,
+    "fluidCraftingAllowed": false
   },
   {
     "id": "assembling-machine-2",
@@ -47,7 +54,14 @@
     "width": 3,
     "height": 3,
     "itemId": "assembling-machine-2",
-    "icon": "assets/factorio/generated-icons/assembling-machine-2.png"
+    "icon": "assets/factorio/generated-icons/assembling-machine-2.png",
+    "energyConsumptionW": 150000,
+    "energyDrainW": 5000,
+    "pollutionPerMinute": 3,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "fluidCraftingAllowed": true
   },
   {
     "id": "assembling-machine-3",
@@ -76,7 +90,14 @@
     "width": 3,
     "height": 3,
     "itemId": "assembling-machine-3",
-    "icon": "assets/factorio/generated-icons/assembling-machine-3.png"
+    "icon": "assets/factorio/generated-icons/assembling-machine-3.png",
+    "energyConsumptionW": 375000,
+    "energyDrainW": 12500,
+    "pollutionPerMinute": 2,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "fluidCraftingAllowed": true
   },
   {
     "id": "biochamber",
@@ -96,7 +117,19 @@
     "width": 3,
     "height": 3,
     "itemId": "biochamber",
-    "icon": "assets/factorio/generated-icons/biochamber.png"
+    "icon": "assets/factorio/generated-icons/biochamber.png",
+    "energyConsumptionW": 500000,
+    "pollutionPerMinute": -1,
+    "energySource": "nutrients",
+    "nutrientEnergyJ": 2000000,
+    "nutrientConsumptionPerSecond": 0.25,
+    "baseProductivityBonus": 0.5,
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "notes": [
+      "N'utilise pas l'électricité du réseau : les nutriments servent de carburant.",
+      "Un nutriment fournit 2 MJ, soit 4 secondes à 500 kW."
+    ]
   },
   {
     "id": "captive-biter-spawner",
@@ -113,7 +146,23 @@
     "width": 5,
     "height": 5,
     "itemId": "captive-biter-spawner",
-    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png"
+    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png",
+    "energyConsumptionW": 100000,
+    "pollutionPerMinute": -1,
+    "energySource": "bioflux",
+    "moduleEffectsAllowed": false,
+    "beaconEffectsAllowed": false,
+    "recipeSelectionRequired": false,
+    "productionPerSecond": {
+      "itemId": "biter-egg",
+      "amount": 0.5
+    },
+    "fuelItemId": "bioflux",
+    "fuelConsumptionPerSecond": 0.016666666666666666,
+    "notes": [
+      "Consomme du bioflux comme nourriture; cesse de produire et perd de la vie si affamé.",
+      "Ne reçoit ni modules ni effets de diffuseur."
+    ]
   },
   {
     "id": "centrifuge",
@@ -130,7 +179,13 @@
     "width": 3,
     "height": 3,
     "itemId": "centrifuge",
-    "icon": "assets/factorio/generated-icons/centrifuge.png"
+    "icon": "assets/factorio/generated-icons/centrifuge.png",
+    "energyConsumptionW": 350000,
+    "energyDrainW": 11667,
+    "pollutionPerMinute": 4,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "chemical-plant",
@@ -149,7 +204,13 @@
     "width": 3,
     "height": 3,
     "itemId": "chemical-plant",
-    "icon": "assets/factorio/generated-icons/chemical-plant.png"
+    "icon": "assets/factorio/generated-icons/chemical-plant.png",
+    "energyConsumptionW": 210000,
+    "energyDrainW": 7000,
+    "pollutionPerMinute": 4,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "crusher",
@@ -166,7 +227,19 @@
     "width": 2,
     "height": 3,
     "itemId": "crusher",
-    "icon": "assets/factorio/generated-icons/crusher.png"
+    "icon": "assets/factorio/generated-icons/crusher.png",
+    "energyConsumptionW": 540000,
+    "energyDrainW": 18000,
+    "pollutionPerMinute": 1,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "placementCondition": {
+      "gravity": 0
+    },
+    "notes": [
+      "Destiné aux plateformes spatiales; les recettes de concassage dépendent des fragments d'astéroïdes."
+    ]
   },
   {
     "id": "cryogenic-plant",
@@ -185,7 +258,14 @@
     "width": 5,
     "height": 5,
     "itemId": "cryogenic-plant",
-    "icon": "assets/factorio/generated-icons/cryogenic-plant.png"
+    "icon": "assets/factorio/generated-icons/cryogenic-plant.png",
+    "energyConsumptionW": 1500000,
+    "energyDrainW": 50000,
+    "pollutionPerMinute": 6,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "baseProductivityBonus": 0
   },
   {
     "id": "electromagnetic-plant",
@@ -205,7 +285,14 @@
     "width": 4,
     "height": 4,
     "itemId": "electromagnetic-plant",
-    "icon": "assets/factorio/generated-icons/electromagnetic-plant.png"
+    "icon": "assets/factorio/generated-icons/electromagnetic-plant.png",
+    "energyConsumptionW": 2000000,
+    "energyDrainW": 66667,
+    "pollutionPerMinute": 4,
+    "energySource": "electric",
+    "baseProductivityBonus": 0.5,
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "foundry",
@@ -225,7 +312,14 @@
     "width": 5,
     "height": 5,
     "itemId": "foundry",
-    "icon": "assets/factorio/generated-icons/foundry.png"
+    "icon": "assets/factorio/generated-icons/foundry.png",
+    "energyConsumptionW": 2500000,
+    "energyDrainW": 83333,
+    "pollutionPerMinute": 6,
+    "energySource": "electric",
+    "baseProductivityBonus": 0.5,
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "oil-refinery",
@@ -242,7 +336,13 @@
     "width": 5,
     "height": 5,
     "itemId": "oil-refinery",
-    "icon": "assets/factorio/generated-icons/oil-refinery.png"
+    "icon": "assets/factorio/generated-icons/oil-refinery.png",
+    "energyConsumptionW": 420000,
+    "energyDrainW": 14000,
+    "pollutionPerMinute": 6,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "electric-furnace",
@@ -259,7 +359,13 @@
     "width": 3,
     "height": 3,
     "itemId": "electric-furnace",
-    "icon": "assets/factorio/generated-icons/electric-furnace.png"
+    "icon": "assets/factorio/generated-icons/electric-furnace.png",
+    "energyConsumptionW": 180000,
+    "energyDrainW": 6000,
+    "pollutionPerMinute": 1,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true
   },
   {
     "id": "recycler",
@@ -277,7 +383,16 @@
     "width": 2,
     "height": 4,
     "itemId": "recycler",
-    "icon": "assets/factorio/generated-icons/recycler.png"
+    "icon": "assets/factorio/generated-icons/recycler.png",
+    "energyConsumptionW": 186000,
+    "energyDrainW": 6000,
+    "pollutionPerMinute": 2,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "notes": [
+      "Recycle la plupart des objets en restituant une partie des ingrédients; perte nominale de 75%."
+    ]
   },
   {
     "id": "steel-furnace",
@@ -294,7 +409,12 @@
     "width": 2,
     "height": 2,
     "itemId": "steel-furnace",
-    "icon": "assets/factorio/generated-icons/steel-furnace.png"
+    "icon": "assets/factorio/generated-icons/steel-furnace.png",
+    "energyConsumptionW": 90000,
+    "pollutionPerMinute": 4,
+    "energySource": "burner",
+    "moduleEffectsAllowed": false,
+    "beaconEffectsAllowed": false
   },
   {
     "id": "stone-furnace",
@@ -311,7 +431,12 @@
     "width": 2,
     "height": 2,
     "itemId": "stone-furnace",
-    "icon": "assets/factorio/generated-icons/stone-furnace.png"
+    "icon": "assets/factorio/generated-icons/stone-furnace.png",
+    "energyConsumptionW": 90000,
+    "pollutionPerMinute": 2,
+    "energySource": "burner",
+    "moduleEffectsAllowed": false,
+    "beaconEffectsAllowed": false
   },
   {
     "id": "rocket-silo",
@@ -328,6 +453,15 @@
     "width": 9,
     "height": 9,
     "itemId": "rocket-silo",
-    "icon": "assets/factorio/generated-icons/rocket-silo.png"
+    "icon": "assets/factorio/generated-icons/rocket-silo.png",
+    "energyConsumptionW": null,
+    "energyDrainW": null,
+    "pollutionPerMinute": null,
+    "energySource": "electric",
+    "moduleEffectsAllowed": true,
+    "beaconEffectsAllowed": true,
+    "notes": [
+      "Le silo utilise un cycle de construction de fusée et des composants dédiés; ne pas assimiler son débit à une recette standard sans tenir compte des lancements."
+    ]
   }
 ]
