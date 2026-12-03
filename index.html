@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b20">
+  <title>Factorio Factory Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">⚙</span><div><strong>FACTORIO</strong><small>FACTORY PLANNER <i>V0.1</i></small></div></div>
+    <div class="planet-pill"><span class="status-dot"></span> NAUVIS <span class="muted">/ 2.0 + SPACE AGE</span></div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow">CENTRE DE PRODUCTION · NAUVIS</div>
+      <h1>Planificateur <em>de production</em></h1>
+      <p>Construis ta chaîne, règle ton objectif et visualise les besoins de production.</p>
+    </section>
+    <section class="panel target-panel">
+      <div class="panel-heading"><div><span class="step">01</span><h2>Objectif de production</h2></div><span class="tag">CALCUL EN DIRECT</span></div>
+      <div class="target-grid">
+        <label>Produit<select id="product-select"><option value="">Chargement des données…</option></select></label>
+        <label>Quantité souhaitée<div class="rate-input"><input id="target-rate" type="number" min="0.1" step="0.1" value="60"><span>/ min</span></div></label>
+      </div>
+      <div class="actions"><button id="calculate-btn" class="primary">Calculer la production <span>→</span></button><span id="data-status" class="muted">Connexion aux données…</span></div>
+    </section>
+    <section class="results" id="results" aria-live="polite">
+      <div class="empty-state"><div class="empty-icon">⌁</div><h2>En attente d'un objectif</h2><p>Choisis un produit pour afficher les matières premières et les machines nécessaires.</p></div>
+    </section>
+    <section class="panel data-panel">
+      <div class="panel-heading"><div><span class="step">02</span><h2>Base de données Nauvis</h2></div><span class="tag tag-warn">EN CONSTRUCTION</span></div>
+      <p class="muted">Le calculateur utilise uniquement les fichiers JSON de ce dépôt. Les données non encore vérifiées ne sont pas proposées comme recettes disponibles.</p>
+      <div class="data-meta"><span>Version du jeu <b>2.0 + Space Age</b></span><span>Planète active <b>Nauvis</b></span><span>Catalogue <b id="recipe-count">—</b></span></div>
+    </section>
+    <footer>MEUHWOLF · FACTORIO FACTORY PLANNER <span>CONSTRUIT PAS À PAS</span></footer>
+  </main>
+  <script src="js/calculator.js"></script>
+</body>
+</html>
