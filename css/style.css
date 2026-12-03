@@ -33,3 +33,29 @@
 .selection-hint{margin-top:16px;padding:12px;border-left:2px solid var(--orange);background:#171e23;color:var(--muted);font-size:12px}
 .tab-panel{display:none}.tab-panel.active{display:block}
 @media(max-width:650px){.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.main-tab{font-size:10px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.item-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-height:460px}}
+
+/* Navigation par onglets et catalogue organisé */
+.main-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0 22px}
+.main-tab{min-height:76px;display:grid;grid-template-columns:52px 25px 1fr;align-items:center;justify-items:center;gap:7px;padding:9px 7px;text-align:center;border:1px solid var(--line);border-radius:10px;background:#1a2228;color:var(--muted);font:inherit;font-size:12px}
+.main-tab .step{font-size:15px;padding:9px 7px}.main-tab.active{border-color:var(--orange);background:#33271c;color:#ffe0bd}
+.tab-panel{display:none}.tab-panel.active{display:block}
+.category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.category-card{min-height:88px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid var(--line);border-radius:9px;background:#151c21;color:var(--muted);padding:9px 5px;text-align:center;font-size:12px}
+.category-card.active{border-color:var(--orange);background:#33271c;color:#ffe0bd}
+.category-icon{font-size:23px}.category-card small{font-size:10px;color:var(--muted)}
+.item-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-height:570px;overflow:auto;padding:2px}
+.item-card{min-width:0;min-height:114px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border:1px solid #35414a;border-radius:9px;background:#151c21;color:var(--text);padding:9px 5px;text-align:center}
+.item-card.selected{border-color:var(--orange);background:#33271c}
+.item-card img{width:48px;height:48px;object-fit:contain;image-rendering:pixelated}.item-card img.icon-missing{display:none}
+.item-name{font-size:11px;line-height:1.25;overflow-wrap:anywhere}
+.selected-product-card,.selected-recipe-card{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px;border:1px solid #80572f;border-radius:9px;background:#2c241c}
+.selected-product-card img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated}
+.selected-product-card>div,.selected-recipe-card>div{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.selected-product-card small,.selected-recipe-card small{font-size:9px;letter-spacing:1px;color:var(--orange)}
+.selected-product-card strong,.selected-recipe-card strong{font-size:13px}
+.selected-product-card span,.selected-recipe-card span{font-size:10px;color:var(--muted)}
+.change-selection,.change-recipe{border:1px solid #80572f;background:#1b2228;color:#f0b575;border-radius:6px;padding:8px;font-size:10px;flex-shrink:0}
+.recipe-picker{margin-top:12px}.recipe-picker-head{display:flex;justify-content:space-between;margin-bottom:8px}.recipe-picker-head span{font-size:11px;color:var(--muted)}
+.recipe-options{display:grid;gap:7px}.recipe-option{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);border-radius:8px;background:#151c21;color:var(--text);padding:10px}
+.recipe-option.selected{border-color:var(--orange);background:#33271c}.recipe-option span:first-child{display:flex;flex-direction:column;gap:3px}.recipe-option small{font-size:10px;color:var(--muted)}.recipe-option>span:last-child{font-size:11px;color:var(--orange)}
+@media(max-width:600px){.main-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.main-tab{grid-template-columns:1fr;gap:3px;min-height:86px}.main-tab .step{border:0;padding:0;font-size:11px}.main-tab .tab-icon{font-size:22px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.item-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.item-card{min-height:105px}.selected-product-card,.selected-recipe-card{flex-wrap:wrap}}
