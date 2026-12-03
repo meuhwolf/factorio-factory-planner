@@ -48,12 +48,12 @@ function recipeAvailableOnNauvis(r){
  const properties={pressure:1000,gravity:10};
  return (r.surfaceConditions||[]).every(condition=>properties[condition.property]!==undefined&&properties[condition.property]>=condition.min&&properties[condition.property]<=condition.max);
 }
-function getProductRecipes(){return recipes.filter(r=>!r.isParameter&&!r.hidden&&recipeAvailableOnNauvis(r)&&r.products?.some(p=>p.id===selectedProductId)).sort((a,b)=>a.nameFr.localeCompare(b.nameFr,"fr"));}
+function getProductRecipes(){return recipes.filter(r=>!r.isParameter&&!r.hidden&&r.products?.some(p=>p.id===selectedProductId)&&recipeAvailableOnNauvis(r)).sort((a,b)=>String(a.nameFr||a.nameEn||a.id).localeCompare(String(b.nameFr||b.nameEn||b.id),"fr"));}
 function renderSelected(){
  const x=items.find(i=>i.id===selectedProductId);if(!x){$("selected-product").innerHTML="";return;}
  const recipe=recipes.find(r=>r.id===selectedRecipeId);
  $("selected-product").innerHTML='<div class="selected-product-card">'+(x.icon?'<img src="'+esc(x.icon)+'" alt="">':'')+'<div><small>PRODUIT SÉLECTIONNÉ</small><strong>'+esc(x.nameFr)+'</strong><span>'+(x.type==="fluid"?"Fluide":categoryLabel(categoryOf(x)))+'</span></div><button type="button" class="change-selection" id="clear-selection">Changer de produit</button></div>'+
- (recipe?'<div class="selected-recipe-card"><div><small>RECETTE CHOISIE</small><strong>'+esc(recipe.nameFr||recipe.nameEn||recipe.id)+'</strong><span>'+esc(recipe.category)+' · '+recipe.time+' s</span></div><button type="button" class="change-recipe" id="change-recipe">Changer de recette</button></div>':'<p class="muted">Choisis une recette pour ce produit sur Nauvis.</p>');
+ '<div class="target-rate-control" id="target-rate-control"><label for="target-rate-input">Quantité souhaitée</label><div class="target-rate-row"><input id="target-rate-input" type="number" min="0.01" step="1" value="60"><span>objets / minute</span></div></div>'+(recipe?'<div class="selected-recipe-card"><div><small>RECETTE CHOISIE</small><strong>'+esc(recipe.nameFr||recipe.nameEn||recipe.id)+'</strong><span>'+esc(recipe.category)+' · '+recipe.time+' s</span></div><button type="button" class="change-recipe" id="change-recipe">Changer de recette</button></div>':'<p class="muted">Choisis une recette pour ce produit sur Nauvis.</p>');
  $("clear-selection").addEventListener("click",()=>{selectedProductId="";selectedRecipeId="";renderProducts($("product-search").value);renderSelected();renderRecipePicker();});
  const btn=$("change-recipe");if(btn)btn.addEventListener("click",()=>{showRecipes=!showRecipes;renderRecipePicker();});
 }
@@ -62,7 +62,7 @@ function renderRecipePicker(){
  const box=$("recipe-picker"),list=getProductRecipes();
  if(!selectedProductId||!showRecipes){box.innerHTML="";return;}
  box.innerHTML='<div class="recipe-picker-head"><strong>Choisir une recette</strong><span>'+list.length+' disponibles</span></div><div class="recipe-options">'+(list.length?list.map(r=>'<button type="button" class="recipe-option '+(r.id===selectedRecipeId?"selected":"")+'" data-recipe="'+esc(r.id)+'"><span><b>'+esc(r.nameFr||r.nameEn||r.id)+'</b><small>'+esc(r.category)+' · '+r.time+' s'+(r.edition==="space-age"?" · Space Age":"")+'</small></span><span>'+(r.id===selectedRecipeId?"✓":"Choisir")+'</span></button>').join(""):'<p class="muted">Aucune recette disponible.</p>')+'</div>';
- box.querySelectorAll("[data-recipe]").forEach(b=>b.addEventListener("click",()=>{selectedRecipeId=b.dataset.recipe;showRecipes=false;renderSelected();renderRecipePicker();}));
+ box.querySelectorAll("[data-recipe]").forEach(b=>b.addEventListener("click",()=>{selectedRecipeId=b.dataset.recipe;showRecipes=false;renderSelected();renderRecipePicker();}));\n const rateInput=$("target-rate-input");if(rateInput)rateInput.addEventListener("input",e=>{const value=Number(e.target.value);if(value>0&&Number.isFinite(value)&&typeof chainQuantityPerMinute!=="undefined"){chainQuantityPerMinute=value;if(typeof renderProductionChain==="function")renderProductionChain();}});
 }
 function wireTabs(){
  document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".tab-panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+b.dataset.tab));}));
