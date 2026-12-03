@@ -1,0 +1,456 @@
+[
+  {
+    "id": "wooden-chest",
+    "nameFr": "Coffre en bois",
+    "nameEn": "Wooden chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "container",
+    "role": "storage",
+    "inventorySlots": 16,
+    "health": 100,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "iron-chest",
+    "nameFr": "Coffre en fer",
+    "nameEn": "Iron chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "container",
+    "role": "storage",
+    "inventorySlots": 32,
+    "health": 200,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "steel-chest",
+    "nameFr": "Coffre en acier",
+    "nameEn": "Steel chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "container",
+    "role": "storage",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "active-provider-chest",
+    "nameFr": "Coffre logistique actif",
+    "nameEn": "Active provider chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "logistic-container",
+    "role": "active-provider",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "passive-provider-chest",
+    "nameFr": "Coffre logistique passif",
+    "nameEn": "Passive provider chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "logistic-container",
+    "role": "passive-provider",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "storage-chest",
+    "nameFr": "Coffre de stockage",
+    "nameEn": "Storage chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "logistic-container",
+    "role": "storage-network",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "requester-chest",
+    "nameFr": "Coffre demandeur",
+    "nameEn": "Requester chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "logistic-container",
+    "role": "requester",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "buffer-chest",
+    "nameFr": "Coffre tampon",
+    "nameEn": "Buffer chest",
+    "edition": "base",
+    "family": "chest",
+    "prototypeType": "logistic-container",
+    "role": "buffer",
+    "inventorySlots": 48,
+    "health": 350,
+    "dimensionsTiles": [
+      1,
+      1
+    ],
+    "qualityScalesInventory": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Chests",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "roboport",
+    "nameFr": "Roboport",
+    "nameEn": "Roboport",
+    "edition": "base",
+    "family": "logistic-network",
+    "prototypeType": "roboport",
+    "logisticAreaTiles": [
+      50,
+      50
+    ],
+    "constructionAreaTiles": [
+      110,
+      110
+    ],
+    "energyDrainW": 50000,
+    "chargingSlots": 4,
+    "chargingPowerPerSlotW": 500000,
+    "internalBufferRechargeW": 2100000,
+    "robotStorageSlots": 7,
+    "repairPackSlots": 7,
+    "dimensionsTiles": [
+      4,
+      4
+    ],
+    "sourceUrls": [
+      "https://wiki.factorio.com/Roboport",
+      "https://wiki.factorio.com/Logistic_network"
+    ]
+  },
+  {
+    "id": "beacon",
+    "nameFr": "Diffuseur",
+    "nameEn": "Beacon",
+    "edition": "base",
+    "family": "module-transmission",
+    "prototypeType": "beacon",
+    "dimensionsTiles": [
+      3,
+      3
+    ],
+    "moduleSlots": 2,
+    "electricConsumptionW": 480000,
+    "supplyAreaTiles": [
+      9,
+      9
+    ],
+    "distributionEffectivity": 1.5,
+    "allowedModuleEffects": [
+      "speed",
+      "consumption",
+      "pollution"
+    ],
+    "forbiddenModuleEffects": [
+      "productivity",
+      "quality"
+    ],
+    "transmissionFormula": "distributionEffectivity / sqrt(numberOfBeaconsAffectingMachine)",
+    "qualityCanImproveDistributionEffectivity": true,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Beacon"
+    ]
+  },
+  {
+    "id": "speed-module1",
+    "nameFr": "Module de vitesse 1",
+    "nameEn": "Speed module 1",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "speed",
+    "tier": 1,
+    "effects": {
+      "speed": 0.2,
+      "consumption": 0.5,
+      "quality": -0.01
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "speed-module2",
+    "nameFr": "Module de vitesse 2",
+    "nameEn": "Speed module 2",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "speed",
+    "tier": 2,
+    "effects": {
+      "speed": 0.3,
+      "consumption": 0.6,
+      "quality": -0.015
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "speed-module3",
+    "nameFr": "Module de vitesse 3",
+    "nameEn": "Speed module 3",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "speed",
+    "tier": 3,
+    "effects": {
+      "speed": 0.5,
+      "consumption": 0.7,
+      "quality": -0.025
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "efficiency-module1",
+    "nameFr": "Module de efficacité 1",
+    "nameEn": "Efficiency module 1",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "efficiency",
+    "tier": 1,
+    "effects": {
+      "consumption": -0.3
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "efficiency-module2",
+    "nameFr": "Module de efficacité 2",
+    "nameEn": "Efficiency module 2",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "efficiency",
+    "tier": 2,
+    "effects": {
+      "consumption": -0.4
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "efficiency-module3",
+    "nameFr": "Module de efficacité 3",
+    "nameEn": "Efficiency module 3",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "efficiency",
+    "tier": 3,
+    "effects": {
+      "consumption": -0.5
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "productivity-module1",
+    "nameFr": "Module de productivité 1",
+    "nameEn": "Productivity module 1",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "productivity",
+    "tier": 1,
+    "effects": {
+      "speed": -0.05,
+      "productivity": 0.04,
+      "consumption": 0.4,
+      "pollution": 0.05
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "productivity-module2",
+    "nameFr": "Module de productivité 2",
+    "nameEn": "Productivity module 2",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "productivity",
+    "tier": 2,
+    "effects": {
+      "speed": -0.1,
+      "productivity": 0.06,
+      "consumption": 0.6,
+      "pollution": 0.07
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "productivity-module3",
+    "nameFr": "Module de productivité 3",
+    "nameEn": "Productivity module 3",
+    "edition": "base",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "productivity",
+    "tier": 3,
+    "effects": {
+      "speed": -0.15,
+      "productivity": 0.1,
+      "consumption": 0.8,
+      "pollution": 0.1
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module"
+    ]
+  },
+  {
+    "id": "quality-module1",
+    "nameFr": "Module de qualité 1",
+    "nameEn": "Quality module 1",
+    "edition": "space-age",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "quality",
+    "tier": 1,
+    "effects": {
+      "speed": -0.05,
+      "quality": 0.01
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module",
+      "https://wiki.factorio.com/Quality"
+    ]
+  },
+  {
+    "id": "quality-module2",
+    "nameFr": "Module de qualité 2",
+    "nameEn": "Quality module 2",
+    "edition": "space-age",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "quality",
+    "tier": 2,
+    "effects": {
+      "speed": -0.05,
+      "quality": 0.02
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module",
+      "https://wiki.factorio.com/Quality"
+    ]
+  },
+  {
+    "id": "quality-module3",
+    "nameFr": "Module de qualité 3",
+    "nameEn": "Quality module 3",
+    "edition": "space-age",
+    "family": "module",
+    "prototypeType": "module",
+    "moduleType": "quality",
+    "tier": 3,
+    "effects": {
+      "speed": -0.05,
+      "quality": 0.025
+    },
+    "sourceUrls": [
+      "https://wiki.factorio.com/Module",
+      "https://wiki.factorio.com/Quality"
+    ]
+  },
+  {
+    "id": "personal-roboport-equipment",
+    "nameFr": "Roboport personnel",
+    "nameEn": "Personal roboport",
+    "edition": "base",
+    "family": "equipment",
+    "prototypeType": "roboport-equipment",
+    "constructionAreaTiles": [
+      30,
+      30
+    ],
+    "energyCapacityJ": 35000000,
+    "chargingSlots": 2,
+    "robotLimit": 10,
+    "sourceUrls": [
+      "https://wiki.factorio.com/Personal_roboport"
+    ]
+  }
+]
