@@ -87,5 +87,18 @@
     "data/machine-recipe-compatibility.json"
   ],
   "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent.",
-  "logisticsNote": "Débits de convoyeurs et pompes documentés. Les tuyaux n'ont pas de débit fixe universel : leur débit dépend du réseau et de sa configuration. Le débit réel des bras dépend des distances, objets, bonus de capacité et contexte de transfert."
+  "logisticsNote": "Débits de convoyeurs et pompes documentés. Les tuyaux n'ont pas de débit fixe universel : leur débit dépend du réseau et de sa configuration. Le débit réel des bras dépend des distances, objets, bonus de capacité et contexte de transfert.",
+  "machineDetailsAudit": {
+    "updatedAt": "2026-12-03",
+    "machinesEnriched": 17,
+    "fields": [
+      "energyConsumptionW",
+      "energyDrainW",
+      "pollutionPerMinute",
+      "energySource",
+      "moduleEffectsAllowed",
+      "beaconEffectsAllowed"
+    ],
+    "note": "Les champs null signifient valeur non renseignée ou non applicable; les conditions de surface restent à appliquer."
+  }
 }
