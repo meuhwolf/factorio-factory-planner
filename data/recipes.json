@@ -33,7 +33,7 @@
     "primaryProductId": "accumulator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/accumulator.png",
+    "icon": "./assets/icons/accumulator.png",
     "isParameter": false
   },
   {
@@ -70,7 +70,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -113,7 +113,7 @@
     "primaryProductId": "steam",
     "subgroup": "fluid-recipes",
     "order": "d[other-chemistry]-a[acid-neutralisation]",
-    "icon": "assets/factorio/generated-icons/acid-neutralisation.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -155,7 +155,7 @@
     "primaryProductId": "active-provider-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/active-provider-chest.png",
+    "icon": "./assets/icons/active-provider-chest.png",
     "isParameter": false
   },
   {
@@ -197,7 +197,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -239,7 +239,7 @@
     "primaryProductId": "carbon",
     "subgroup": "space-crushing",
     "order": "e[advanced-carbonic-asteroid-crushing]",
-    "icon": "assets/factorio/generated-icons/advanced-carbonic-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -281,7 +281,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -323,7 +323,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -365,7 +365,7 @@
     "primaryProductId": "iron-ore",
     "subgroup": "space-crushing",
     "order": "c-a-b",
-    "icon": "assets/factorio/generated-icons/advanced-metallic-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -412,7 +412,7 @@
     "primaryProductId": "heavy-oil",
     "subgroup": "fluid-recipes",
     "order": "a[oil-processing]-b[advanced-oil-processing]",
-    "icon": "assets/factorio/generated-icons/advanced-oil-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -454,7 +454,7 @@
     "primaryProductId": "ice",
     "subgroup": "space-crushing",
     "order": "f[advanced-oxide-asteroid-crushing]",
-    "icon": "assets/factorio/generated-icons/advanced-oxide-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -502,7 +502,7 @@
     "primaryProductId": "thruster-fuel",
     "subgroup": "space-processing",
     "order": "b[advanced-thruster-fuel]",
-    "icon": "assets/factorio/generated-icons/advanced-thruster-fuel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -550,7 +550,7 @@
     "primaryProductId": "thruster-oxidizer",
     "subgroup": "space-processing",
     "order": "d[advanced-thruster-oxydizer]",
-    "icon": "assets/factorio/generated-icons/advanced-thruster-oxidizer.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -593,7 +593,7 @@
     "primaryProductId": "agricultural-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/agricultural-science-pack.png",
+    "icon": "./assets/icons/agricultural-science-pack.png",
     "isParameter": false
   },
   {
@@ -625,7 +625,7 @@
     "primaryProductId": "agricultural-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/agricultural-science-pack.png",
+    "icon": "./assets/icons/agricultural-science-pack.png",
     "isParameter": false
   },
   {
@@ -672,7 +672,7 @@
     "primaryProductId": "agricultural-tower",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/agricultural-tower.png",
+    "icon": "./assets/icons/agricultural-tower.png",
     "isParameter": false
   },
   {
@@ -719,7 +719,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -761,7 +761,7 @@
     "primaryProductId": "rocket-fuel",
     "subgroup": "aquilo-processes",
     "order": "a[ammonia]-c[ammonia-rocket-fuel]",
-    "icon": "assets/factorio/generated-icons/ammonia-rocket-fuel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -798,7 +798,7 @@
     "primaryProductId": "ice",
     "subgroup": "aquilo-processes",
     "order": "a[ammonia]-a[ammoniacal-solution-separation]",
-    "icon": "assets/factorio/generated-icons/ammoniacal-solution-separation.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -835,7 +835,7 @@
     "primaryProductId": "arithmetic-combinator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/arithmetic-combinator.png",
+    "icon": "./assets/icons/arithmetic-combinator.png",
     "isParameter": false
   },
   {
@@ -872,7 +872,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-cable.png",
+    "icon": "./assets/icons/copper-cable.png",
     "isParameter": false
   },
   {
@@ -920,7 +920,7 @@
     "primaryProductId": "artificial-jellynut-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artificial-jellynut-soil.png",
+    "icon": "./assets/icons/artificial-jellynut-soil.png",
     "isParameter": false
   },
   {
@@ -962,7 +962,7 @@
     "primaryProductId": "jellynut-seed",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/jellynut-seed.png",
+    "icon": "./assets/icons/jellynut-seed.png",
     "isParameter": false
   },
   {
@@ -1010,7 +1010,7 @@
     "primaryProductId": "artificial-yumako-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artificial-yumako-soil.png",
+    "icon": "./assets/icons/artificial-yumako-soil.png",
     "isParameter": false
   },
   {
@@ -1052,7 +1052,7 @@
     "primaryProductId": "yumako-seed",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/yumako-seed.png",
+    "icon": "./assets/icons/yumako-seed.png",
     "isParameter": false
   },
   {
@@ -1099,7 +1099,7 @@
     "primaryProductId": "artillery-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artillery-shell.png",
+    "icon": "./assets/icons/artillery-shell.png",
     "isParameter": false
   },
   {
@@ -1146,7 +1146,7 @@
     "primaryProductId": "radar",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/radar.png",
+    "icon": "./assets/icons/radar.png",
     "isParameter": false
   },
   {
@@ -1193,7 +1193,7 @@
     "primaryProductId": "artillery-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artillery-turret.png",
+    "icon": "./assets/icons/artillery-turret.png",
     "isParameter": false
   },
   {
@@ -1240,7 +1240,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -1292,7 +1292,7 @@
     "primaryProductId": "artillery-wagon",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artillery-wagon.png",
+    "icon": "./assets/icons/artillery-wagon.png",
     "isParameter": false
   },
   {
@@ -1344,7 +1344,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -1386,7 +1386,7 @@
     "primaryProductId": "assembling-machine-1",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/assembling-machine-1.png",
+    "icon": "./assets/icons/assembling-machine-1.png",
     "isParameter": false
   },
   {
@@ -1428,7 +1428,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -1475,7 +1475,7 @@
     "primaryProductId": "assembling-machine-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/assembling-machine-2.png",
+    "icon": "./assets/icons/assembling-machine-2.png",
     "isParameter": false
   },
   {
@@ -1522,7 +1522,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -1559,7 +1559,7 @@
     "primaryProductId": "assembling-machine-3",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/assembling-machine-3.png",
+    "icon": "./assets/icons/assembling-machine-3.png",
     "isParameter": false
   },
   {
@@ -1596,7 +1596,7 @@
     "primaryProductId": "assembling-machine-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/assembling-machine-2.png",
+    "icon": "./assets/icons/assembling-machine-2.png",
     "isParameter": false
   },
   {
@@ -1638,7 +1638,7 @@
     "primaryProductId": "asteroid-collector",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/asteroid-collector.png",
+    "icon": "./assets/icons/asteroid-collector.png",
     "isParameter": false
   },
   {
@@ -1680,7 +1680,7 @@
     "primaryProductId": "low-density-structure",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/low-density-structure.png",
+    "icon": "./assets/icons/low-density-structure.png",
     "isParameter": false
   },
   {
@@ -1722,7 +1722,7 @@
     "primaryProductId": "atomic-bomb",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/atomic-bomb.png",
+    "icon": "./assets/icons/atomic-bomb.png",
     "isParameter": false
   },
   {
@@ -1764,7 +1764,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -1801,7 +1801,7 @@
     "primaryProductId": "automation-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/automation-science-pack.png",
+    "icon": "./assets/icons/automation-science-pack.png",
     "isParameter": false
   },
   {
@@ -1833,7 +1833,7 @@
     "primaryProductId": "automation-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/automation-science-pack.png",
+    "icon": "./assets/icons/automation-science-pack.png",
     "isParameter": false
   },
   {
@@ -1865,7 +1865,7 @@
     "primaryProductId": "barrel",
     "subgroup": "intermediate-product",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -1897,7 +1897,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": "intermediate-product",
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -1929,7 +1929,7 @@
     "primaryProductId": "petroleum-gas",
     "subgroup": "fluid-recipes",
     "order": "a[oil-processing]-a[basic-oil-processing]",
-    "icon": "assets/factorio/generated-icons/basic-oil-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -1971,7 +1971,7 @@
     "primaryProductId": "battery",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/battery.png",
+    "icon": "./assets/icons/battery.png",
     "isParameter": false
   },
   {
@@ -2045,7 +2045,7 @@
     "primaryProductId": "battery",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/battery.png",
+    "icon": "./assets/icons/battery.png",
     "isParameter": false
   },
   {
@@ -2240,7 +2240,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -2287,7 +2287,7 @@
     "primaryProductId": "beacon",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/beacon.png",
+    "icon": "./assets/icons/beacon.png",
     "isParameter": false
   },
   {
@@ -2334,7 +2334,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -2371,7 +2371,7 @@
     "primaryProductId": "belt-immunity-equipment",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/belt-immunity-equipment.png",
+    "icon": "./assets/icons/belt-immunity-equipment.png",
     "isParameter": false
   },
   {
@@ -2408,7 +2408,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -2450,7 +2450,7 @@
     "primaryProductId": "big-electric-pole",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/big-electric-pole.png",
+    "icon": "./assets/icons/big-electric-pole.png",
     "isParameter": false
   },
   {
@@ -2492,7 +2492,7 @@
     "primaryProductId": "iron-stick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-stick.png",
+    "icon": "./assets/icons/iron-stick.png",
     "isParameter": false
   },
   {
@@ -2550,7 +2550,7 @@
     "primaryProductId": "big-mining-drill",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/big-mining-drill.png",
+    "icon": "./assets/icons/big-mining-drill.png",
     "isParameter": false
   },
   {
@@ -2597,7 +2597,7 @@
     "primaryProductId": "electric-mining-drill",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-mining-drill.png",
+    "icon": "./assets/icons/electric-mining-drill.png",
     "isParameter": false
   },
   {
@@ -2655,7 +2655,7 @@
     "primaryProductId": "biochamber",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/biochamber.png",
+    "icon": "./assets/icons/biochamber.png",
     "isParameter": false
   },
   {
@@ -2707,7 +2707,7 @@
     "primaryProductId": "nutrients",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/nutrients.png",
+    "icon": "./assets/icons/nutrients.png",
     "isParameter": false
   },
   {
@@ -2744,7 +2744,7 @@
     "primaryProductId": "bioflux",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-g[bioflux]",
-    "icon": "assets/factorio/generated-icons/bioflux.png",
+    "icon": "./assets/icons/bioflux.png",
     "isParameter": false
   },
   {
@@ -2776,7 +2776,7 @@
     "primaryProductId": "bioflux",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/bioflux.png",
+    "icon": "./assets/icons/bioflux.png",
     "isParameter": false
   },
   {
@@ -2828,7 +2828,7 @@
     "primaryProductId": "biolab",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/biolab.png",
+    "icon": "./assets/icons/biolab.png",
     "isParameter": false
   },
   {
@@ -2860,7 +2860,7 @@
     "primaryProductId": "biolab",
     "subgroup": "production-machine",
     "order": null,
-    "icon": "assets/factorio/generated-icons/biolab.png",
+    "icon": "./assets/icons/biolab.png",
     "isParameter": false
   },
   {
@@ -2892,7 +2892,7 @@
     "primaryProductId": "lubricant",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-b[biolubricant]",
-    "icon": "assets/factorio/generated-icons/biolubricant.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -2929,7 +2929,7 @@
     "primaryProductId": "plastic-bar",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-c[bioplastic]",
-    "icon": "assets/factorio/generated-icons/bioplastic.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -2966,7 +2966,7 @@
     "primaryProductId": "sulfur",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-d[biosulfur]",
-    "icon": "assets/factorio/generated-icons/biosulfur.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -2992,7 +2992,7 @@
     "primaryProductId": "biter-egg",
     "subgroup": null,
     "order": "c[eggs]-a[biter-egg]",
-    "icon": "assets/factorio/generated-icons/biter-egg.png",
+    "icon": "./assets/icons/biter-egg.png",
     "isParameter": false
   },
   {
@@ -3024,7 +3024,7 @@
     "primaryProductId": "biter-egg",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/biter-egg.png",
+    "icon": "./assets/icons/biter-egg.png",
     "isParameter": false
   },
   {
@@ -3056,7 +3056,7 @@
     "primaryProductId": "blueprint-book",
     "subgroup": "tool",
     "order": null,
-    "icon": "assets/factorio/generated-icons/blueprint-book.png",
+    "icon": "./assets/icons/blueprint-book.png",
     "isParameter": false
   },
   {
@@ -3088,7 +3088,7 @@
     "primaryProductId": "blueprint",
     "subgroup": "tool",
     "order": null,
-    "icon": "assets/factorio/generated-icons/blueprint.png",
+    "icon": "./assets/icons/blueprint.png",
     "isParameter": false
   },
   {
@@ -3125,7 +3125,7 @@
     "primaryProductId": "boiler",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/boiler.png",
+    "icon": "./assets/icons/boiler.png",
     "isParameter": false
   },
   {
@@ -3162,7 +3162,7 @@
     "primaryProductId": "stone-furnace",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-furnace.png",
+    "icon": "./assets/icons/stone-furnace.png",
     "isParameter": false
   },
   {
@@ -3236,7 +3236,7 @@
     "primaryProductId": "buffer-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/buffer-chest.png",
+    "icon": "./assets/icons/buffer-chest.png",
     "isParameter": false
   },
   {
@@ -3278,7 +3278,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -3325,7 +3325,7 @@
     "primaryProductId": "bulk-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/bulk-inserter.png",
+    "icon": "./assets/icons/bulk-inserter.png",
     "isParameter": false
   },
   {
@@ -3372,7 +3372,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -3404,7 +3404,7 @@
     "primaryProductId": "burner-generator",
     "subgroup": "other",
     "order": null,
-    "icon": "assets/factorio/generated-icons/burner-generator.png",
+    "icon": "./assets/icons/burner-generator.png",
     "isParameter": false
   },
   {
@@ -3441,7 +3441,7 @@
     "primaryProductId": "burner-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/burner-inserter.png",
+    "icon": "./assets/icons/burner-inserter.png",
     "isParameter": false
   },
   {
@@ -3478,7 +3478,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -3520,7 +3520,7 @@
     "primaryProductId": "burner-mining-drill",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/burner-mining-drill.png",
+    "icon": "./assets/icons/burner-mining-drill.png",
     "isParameter": false
   },
   {
@@ -3562,7 +3562,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -3594,7 +3594,7 @@
     "primaryProductId": "carbon",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-h[burnt-spoilage]",
-    "icon": "assets/factorio/generated-icons/burnt-spoilage.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -3626,7 +3626,7 @@
     "primaryProductId": "calcite",
     "subgroup": "vulcanus-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/calcite.png",
+    "icon": "./assets/icons/calcite.png",
     "isParameter": false
   },
   {
@@ -3668,7 +3668,7 @@
     "primaryProductId": "cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cannon-shell.png",
+    "icon": "./assets/icons/cannon-shell.png",
     "isParameter": false
   },
   {
@@ -3710,7 +3710,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -3757,7 +3757,7 @@
     "primaryProductId": "captive-biter-spawner",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png",
+    "icon": "./assets/icons/captive-biter-spawner.png",
     "isParameter": false
   },
   {
@@ -3789,7 +3789,7 @@
     "primaryProductId": "captive-biter-spawner",
     "subgroup": "agriculture",
     "order": null,
-    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png",
+    "icon": "./assets/icons/captive-biter-spawner.png",
     "isParameter": false
   },
   {
@@ -3883,7 +3883,7 @@
     "primaryProductId": "flying-robot-frame",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flying-robot-frame.png",
+    "icon": "./assets/icons/flying-robot-frame.png",
     "isParameter": false
   },
   {
@@ -3925,7 +3925,7 @@
     "primaryProductId": "car",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/car.png",
+    "icon": "./assets/icons/car.png",
     "isParameter": false
   },
   {
@@ -3967,7 +3967,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -4004,7 +4004,7 @@
     "primaryProductId": "carbon",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/carbon.png",
+    "icon": "./assets/icons/carbon.png",
     "isParameter": false
   },
   {
@@ -4041,7 +4041,7 @@
     "primaryProductId": "carbon-fiber",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-h[carbon-fiber]",
-    "icon": "assets/factorio/generated-icons/carbon-fiber.png",
+    "icon": "./assets/icons/carbon-fiber.png",
     "isParameter": false
   },
   {
@@ -4073,7 +4073,7 @@
     "primaryProductId": "carbon-fiber",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/carbon-fiber.png",
+    "icon": "./assets/icons/carbon-fiber.png",
     "isParameter": false
   },
   {
@@ -4105,7 +4105,7 @@
     "primaryProductId": "carbon",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/carbon.png",
+    "icon": "./assets/icons/carbon.png",
     "isParameter": false
   },
   {
@@ -4137,7 +4137,7 @@
     "primaryProductId": "carbonic-asteroid-chunk",
     "subgroup": "space-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/carbonic-asteroid-chunk.png",
+    "icon": "./assets/icons/carbonic-asteroid-chunk.png",
     "isParameter": false
   },
   {
@@ -4174,7 +4174,7 @@
     "primaryProductId": "carbon",
     "subgroup": "space-crushing",
     "order": "b-a-b",
-    "icon": "assets/factorio/generated-icons/carbonic-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4216,7 +4216,7 @@
     "primaryProductId": "carbonic-asteroid-chunk",
     "subgroup": "space-crushing",
     "order": "b-b-b",
-    "icon": "assets/factorio/generated-icons/carbonic-asteroid-reprocessing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4258,7 +4258,7 @@
     "primaryProductId": "cargo-bay",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cargo-bay.png",
+    "icon": "./assets/icons/cargo-bay.png",
     "isParameter": false
   },
   {
@@ -4300,7 +4300,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -4342,7 +4342,7 @@
     "primaryProductId": "cargo-landing-pad",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cargo-landing-pad.png",
+    "icon": "./assets/icons/cargo-landing-pad.png",
     "isParameter": false
   },
   {
@@ -4384,7 +4384,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -4426,7 +4426,7 @@
     "primaryProductId": "cargo-wagon",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cargo-wagon.png",
+    "icon": "./assets/icons/cargo-wagon.png",
     "isParameter": false
   },
   {
@@ -4468,7 +4468,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -4500,7 +4500,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-b[casting-copper]",
-    "icon": "assets/factorio/generated-icons/casting-copper.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4532,7 +4532,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-h[casting-copper-cable]",
-    "icon": "assets/factorio/generated-icons/casting-copper-cable.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4564,7 +4564,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-a[casting-iron]",
-    "icon": "assets/factorio/generated-icons/casting-iron.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4596,7 +4596,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-d[casting-iron-gear-wheel]",
-    "icon": "assets/factorio/generated-icons/casting-iron-gear-wheel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4628,7 +4628,7 @@
     "primaryProductId": "iron-stick",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-e[casting-iron-stick]",
-    "icon": "assets/factorio/generated-icons/casting-iron-stick.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4670,7 +4670,7 @@
     "primaryProductId": "low-density-structure",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-f[low-density-structure]",
-    "icon": "assets/factorio/generated-icons/casting-low-density-structure.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4702,7 +4702,7 @@
     "primaryProductId": "pipe",
     "subgroup": "energy-pipe-distribution",
     "order": "b[casting]-f[casting-pipe]",
-    "icon": "assets/factorio/generated-icons/casting-pipe.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4739,7 +4739,7 @@
     "primaryProductId": "pipe-to-ground",
     "subgroup": "energy-pipe-distribution",
     "order": "b[casting]-g[casting-pipe-to-ground]",
-    "icon": "assets/factorio/generated-icons/casting-pipe-to-ground.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4771,7 +4771,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-c[casting-steel]",
-    "icon": "assets/factorio/generated-icons/casting-steel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -4818,7 +4818,7 @@
     "primaryProductId": "centrifuge",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/centrifuge.png",
+    "icon": "./assets/icons/centrifuge.png",
     "isParameter": false
   },
   {
@@ -4865,7 +4865,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -4912,7 +4912,7 @@
     "primaryProductId": "chemical-plant",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/chemical-plant.png",
+    "icon": "./assets/icons/chemical-plant.png",
     "isParameter": false
   },
   {
@@ -4959,7 +4959,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -5001,7 +5001,7 @@
     "primaryProductId": "chemical-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/chemical-science-pack.png",
+    "icon": "./assets/icons/chemical-science-pack.png",
     "isParameter": false
   },
   {
@@ -5033,7 +5033,7 @@
     "primaryProductId": "chemical-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/chemical-science-pack.png",
+    "icon": "./assets/icons/chemical-science-pack.png",
     "isParameter": false
   },
   {
@@ -5080,7 +5080,7 @@
     "primaryProductId": "cliff-explosives",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cliff-explosives.png",
+    "icon": "./assets/icons/cliff-explosives.png",
     "isParameter": false
   },
   {
@@ -5127,7 +5127,7 @@
     "primaryProductId": "explosives",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosives.png",
+    "icon": "./assets/icons/explosives.png",
     "isParameter": false
   },
   {
@@ -5169,7 +5169,7 @@
     "primaryProductId": "cluster-grenade",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cluster-grenade.png",
+    "icon": "./assets/icons/cluster-grenade.png",
     "isParameter": false
   },
   {
@@ -5211,7 +5211,7 @@
     "primaryProductId": "grenade",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/grenade.png",
+    "icon": "./assets/icons/grenade.png",
     "isParameter": false
   },
   {
@@ -5263,7 +5263,7 @@
     "primaryProductId": "heavy-oil",
     "subgroup": "fluid-recipes",
     "order": "a[oil-processing]-d[coal-liquefaction]",
-    "icon": "assets/factorio/generated-icons/coal-liquefaction.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -5295,7 +5295,7 @@
     "primaryProductId": "coal",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/coal.png",
+    "icon": "./assets/icons/coal.png",
     "isParameter": false
   },
   {
@@ -5337,7 +5337,7 @@
     "primaryProductId": "coal",
     "subgroup": "raw-material",
     "order": "m",
-    "icon": "assets/factorio/generated-icons/coal-synthesis.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -5416,7 +5416,7 @@
     "primaryProductId": "combat-shotgun",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/combat-shotgun.png",
+    "icon": "./assets/icons/combat-shotgun.png",
     "isParameter": false
   },
   {
@@ -5463,7 +5463,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -5505,7 +5505,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -5547,7 +5547,7 @@
     "primaryProductId": "concrete",
     "subgroup": "vulcanus-processes",
     "order": "b[casting]-g[concrete]",
-    "icon": "assets/factorio/generated-icons/concrete-from-molten-iron.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -5584,7 +5584,7 @@
     "primaryProductId": "stone-brick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-brick.png",
+    "icon": "./assets/icons/stone-brick.png",
     "isParameter": false
   },
   {
@@ -5621,7 +5621,7 @@
     "primaryProductId": "constant-combinator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/constant-combinator.png",
+    "icon": "./assets/icons/constant-combinator.png",
     "isParameter": false
   },
   {
@@ -5658,7 +5658,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-cable.png",
+    "icon": "./assets/icons/copper-cable.png",
     "isParameter": false
   },
   {
@@ -5695,7 +5695,7 @@
     "primaryProductId": "construction-robot",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/construction-robot.png",
+    "icon": "./assets/icons/construction-robot.png",
     "isParameter": false
   },
   {
@@ -5732,7 +5732,7 @@
     "primaryProductId": "flying-robot-frame",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flying-robot-frame.png",
+    "icon": "./assets/icons/flying-robot-frame.png",
     "isParameter": false
   },
   {
@@ -5775,7 +5775,7 @@
     "primaryProductId": "copper-bacteria",
     "subgroup": "agriculture-processes",
     "order": "b[agriculture]-d[bacteria]-c[copper-bacteria]",
-    "icon": "assets/factorio/generated-icons/copper-bacteria.png",
+    "icon": "./assets/icons/copper-bacteria.png",
     "isParameter": false
   },
   {
@@ -5818,7 +5818,7 @@
     "primaryProductId": "copper-bacteria",
     "subgroup": "agriculture-processes",
     "order": "b[agriculture]-d[bacteria]-d[copper-bacteria-cultivation]",
-    "icon": "assets/factorio/generated-icons/copper-bacteria-cultivation.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -5850,7 +5850,7 @@
     "primaryProductId": "copper-bacteria",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-bacteria.png",
+    "icon": "./assets/icons/copper-bacteria.png",
     "isParameter": false
   },
   {
@@ -5882,7 +5882,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-cable.png",
+    "icon": "./assets/icons/copper-cable.png",
     "isParameter": false
   },
   {
@@ -5914,7 +5914,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -5946,7 +5946,7 @@
     "primaryProductId": "copper-ore",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-ore.png",
+    "icon": "./assets/icons/copper-ore.png",
     "isParameter": false
   },
   {
@@ -5978,7 +5978,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -6010,7 +6010,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -6047,7 +6047,7 @@
     "primaryProductId": "crude-oil-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-a[crude-oil]",
-    "icon": "assets/factorio/generated-icons/crude-oil-barrel.png",
+    "icon": "./assets/icons/crude-oil-barrel.png",
     "isParameter": false
   },
   {
@@ -6079,7 +6079,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -6121,7 +6121,7 @@
     "primaryProductId": "crusher",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/crusher.png",
+    "icon": "./assets/icons/crusher.png",
     "isParameter": false
   },
   {
@@ -6163,7 +6163,7 @@
     "primaryProductId": "low-density-structure",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/low-density-structure.png",
+    "icon": "./assets/icons/low-density-structure.png",
     "isParameter": false
   },
   {
@@ -6216,7 +6216,7 @@
     "primaryProductId": "cryogenic-plant",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cryogenic-plant.png",
+    "icon": "./assets/icons/cryogenic-plant.png",
     "isParameter": false
   },
   {
@@ -6263,7 +6263,7 @@
     "primaryProductId": "refined-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-concrete.png",
+    "icon": "./assets/icons/refined-concrete.png",
     "isParameter": false
   },
   {
@@ -6316,7 +6316,7 @@
     "primaryProductId": "cryogenic-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cryogenic-science-pack.png",
+    "icon": "./assets/icons/cryogenic-science-pack.png",
     "isParameter": false
   },
   {
@@ -6348,7 +6348,7 @@
     "primaryProductId": "cryogenic-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/cryogenic-science-pack.png",
+    "icon": "./assets/icons/cryogenic-science-pack.png",
     "isParameter": false
   },
   {
@@ -6385,7 +6385,7 @@
     "primaryProductId": "decider-combinator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/decider-combinator.png",
+    "icon": "./assets/icons/decider-combinator.png",
     "isParameter": false
   },
   {
@@ -6422,7 +6422,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-cable.png",
+    "icon": "./assets/icons/copper-cable.png",
     "isParameter": false
   },
   {
@@ -6454,7 +6454,7 @@
     "primaryProductId": "deconstruction-planner",
     "subgroup": "tool",
     "order": null,
-    "icon": "assets/factorio/generated-icons/deconstruction-planner.png",
+    "icon": "./assets/icons/deconstruction-planner.png",
     "isParameter": false
   },
   {
@@ -6496,7 +6496,7 @@
     "primaryProductId": "defender-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/defender-capsule.png",
+    "icon": "./assets/icons/defender-capsule.png",
     "isParameter": false
   },
   {
@@ -6538,7 +6538,7 @@
     "primaryProductId": "piercing-rounds-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/piercing-rounds-magazine.png",
+    "icon": "./assets/icons/piercing-rounds-magazine.png",
     "isParameter": false
   },
   {
@@ -6570,7 +6570,7 @@
     "primaryProductId": "depleted-uranium-fuel-cell",
     "subgroup": "uranium-processing",
     "order": null,
-    "icon": "assets/factorio/generated-icons/depleted-uranium-fuel-cell.png",
+    "icon": "./assets/icons/depleted-uranium-fuel-cell.png",
     "isParameter": false
   },
   {
@@ -6612,7 +6612,7 @@
     "primaryProductId": "destroyer-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/destroyer-capsule.png",
+    "icon": "./assets/icons/destroyer-capsule.png",
     "isParameter": false
   },
   {
@@ -6654,7 +6654,7 @@
     "primaryProductId": "distractor-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/distractor-capsule.png",
+    "icon": "./assets/icons/distractor-capsule.png",
     "isParameter": false
   },
   {
@@ -6738,7 +6738,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -6775,7 +6775,7 @@
     "primaryProductId": "display-panel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/display-panel.png",
+    "icon": "./assets/icons/display-panel.png",
     "isParameter": false
   },
   {
@@ -6812,7 +6812,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -6849,7 +6849,7 @@
     "primaryProductId": "distractor-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/distractor-capsule.png",
+    "icon": "./assets/icons/distractor-capsule.png",
     "isParameter": false
   },
   {
@@ -6886,7 +6886,7 @@
     "primaryProductId": "defender-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/defender-capsule.png",
+    "icon": "./assets/icons/defender-capsule.png",
     "isParameter": false
   },
   {
@@ -6923,7 +6923,7 @@
     "primaryProductId": "efficiency-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module.png",
+    "icon": "./assets/icons/efficiency-module.png",
     "isParameter": false
   },
   {
@@ -6965,7 +6965,7 @@
     "primaryProductId": "efficiency-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module-2.png",
+    "icon": "./assets/icons/efficiency-module-2.png",
     "isParameter": false
   },
   {
@@ -7007,7 +7007,7 @@
     "primaryProductId": "efficiency-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module.png",
+    "icon": "./assets/icons/efficiency-module.png",
     "isParameter": false
   },
   {
@@ -7054,7 +7054,7 @@
     "primaryProductId": "efficiency-module-3",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module-3.png",
+    "icon": "./assets/icons/efficiency-module-3.png",
     "isParameter": false
   },
   {
@@ -7101,7 +7101,7 @@
     "primaryProductId": "efficiency-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module-2.png",
+    "icon": "./assets/icons/efficiency-module-2.png",
     "isParameter": false
   },
   {
@@ -7138,7 +7138,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -7170,7 +7170,7 @@
     "primaryProductId": "electric-energy-interface",
     "subgroup": "other",
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-energy-interface.png",
+    "icon": "./assets/icons/electric-energy-interface.png",
     "isParameter": false
   },
   {
@@ -7212,7 +7212,7 @@
     "primaryProductId": "electric-engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-engine-unit.png",
+    "icon": "./assets/icons/electric-engine-unit.png",
     "isParameter": false
   },
   {
@@ -7249,7 +7249,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -7291,7 +7291,7 @@
     "primaryProductId": "electric-furnace",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-furnace.png",
+    "icon": "./assets/icons/electric-furnace.png",
     "isParameter": false
   },
   {
@@ -7333,7 +7333,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -7375,7 +7375,7 @@
     "primaryProductId": "electric-mining-drill",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-mining-drill.png",
+    "icon": "./assets/icons/electric-mining-drill.png",
     "isParameter": false
   },
   {
@@ -7417,7 +7417,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -7459,7 +7459,7 @@
     "primaryProductId": "electrolyte",
     "subgroup": "fulgora-processes",
     "order": "b[holmium]-e[electrolyte]",
-    "icon": "assets/factorio/generated-icons/electrolyte.png",
+    "icon": "./assets/icons/electrolyte.png",
     "isParameter": false
   },
   {
@@ -7511,7 +7511,7 @@
     "primaryProductId": "electromagnetic-plant",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electromagnetic-plant.png",
+    "icon": "./assets/icons/electromagnetic-plant.png",
     "isParameter": false
   },
   {
@@ -7558,7 +7558,7 @@
     "primaryProductId": "holmium-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "icon": "./assets/icons/holmium-plate.png",
     "isParameter": false
   },
   {
@@ -7611,7 +7611,7 @@
     "primaryProductId": "electromagnetic-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electromagnetic-science-pack.png",
+    "icon": "./assets/icons/electromagnetic-science-pack.png",
     "isParameter": false
   },
   {
@@ -7643,7 +7643,7 @@
     "primaryProductId": "electromagnetic-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/electromagnetic-science-pack.png",
+    "icon": "./assets/icons/electromagnetic-science-pack.png",
     "isParameter": false
   },
   {
@@ -7680,7 +7680,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -7717,7 +7717,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -7754,7 +7754,7 @@
     "primaryProductId": "crude-oil",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-a[crude-oil]",
-    "icon": "assets/factorio/generated-icons/empty-crude-oil-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -7865,7 +7865,7 @@
     "primaryProductId": "heavy-oil",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-d[heavy-oil]",
-    "icon": "assets/factorio/generated-icons/empty-heavy-oil-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -7902,7 +7902,7 @@
     "primaryProductId": "light-oil",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-c[light-oil]",
-    "icon": "assets/factorio/generated-icons/empty-light-oil-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -7939,7 +7939,7 @@
     "primaryProductId": "lubricant",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-e[lubricant]",
-    "icon": "assets/factorio/generated-icons/empty-lubricant-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -8008,7 +8008,7 @@
     "primaryProductId": "petroleum-gas",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-b[petroleum-gas]",
-    "icon": "assets/factorio/generated-icons/empty-petroleum-gas-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -8045,7 +8045,7 @@
     "primaryProductId": "sulfuric-acid",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-b[oil]-f[sulfuric-acid]",
-    "icon": "assets/factorio/generated-icons/empty-sulfuric-acid-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -8082,7 +8082,7 @@
     "primaryProductId": "water",
     "subgroup": "empty-barrel",
     "order": "a[fluid]-a[water]-a[water]",
-    "icon": "assets/factorio/generated-icons/empty-water-barrel.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -8156,7 +8156,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -8282,7 +8282,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -8324,7 +8324,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -8408,7 +8408,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -8450,7 +8450,7 @@
     "primaryProductId": "explosive-cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosive-cannon-shell.png",
+    "icon": "./assets/icons/explosive-cannon-shell.png",
     "isParameter": false
   },
   {
@@ -8492,7 +8492,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -8529,7 +8529,7 @@
     "primaryProductId": "explosive-rocket",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosive-rocket.png",
+    "icon": "./assets/icons/explosive-rocket.png",
     "isParameter": false
   },
   {
@@ -8566,7 +8566,7 @@
     "primaryProductId": "rocket",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket.png",
+    "icon": "./assets/icons/rocket.png",
     "isParameter": false
   },
   {
@@ -8603,7 +8603,7 @@
     "primaryProductId": "explosive-uranium-cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosive-uranium-cannon-shell.png",
+    "icon": "./assets/icons/explosive-uranium-cannon-shell.png",
     "isParameter": false
   },
   {
@@ -8640,7 +8640,7 @@
     "primaryProductId": "explosive-cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosive-cannon-shell.png",
+    "icon": "./assets/icons/explosive-cannon-shell.png",
     "isParameter": false
   },
   {
@@ -8682,7 +8682,7 @@
     "primaryProductId": "explosives",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosives.png",
+    "icon": "./assets/icons/explosives.png",
     "isParameter": false
   },
   {
@@ -8714,7 +8714,7 @@
     "primaryProductId": "explosives",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosives.png",
+    "icon": "./assets/icons/explosives.png",
     "isParameter": false
   },
   {
@@ -8788,7 +8788,7 @@
     "primaryProductId": "express-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/express-transport-belt.png",
+    "icon": "./assets/icons/express-transport-belt.png",
     "isParameter": false
   },
   {
@@ -8835,7 +8835,7 @@
     "primaryProductId": "express-splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/express-splitter.png",
+    "icon": "./assets/icons/express-splitter.png",
     "isParameter": false
   },
   {
@@ -8877,7 +8877,7 @@
     "primaryProductId": "fast-splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-splitter.png",
+    "icon": "./assets/icons/fast-splitter.png",
     "isParameter": false
   },
   {
@@ -8919,7 +8919,7 @@
     "primaryProductId": "express-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/express-transport-belt.png",
+    "icon": "./assets/icons/express-transport-belt.png",
     "isParameter": false
   },
   {
@@ -8956,7 +8956,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -8998,7 +8998,7 @@
     "primaryProductId": "express-underground-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/express-underground-belt.png",
+    "icon": "./assets/icons/express-underground-belt.png",
     "isParameter": false
   },
   {
@@ -9035,7 +9035,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -9077,7 +9077,7 @@
     "primaryProductId": "fast-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-inserter.png",
+    "icon": "./assets/icons/fast-inserter.png",
     "isParameter": false
   },
   {
@@ -9119,7 +9119,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -9193,7 +9193,7 @@
     "primaryProductId": "fast-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-transport-belt.png",
+    "icon": "./assets/icons/fast-transport-belt.png",
     "isParameter": false
   },
   {
@@ -9235,7 +9235,7 @@
     "primaryProductId": "fast-splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-splitter.png",
+    "icon": "./assets/icons/fast-splitter.png",
     "isParameter": false
   },
   {
@@ -9277,7 +9277,7 @@
     "primaryProductId": "splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/splitter.png",
+    "icon": "./assets/icons/splitter.png",
     "isParameter": false
   },
   {
@@ -9314,7 +9314,7 @@
     "primaryProductId": "fast-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-transport-belt.png",
+    "icon": "./assets/icons/fast-transport-belt.png",
     "isParameter": false
   },
   {
@@ -9351,7 +9351,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -9388,7 +9388,7 @@
     "primaryProductId": "fast-underground-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fast-underground-belt.png",
+    "icon": "./assets/icons/fast-underground-belt.png",
     "isParameter": false
   },
   {
@@ -9425,7 +9425,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -9457,7 +9457,7 @@
     "primaryProductId": "firearm-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/firearm-magazine.png",
+    "icon": "./assets/icons/firearm-magazine.png",
     "isParameter": false
   },
   {
@@ -9489,7 +9489,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -9537,7 +9537,7 @@
     "primaryProductId": "raw-fish",
     "subgroup": "nauvis-agriculture",
     "order": "b[nauvis-agriculture]-b[fish-breeding]",
-    "icon": "assets/factorio/generated-icons/fish-breeding.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -9621,7 +9621,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -9658,7 +9658,7 @@
     "primaryProductId": "flamethrower",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flamethrower.png",
+    "icon": "./assets/icons/flamethrower.png",
     "isParameter": false
   },
   {
@@ -9695,7 +9695,7 @@
     "primaryProductId": "flamethrower-ammo",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flamethrower-ammo.png",
+    "icon": "./assets/icons/flamethrower-ammo.png",
     "isParameter": false
   },
   {
@@ -9727,7 +9727,7 @@
     "primaryProductId": "flamethrower-ammo",
     "subgroup": "ammo",
     "order": null,
-    "icon": "assets/factorio/generated-icons/flamethrower-ammo.png",
+    "icon": "./assets/icons/flamethrower-ammo.png",
     "isParameter": false
   },
   {
@@ -9764,7 +9764,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -9811,7 +9811,7 @@
     "primaryProductId": "flamethrower-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flamethrower-turret.png",
+    "icon": "./assets/icons/flamethrower-turret.png",
     "isParameter": false
   },
   {
@@ -9858,7 +9858,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -9905,7 +9905,7 @@
     "primaryProductId": "fluid-wagon",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fluid-wagon.png",
+    "icon": "./assets/icons/fluid-wagon.png",
     "isParameter": false
   },
   {
@@ -9952,7 +9952,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -10068,7 +10068,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -10100,7 +10100,7 @@
     "primaryProductId": "fluoroketone-cold",
     "subgroup": "aquilo-processes",
     "order": "b[fluoroketone]-b[fluoroketone-cooling]",
-    "icon": "assets/factorio/generated-icons/fluoroketone-cooling.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -10169,7 +10169,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -10216,7 +10216,7 @@
     "primaryProductId": "flying-robot-frame",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flying-robot-frame.png",
+    "icon": "./assets/icons/flying-robot-frame.png",
     "isParameter": false
   },
   {
@@ -10263,7 +10263,7 @@
     "primaryProductId": "electric-engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electric-engine-unit.png",
+    "icon": "./assets/icons/electric-engine-unit.png",
     "isParameter": false
   },
   {
@@ -10315,7 +10315,7 @@
     "primaryProductId": "foundation",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/foundation.png",
+    "icon": "./assets/icons/foundation.png",
     "isParameter": false
   },
   {
@@ -10362,7 +10362,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -10420,7 +10420,7 @@
     "primaryProductId": "foundry",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/foundry.png",
+    "icon": "./assets/icons/foundry.png",
     "isParameter": false
   },
   {
@@ -10467,7 +10467,7 @@
     "primaryProductId": "tungsten-carbide",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-carbide.png",
+    "icon": "./assets/icons/tungsten-carbide.png",
     "isParameter": false
   },
   {
@@ -10515,7 +10515,7 @@
     "primaryProductId": "fusion-generator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fusion-generator.png",
+    "icon": "./assets/icons/fusion-generator.png",
     "isParameter": false
   },
   {
@@ -10557,7 +10557,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -10599,7 +10599,7 @@
     "primaryProductId": "fusion-power-cell",
     "subgroup": "aquilo-processes",
     "order": "c[lithium]-d[fusion-power-cell]",
-    "icon": "assets/factorio/generated-icons/fusion-power-cell.png",
+    "icon": "./assets/icons/fusion-power-cell.png",
     "isParameter": false
   },
   {
@@ -10631,7 +10631,7 @@
     "primaryProductId": "fusion-power-cell",
     "subgroup": "aquilo-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/fusion-power-cell.png",
+    "icon": "./assets/icons/fusion-power-cell.png",
     "isParameter": false
   },
   {
@@ -10679,7 +10679,7 @@
     "primaryProductId": "fusion-reactor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/fusion-reactor.png",
+    "icon": "./assets/icons/fusion-reactor.png",
     "isParameter": false
   },
   {
@@ -10835,7 +10835,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -10877,7 +10877,7 @@
     "primaryProductId": "gate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/gate.png",
+    "icon": "./assets/icons/gate.png",
     "isParameter": false
   },
   {
@@ -10919,7 +10919,7 @@
     "primaryProductId": "stone-wall",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-wall.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -10956,7 +10956,7 @@
     "primaryProductId": "grenade",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/grenade.png",
+    "icon": "./assets/icons/grenade.png",
     "isParameter": false
   },
   {
@@ -10993,7 +10993,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -11035,7 +11035,7 @@
     "primaryProductId": "gun-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/gun-turret.png",
+    "icon": "./assets/icons/gun-turret.png",
     "isParameter": false
   },
   {
@@ -11077,7 +11077,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -11109,7 +11109,7 @@
     "primaryProductId": "hazard-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/hazard-concrete.png",
+    "icon": "./assets/icons/hazard-concrete.png",
     "isParameter": false
   },
   {
@@ -11141,7 +11141,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -11183,7 +11183,7 @@
     "primaryProductId": "heat-exchanger",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heat-exchanger.png",
+    "icon": "./assets/icons/heat-exchanger.png",
     "isParameter": false
   },
   {
@@ -11225,7 +11225,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -11262,7 +11262,7 @@
     "primaryProductId": "heat-interface",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heat-interface.png",
+    "icon": "./assets/icons/heat-interface.png",
     "isParameter": false
   },
   {
@@ -11299,7 +11299,7 @@
     "primaryProductId": "heat-pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heat-pipe.png",
+    "icon": "./assets/icons/heat-pipe.png",
     "isParameter": false
   },
   {
@@ -11336,7 +11336,7 @@
     "primaryProductId": "heat-pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heat-pipe.png",
+    "icon": "./assets/icons/heat-pipe.png",
     "isParameter": false
   },
   {
@@ -11373,7 +11373,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -11415,7 +11415,7 @@
     "primaryProductId": "heating-tower",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heating-tower.png",
+    "icon": "./assets/icons/heating-tower.png",
     "isParameter": false
   },
   {
@@ -11457,7 +11457,7 @@
     "primaryProductId": "boiler",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/boiler.png",
+    "icon": "./assets/icons/boiler.png",
     "isParameter": false
   },
   {
@@ -11494,7 +11494,7 @@
     "primaryProductId": "heavy-armor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/heavy-armor.png",
+    "icon": "./assets/icons/heavy-armor.png",
     "isParameter": false
   },
   {
@@ -11531,7 +11531,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -11568,7 +11568,7 @@
     "primaryProductId": "heavy-oil-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-d[heavy-oil]",
-    "icon": "assets/factorio/generated-icons/heavy-oil-barrel.png",
+    "icon": "./assets/icons/heavy-oil-barrel.png",
     "isParameter": false
   },
   {
@@ -11600,7 +11600,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -11637,7 +11637,7 @@
     "primaryProductId": "light-oil",
     "subgroup": "fluid-recipes",
     "order": "b[fluid-chemistry]-a[heavy-oil-cracking]",
-    "icon": "assets/factorio/generated-icons/heavy-oil-cracking.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -11669,7 +11669,7 @@
     "primaryProductId": "holmium-ore",
     "subgroup": "fulgora-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-ore.png",
+    "icon": "./assets/icons/holmium-ore.png",
     "isParameter": false
   },
   {
@@ -11701,7 +11701,7 @@
     "primaryProductId": "holmium-plate",
     "subgroup": "fulgora-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "icon": "./assets/icons/holmium-plate.png",
     "isParameter": false
   },
   {
@@ -11733,7 +11733,7 @@
     "primaryProductId": "holmium-plate",
     "subgroup": "fulgora-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "icon": "./assets/icons/holmium-plate.png",
     "isParameter": false
   },
   {
@@ -11775,7 +11775,7 @@
     "primaryProductId": "holmium-solution",
     "subgroup": "fulgora-processes",
     "order": "b[holmium]-b[holmium-solution]",
-    "icon": "assets/factorio/generated-icons/holmium-solution.png",
+    "icon": "./assets/icons/holmium-solution.png",
     "isParameter": false
   },
   {
@@ -11807,7 +11807,7 @@
     "primaryProductId": "water",
     "subgroup": "fluid-recipes",
     "order": "d[other-chemistry]-c[ice-melting]",
-    "icon": "assets/factorio/generated-icons/ice-melting.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -11844,7 +11844,7 @@
     "primaryProductId": "ice-platform",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/ice-platform.png",
+    "icon": "./assets/icons/ice-platform.png",
     "isParameter": false
   },
   {
@@ -11876,7 +11876,7 @@
     "primaryProductId": "ice",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/ice.png",
+    "icon": "./assets/icons/ice.png",
     "isParameter": false
   },
   {
@@ -11908,7 +11908,7 @@
     "primaryProductId": "ice",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/ice.png",
+    "icon": "./assets/icons/ice.png",
     "isParameter": false
   },
   {
@@ -11977,7 +11977,7 @@
     "primaryProductId": "infinity-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/infinity-chest.png",
+    "icon": "./assets/icons/infinity-chest.png",
     "isParameter": false
   },
   {
@@ -12014,7 +12014,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -12051,7 +12051,7 @@
     "primaryProductId": "infinity-pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/infinity-pipe.png",
+    "icon": "./assets/icons/infinity-pipe.png",
     "isParameter": false
   },
   {
@@ -12088,7 +12088,7 @@
     "primaryProductId": "pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pipe.png",
+    "icon": "./assets/icons/pipe.png",
     "isParameter": false
   },
   {
@@ -12130,7 +12130,7 @@
     "primaryProductId": "inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/inserter.png",
+    "icon": "./assets/icons/inserter.png",
     "isParameter": false
   },
   {
@@ -12172,7 +12172,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -12215,7 +12215,7 @@
     "primaryProductId": "iron-bacteria",
     "subgroup": "agriculture-processes",
     "order": "b[agriculture]-d[bacteria]-a[iron-bacteria]",
-    "icon": "assets/factorio/generated-icons/iron-bacteria.png",
+    "icon": "./assets/icons/iron-bacteria.png",
     "isParameter": false
   },
   {
@@ -12258,7 +12258,7 @@
     "primaryProductId": "iron-bacteria",
     "subgroup": "agriculture-processes",
     "order": "b[agriculture]-d[bacteria]-b[iron-bacteria-cultivation]",
-    "icon": "assets/factorio/generated-icons/iron-bacteria-cultivation.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -12290,7 +12290,7 @@
     "primaryProductId": "iron-bacteria",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-bacteria.png",
+    "icon": "./assets/icons/iron-bacteria.png",
     "isParameter": false
   },
   {
@@ -12322,7 +12322,7 @@
     "primaryProductId": "iron-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-chest.png",
+    "icon": "./assets/icons/iron-chest.png",
     "isParameter": false
   },
   {
@@ -12354,7 +12354,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -12386,7 +12386,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -12418,7 +12418,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -12450,7 +12450,7 @@
     "primaryProductId": "iron-ore",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-ore.png",
+    "icon": "./assets/icons/iron-ore.png",
     "isParameter": false
   },
   {
@@ -12482,7 +12482,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -12514,7 +12514,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -12546,7 +12546,7 @@
     "primaryProductId": "iron-stick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-stick.png",
+    "icon": "./assets/icons/iron-stick.png",
     "isParameter": false
   },
   {
@@ -12578,7 +12578,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -12642,7 +12642,7 @@
     "primaryProductId": "jelly",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/jelly.png",
+    "icon": "./assets/icons/jelly.png",
     "isParameter": false
   },
   {
@@ -12679,7 +12679,7 @@
     "primaryProductId": "jellynut-seed",
     "subgroup": "agriculture-processes",
     "order": "a[seeds]-b[jellynut-processing]",
-    "icon": "assets/factorio/generated-icons/jellynut-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -12711,7 +12711,7 @@
     "primaryProductId": "jellynut",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/jellynut.png",
+    "icon": "./assets/icons/jellynut.png",
     "isParameter": false
   },
   {
@@ -12743,7 +12743,7 @@
     "primaryProductId": "jellynut-seed",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/jellynut-seed.png",
+    "icon": "./assets/icons/jellynut-seed.png",
     "isParameter": false
   },
   {
@@ -12785,7 +12785,7 @@
     "primaryProductId": "uranium-235",
     "subgroup": "uranium-processing",
     "order": "b[uranium-products]-c[kovarex-enrichment-process]",
-    "icon": "assets/factorio/generated-icons/kovarex-enrichment-process.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -12827,7 +12827,7 @@
     "primaryProductId": "lab",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/lab.png",
+    "icon": "./assets/icons/lab.png",
     "isParameter": false
   },
   {
@@ -12869,7 +12869,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -12906,7 +12906,7 @@
     "primaryProductId": "land-mine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/land-mine.png",
+    "icon": "./assets/icons/land-mine.png",
     "isParameter": false
   },
   {
@@ -12943,7 +12943,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -12975,7 +12975,7 @@
     "primaryProductId": "landfill",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/landfill.png",
+    "icon": "./assets/icons/landfill.png",
     "isParameter": false
   },
   {
@@ -13007,7 +13007,7 @@
     "primaryProductId": "landfill",
     "subgroup": "terrain",
     "order": null,
-    "icon": "assets/factorio/generated-icons/landfill.png",
+    "icon": "./assets/icons/landfill.png",
     "isParameter": false
   },
   {
@@ -13039,7 +13039,7 @@
     "primaryProductId": "lane-splitter",
     "subgroup": "other",
     "order": null,
-    "icon": "assets/factorio/generated-icons/lane-splitter.png",
+    "icon": "./assets/icons/lane-splitter.png",
     "isParameter": false
   },
   {
@@ -13081,7 +13081,7 @@
     "primaryProductId": "laser-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/laser-turret.png",
+    "icon": "./assets/icons/laser-turret.png",
     "isParameter": false
   },
   {
@@ -13123,7 +13123,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -13155,7 +13155,7 @@
     "primaryProductId": "light-armor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/light-armor.png",
+    "icon": "./assets/icons/light-armor.png",
     "isParameter": false
   },
   {
@@ -13187,7 +13187,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -13224,7 +13224,7 @@
     "primaryProductId": "light-oil-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-c[light-oil]",
-    "icon": "assets/factorio/generated-icons/light-oil-barrel.png",
+    "icon": "./assets/icons/light-oil-barrel.png",
     "isParameter": false
   },
   {
@@ -13256,7 +13256,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -13293,7 +13293,7 @@
     "primaryProductId": "petroleum-gas",
     "subgroup": "fluid-recipes",
     "order": "b[fluid-chemistry]-b[light-oil-cracking]",
-    "icon": "assets/factorio/generated-icons/light-oil-cracking.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -13346,7 +13346,7 @@
     "primaryProductId": "lightning-collector",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/lightning-collector.png",
+    "icon": "./assets/icons/lightning-collector.png",
     "isParameter": false
   },
   {
@@ -13388,7 +13388,7 @@
     "primaryProductId": "lightning-rod",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/lightning-rod.png",
+    "icon": "./assets/icons/lightning-rod.png",
     "isParameter": false
   },
   {
@@ -13436,7 +13436,7 @@
     "primaryProductId": "lightning-rod",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/lightning-rod.png",
+    "icon": "./assets/icons/lightning-rod.png",
     "isParameter": false
   },
   {
@@ -13478,7 +13478,7 @@
     "primaryProductId": "copper-cable",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-cable.png",
+    "icon": "./assets/icons/copper-cable.png",
     "isParameter": false
   },
   {
@@ -13510,7 +13510,7 @@
     "primaryProductId": "linked-belt",
     "subgroup": "other",
     "order": null,
-    "icon": "assets/factorio/generated-icons/linked-belt.png",
+    "icon": "./assets/icons/linked-belt.png",
     "isParameter": false
   },
   {
@@ -13542,7 +13542,7 @@
     "primaryProductId": "linked-chest",
     "subgroup": "other",
     "order": null,
-    "icon": "assets/factorio/generated-icons/linked-chest.png",
+    "icon": "./assets/icons/linked-chest.png",
     "isParameter": false
   },
   {
@@ -13584,7 +13584,7 @@
     "primaryProductId": "lithium",
     "subgroup": "aquilo-processes",
     "order": "c[lithium]-a[lithium]",
-    "icon": "assets/factorio/generated-icons/lithium.png",
+    "icon": "./assets/icons/lithium.png",
     "isParameter": false
   },
   {
@@ -13616,7 +13616,7 @@
     "primaryProductId": "lithium-plate",
     "subgroup": "aquilo-processes",
     "order": "c[lithium]-b[lithium-plate]",
-    "icon": "assets/factorio/generated-icons/lithium-plate.png",
+    "icon": "./assets/icons/lithium-plate.png",
     "isParameter": false
   },
   {
@@ -13648,7 +13648,7 @@
     "primaryProductId": "lithium-plate",
     "subgroup": "aquilo-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/lithium-plate.png",
+    "icon": "./assets/icons/lithium-plate.png",
     "isParameter": false
   },
   {
@@ -13680,7 +13680,7 @@
     "primaryProductId": "lithium",
     "subgroup": "aquilo-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/lithium.png",
+    "icon": "./assets/icons/lithium.png",
     "isParameter": false
   },
   {
@@ -13732,7 +13732,7 @@
     "primaryProductId": "loader",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/loader.png",
+    "icon": "./assets/icons/loader.png",
     "isParameter": false
   },
   {
@@ -13784,7 +13784,7 @@
     "primaryProductId": "inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/inserter.png",
+    "icon": "./assets/icons/inserter.png",
     "isParameter": false
   },
   {
@@ -13826,7 +13826,7 @@
     "primaryProductId": "locomotive",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/locomotive.png",
+    "icon": "./assets/icons/locomotive.png",
     "isParameter": false
   },
   {
@@ -13868,7 +13868,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -13905,7 +13905,7 @@
     "primaryProductId": "logistic-robot",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/logistic-robot.png",
+    "icon": "./assets/icons/logistic-robot.png",
     "isParameter": false
   },
   {
@@ -13942,7 +13942,7 @@
     "primaryProductId": "flying-robot-frame",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/flying-robot-frame.png",
+    "icon": "./assets/icons/flying-robot-frame.png",
     "isParameter": false
   },
   {
@@ -13979,7 +13979,7 @@
     "primaryProductId": "logistic-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/logistic-science-pack.png",
+    "icon": "./assets/icons/logistic-science-pack.png",
     "isParameter": false
   },
   {
@@ -14011,7 +14011,7 @@
     "primaryProductId": "logistic-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/logistic-science-pack.png",
+    "icon": "./assets/icons/logistic-science-pack.png",
     "isParameter": false
   },
   {
@@ -14053,7 +14053,7 @@
     "primaryProductId": "long-handed-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/long-handed-inserter.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -14095,7 +14095,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -14137,7 +14137,7 @@
     "primaryProductId": "low-density-structure",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/low-density-structure.png",
+    "icon": "./assets/icons/low-density-structure.png",
     "isParameter": false
   },
   {
@@ -14179,7 +14179,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -14211,7 +14211,7 @@
     "primaryProductId": "lubricant",
     "subgroup": "fluid-recipes",
     "order": "c[oil-products]-a[lubricant]",
-    "icon": "assets/factorio/generated-icons/lubricant.png",
+    "icon": "./assets/icons/lubricant.png",
     "isParameter": false
   },
   {
@@ -14248,7 +14248,7 @@
     "primaryProductId": "lubricant-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-e[lubricant]",
-    "icon": "assets/factorio/generated-icons/lubricant-barrel.png",
+    "icon": "./assets/icons/lubricant-barrel.png",
     "isParameter": false
   },
   {
@@ -14280,7 +14280,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -14332,7 +14332,7 @@
     "primaryProductId": "mech-armor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/mech-armor.png",
+    "icon": "./assets/icons/mech-armor.png",
     "isParameter": false
   },
   {
@@ -14426,7 +14426,7 @@
     "primaryProductId": "medium-electric-pole",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/medium-electric-pole.png",
+    "icon": "./assets/icons/medium-electric-pole.png",
     "isParameter": false
   },
   {
@@ -14468,7 +14468,7 @@
     "primaryProductId": "iron-stick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-stick.png",
+    "icon": "./assets/icons/iron-stick.png",
     "isParameter": false
   },
   {
@@ -14500,7 +14500,7 @@
     "primaryProductId": "metallic-asteroid-chunk",
     "subgroup": "space-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/metallic-asteroid-chunk.png",
+    "icon": "./assets/icons/metallic-asteroid-chunk.png",
     "isParameter": false
   },
   {
@@ -14537,7 +14537,7 @@
     "primaryProductId": "iron-ore",
     "subgroup": "space-crushing",
     "order": "b-a-a",
-    "icon": "assets/factorio/generated-icons/metallic-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -14579,7 +14579,7 @@
     "primaryProductId": "metallic-asteroid-chunk",
     "subgroup": "space-crushing",
     "order": "b-b-a",
-    "icon": "assets/factorio/generated-icons/metallic-asteroid-reprocessing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -14627,7 +14627,7 @@
     "primaryProductId": "metallurgic-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/metallurgic-science-pack.png",
+    "icon": "./assets/icons/metallurgic-science-pack.png",
     "isParameter": false
   },
   {
@@ -14659,7 +14659,7 @@
     "primaryProductId": "metallurgic-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/metallurgic-science-pack.png",
+    "icon": "./assets/icons/metallurgic-science-pack.png",
     "isParameter": false
   },
   {
@@ -14701,7 +14701,7 @@
     "primaryProductId": "military-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/military-science-pack.png",
+    "icon": "./assets/icons/military-science-pack.png",
     "isParameter": false
   },
   {
@@ -14733,7 +14733,7 @@
     "primaryProductId": "military-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/military-science-pack.png",
+    "icon": "./assets/icons/military-science-pack.png",
     "isParameter": false
   },
   {
@@ -14770,7 +14770,7 @@
     "primaryProductId": "modular-armor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/modular-armor.png",
+    "icon": "./assets/icons/modular-armor.png",
     "isParameter": false
   },
   {
@@ -14807,7 +14807,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -14844,7 +14844,7 @@
     "primaryProductId": "molten-copper",
     "subgroup": "vulcanus-processes",
     "order": "a[melting]-c[molten-copper]",
-    "icon": "assets/factorio/generated-icons/molten-copper.png",
+    "icon": "./assets/icons/molten-copper.png",
     "isParameter": false
   },
   {
@@ -14886,7 +14886,7 @@
     "primaryProductId": "molten-copper",
     "subgroup": "vulcanus-processes",
     "order": "a[melting]-a[lava-b]",
-    "icon": "assets/factorio/generated-icons/molten-copper-from-lava.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -14923,7 +14923,7 @@
     "primaryProductId": "molten-iron",
     "subgroup": "vulcanus-processes",
     "order": "a[melting]-b[molten-iron]",
-    "icon": "assets/factorio/generated-icons/molten-iron.png",
+    "icon": "./assets/icons/molten-iron.png",
     "isParameter": false
   },
   {
@@ -14965,7 +14965,7 @@
     "primaryProductId": "molten-iron",
     "subgroup": "vulcanus-processes",
     "order": "a[melting]-a[lava-a]",
-    "icon": "assets/factorio/generated-icons/molten-iron-from-lava.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15039,7 +15039,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -15076,7 +15076,7 @@
     "primaryProductId": "nuclear-fuel",
     "subgroup": "uranium-processing",
     "order": "b[uranium-products]-d[nuclear-fuel]",
-    "icon": "assets/factorio/generated-icons/nuclear-fuel.png",
+    "icon": "./assets/icons/nuclear-fuel.png",
     "isParameter": false
   },
   {
@@ -15145,7 +15145,7 @@
     "primaryProductId": "uranium-238",
     "subgroup": "uranium-processing",
     "order": "b[uranium-products]-b[nuclear-fuel-reprocessing]",
-    "icon": "assets/factorio/generated-icons/nuclear-fuel-reprocessing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15192,7 +15192,7 @@
     "primaryProductId": "nuclear-reactor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/nuclear-reactor.png",
+    "icon": "./assets/icons/nuclear-reactor.png",
     "isParameter": false
   },
   {
@@ -15239,7 +15239,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -15271,7 +15271,7 @@
     "primaryProductId": "nutrients",
     "subgroup": "agriculture-processes",
     "order": "c[nutrients]-e[nutrients-from-bioflux]",
-    "icon": "assets/factorio/generated-icons/nutrients-from-bioflux.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15303,7 +15303,7 @@
     "primaryProductId": "nutrients",
     "subgroup": "nauvis-agriculture",
     "order": "b[nauvis-agriculture]-d[nutrients-from-biter-egg]",
-    "icon": "assets/factorio/generated-icons/nutrients-from-biter-egg.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15335,7 +15335,7 @@
     "primaryProductId": "nutrients",
     "subgroup": "nauvis-agriculture",
     "order": "b[nauvis-agriculture]-c[nutrients-from-fish]",
-    "icon": "assets/factorio/generated-icons/nutrients-from-fish.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15367,7 +15367,7 @@
     "primaryProductId": "nutrients",
     "subgroup": "agriculture-processes",
     "order": "c[nutrients]-c[nutrients-from-spoilage]",
-    "icon": "assets/factorio/generated-icons/nutrients-from-spoilage.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15399,7 +15399,7 @@
     "primaryProductId": "nutrients",
     "subgroup": "agriculture-processes",
     "order": "c[nutrients]-d[nutrients-from-yumako-mash]",
-    "icon": "assets/factorio/generated-icons/nutrients-from-yumako-mash.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15431,7 +15431,7 @@
     "primaryProductId": "spoilage",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/spoilage.png",
+    "icon": "./assets/icons/spoilage.png",
     "isParameter": false
   },
   {
@@ -15468,7 +15468,7 @@
     "primaryProductId": "offshore-pump",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/offshore-pump.png",
+    "icon": "./assets/icons/offshore-pump.png",
     "isParameter": false
   },
   {
@@ -15505,7 +15505,7 @@
     "primaryProductId": "pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pipe.png",
+    "icon": "./assets/icons/pipe.png",
     "isParameter": false
   },
   {
@@ -15557,7 +15557,7 @@
     "primaryProductId": "oil-refinery",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/oil-refinery.png",
+    "icon": "./assets/icons/oil-refinery.png",
     "isParameter": false
   },
   {
@@ -15609,7 +15609,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -15731,7 +15731,7 @@
     "primaryProductId": "overgrowth-jellynut-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/overgrowth-jellynut-soil.png",
+    "icon": "./assets/icons/overgrowth-jellynut-soil.png",
     "isParameter": false
   },
   {
@@ -15778,7 +15778,7 @@
     "primaryProductId": "artificial-jellynut-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artificial-jellynut-soil.png",
+    "icon": "./assets/icons/artificial-jellynut-soil.png",
     "isParameter": false
   },
   {
@@ -15836,7 +15836,7 @@
     "primaryProductId": "overgrowth-yumako-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/overgrowth-yumako-soil.png",
+    "icon": "./assets/icons/overgrowth-yumako-soil.png",
     "isParameter": false
   },
   {
@@ -15883,7 +15883,7 @@
     "primaryProductId": "artificial-yumako-soil",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/artificial-yumako-soil.png",
+    "icon": "./assets/icons/artificial-yumako-soil.png",
     "isParameter": false
   },
   {
@@ -15915,7 +15915,7 @@
     "primaryProductId": "oxide-asteroid-chunk",
     "subgroup": "space-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/oxide-asteroid-chunk.png",
+    "icon": "./assets/icons/oxide-asteroid-chunk.png",
     "isParameter": false
   },
   {
@@ -15952,7 +15952,7 @@
     "primaryProductId": "ice",
     "subgroup": "space-crushing",
     "order": "b-a-c",
-    "icon": "assets/factorio/generated-icons/oxide-asteroid-crushing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -15994,7 +15994,7 @@
     "primaryProductId": "oxide-asteroid-chunk",
     "subgroup": "space-crushing",
     "order": "b-b-c",
-    "icon": "assets/factorio/generated-icons/oxide-asteroid-reprocessing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -16236,7 +16236,7 @@
     "primaryProductId": "passive-provider-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/passive-provider-chest.png",
+    "icon": "./assets/icons/passive-provider-chest.png",
     "isParameter": false
   },
   {
@@ -16278,7 +16278,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -16326,7 +16326,7 @@
     "primaryProductId": "pentapod-egg",
     "subgroup": "agriculture-processes",
     "order": "d[organic-processing]-a[pentapod-egg]",
-    "icon": "assets/factorio/generated-icons/pentapod-egg.png",
+    "icon": "./assets/icons/pentapod-egg.png",
     "isParameter": false
   },
   {
@@ -16358,7 +16358,7 @@
     "primaryProductId": "pentapod-egg",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/pentapod-egg.png",
+    "icon": "./assets/icons/pentapod-egg.png",
     "isParameter": false
   },
   {
@@ -16442,7 +16442,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -16536,7 +16536,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -16657,7 +16657,7 @@
     "primaryProductId": "petroleum-gas-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-b[petroleum-gas]",
-    "icon": "assets/factorio/generated-icons/petroleum-gas-barrel.png",
+    "icon": "./assets/icons/petroleum-gas-barrel.png",
     "isParameter": false
   },
   {
@@ -16689,7 +16689,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -16731,7 +16731,7 @@
     "primaryProductId": "piercing-rounds-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/piercing-rounds-magazine.png",
+    "icon": "./assets/icons/piercing-rounds-magazine.png",
     "isParameter": false
   },
   {
@@ -16773,7 +16773,7 @@
     "primaryProductId": "firearm-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/firearm-magazine.png",
+    "icon": "./assets/icons/firearm-magazine.png",
     "isParameter": false
   },
   {
@@ -16889,7 +16889,7 @@
     "primaryProductId": "pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pipe.png",
+    "icon": "./assets/icons/pipe.png",
     "isParameter": false
   },
   {
@@ -16921,7 +16921,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -16958,7 +16958,7 @@
     "primaryProductId": "pipe-to-ground",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pipe-to-ground.png",
+    "icon": "./assets/icons/pipe-to-ground.png",
     "isParameter": false
   },
   {
@@ -16995,7 +16995,7 @@
     "primaryProductId": "pipe",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pipe.png",
+    "icon": "./assets/icons/pipe.png",
     "isParameter": false
   },
   {
@@ -17032,7 +17032,7 @@
     "primaryProductId": "pistol",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pistol.png",
+    "icon": "./assets/icons/pistol.png",
     "isParameter": false
   },
   {
@@ -17069,7 +17069,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -17106,7 +17106,7 @@
     "primaryProductId": "plastic-bar",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/plastic-bar.png",
+    "icon": "./assets/icons/plastic-bar.png",
     "isParameter": false
   },
   {
@@ -17138,7 +17138,7 @@
     "primaryProductId": "plastic-bar",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/plastic-bar.png",
+    "icon": "./assets/icons/plastic-bar.png",
     "isParameter": false
   },
   {
@@ -17180,7 +17180,7 @@
     "primaryProductId": "poison-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/poison-capsule.png",
+    "icon": "./assets/icons/poison-capsule.png",
     "isParameter": false
   },
   {
@@ -17222,7 +17222,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -17264,7 +17264,7 @@
     "primaryProductId": "power-armor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/power-armor.png",
+    "icon": "./assets/icons/power-armor.png",
     "isParameter": false
   },
   {
@@ -17368,7 +17368,7 @@
     "primaryProductId": "efficiency-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/efficiency-module.png",
+    "icon": "./assets/icons/efficiency-module.png",
     "isParameter": false
   },
   {
@@ -17410,7 +17410,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -17452,7 +17452,7 @@
     "primaryProductId": "power-switch",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/power-switch.png",
+    "icon": "./assets/icons/power-switch.png",
     "isParameter": false
   },
   {
@@ -17494,7 +17494,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -17536,7 +17536,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -17573,7 +17573,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -17615,7 +17615,7 @@
     "primaryProductId": "production-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/production-science-pack.png",
+    "icon": "./assets/icons/production-science-pack.png",
     "isParameter": false
   },
   {
@@ -17647,7 +17647,7 @@
     "primaryProductId": "production-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/production-science-pack.png",
+    "icon": "./assets/icons/production-science-pack.png",
     "isParameter": false
   },
   {
@@ -17684,7 +17684,7 @@
     "primaryProductId": "productivity-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/productivity-module.png",
+    "icon": "./assets/icons/productivity-module.png",
     "isParameter": false
   },
   {
@@ -17726,7 +17726,7 @@
     "primaryProductId": "productivity-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/productivity-module-2.png",
+    "icon": "./assets/icons/productivity-module-2.png",
     "isParameter": false
   },
   {
@@ -17768,7 +17768,7 @@
     "primaryProductId": "productivity-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/productivity-module.png",
+    "icon": "./assets/icons/productivity-module.png",
     "isParameter": false
   },
   {
@@ -17815,7 +17815,7 @@
     "primaryProductId": "productivity-module-3",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/productivity-module-3.png",
+    "icon": "./assets/icons/productivity-module-3.png",
     "isParameter": false
   },
   {
@@ -17862,7 +17862,7 @@
     "primaryProductId": "productivity-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/productivity-module-2.png",
+    "icon": "./assets/icons/productivity-module-2.png",
     "isParameter": false
   },
   {
@@ -17899,7 +17899,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -17946,7 +17946,7 @@
     "primaryProductId": "programmable-speaker",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/programmable-speaker.png",
+    "icon": "./assets/icons/programmable-speaker.png",
     "isParameter": false
   },
   {
@@ -17993,7 +17993,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -18025,7 +18025,7 @@
     "primaryProductId": "promethium-asteroid-chunk",
     "subgroup": "space-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/promethium-asteroid-chunk.png",
+    "icon": "./assets/icons/promethium-asteroid-chunk.png",
     "isParameter": false
   },
   {
@@ -18073,7 +18073,7 @@
     "primaryProductId": "promethium-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/promethium-science-pack.png",
+    "icon": "./assets/icons/promethium-science-pack.png",
     "isParameter": false
   },
   {
@@ -18105,7 +18105,7 @@
     "primaryProductId": "promethium-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/promethium-science-pack.png",
+    "icon": "./assets/icons/promethium-science-pack.png",
     "isParameter": false
   },
   {
@@ -18179,7 +18179,7 @@
     "primaryProductId": "pump",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pump.png",
+    "icon": "./assets/icons/pump.png",
     "isParameter": false
   },
   {
@@ -18221,7 +18221,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -18268,7 +18268,7 @@
     "primaryProductId": "pumpjack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/pumpjack.png",
+    "icon": "./assets/icons/pumpjack.png",
     "isParameter": false
   },
   {
@@ -18315,7 +18315,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -18352,7 +18352,7 @@
     "primaryProductId": "quality-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quality-module.png",
+    "icon": "./assets/icons/quality-module.png",
     "isParameter": false
   },
   {
@@ -18394,7 +18394,7 @@
     "primaryProductId": "quality-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quality-module-2.png",
+    "icon": "./assets/icons/quality-module-2.png",
     "isParameter": false
   },
   {
@@ -18436,7 +18436,7 @@
     "primaryProductId": "quality-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quality-module.png",
+    "icon": "./assets/icons/quality-module.png",
     "isParameter": false
   },
   {
@@ -18483,7 +18483,7 @@
     "primaryProductId": "quality-module-3",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quality-module-3.png",
+    "icon": "./assets/icons/quality-module-3.png",
     "isParameter": false
   },
   {
@@ -18530,7 +18530,7 @@
     "primaryProductId": "quality-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quality-module-2.png",
+    "icon": "./assets/icons/quality-module-2.png",
     "isParameter": false
   },
   {
@@ -18567,7 +18567,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -18634,7 +18634,7 @@
     "primaryProductId": "quantum-processor",
     "subgroup": "aquilo-processes",
     "order": "c[lithium]-c[quantum-processor]",
-    "icon": "assets/factorio/generated-icons/quantum-processor.png",
+    "icon": "./assets/icons/quantum-processor.png",
     "isParameter": false
   },
   {
@@ -18686,7 +18686,7 @@
     "primaryProductId": "tungsten-carbide",
     "subgroup": "aquilo-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-carbide.png",
+    "icon": "./assets/icons/tungsten-carbide.png",
     "isParameter": false
   },
   {
@@ -18728,7 +18728,7 @@
     "primaryProductId": "radar",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/radar.png",
+    "icon": "./assets/icons/radar.png",
     "isParameter": false
   },
   {
@@ -18770,7 +18770,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -18812,7 +18812,7 @@
     "primaryProductId": "rail",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rail.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -18849,7 +18849,7 @@
     "primaryProductId": "rail-chain-signal",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rail-chain-signal.png",
+    "icon": "./assets/icons/rail-chain-signal.png",
     "isParameter": false
   },
   {
@@ -18886,7 +18886,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -18928,7 +18928,7 @@
     "primaryProductId": "rail-ramp",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rail-ramp.png",
+    "icon": "./assets/icons/rail-ramp.png",
     "isParameter": false
   },
   {
@@ -18970,7 +18970,7 @@
     "primaryProductId": "refined-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-concrete.png",
+    "icon": "./assets/icons/refined-concrete.png",
     "isParameter": false
   },
   {
@@ -19012,7 +19012,7 @@
     "primaryProductId": "stone",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone.png",
+    "icon": "./assets/icons/stone.png",
     "isParameter": false
   },
   {
@@ -19049,7 +19049,7 @@
     "primaryProductId": "rail-signal",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rail-signal.png",
+    "icon": "./assets/icons/rail-signal.png",
     "isParameter": false
   },
   {
@@ -19086,7 +19086,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -19123,7 +19123,7 @@
     "primaryProductId": "rail-support",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rail-support.png",
+    "icon": "./assets/icons/rail-support.png",
     "isParameter": false
   },
   {
@@ -19160,7 +19160,7 @@
     "primaryProductId": "refined-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-concrete.png",
+    "icon": "./assets/icons/refined-concrete.png",
     "isParameter": false
   },
   {
@@ -19207,7 +19207,7 @@
     "primaryProductId": "railgun",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/railgun.png",
+    "icon": "./assets/icons/railgun.png",
     "isParameter": false
   },
   {
@@ -19249,7 +19249,7 @@
     "primaryProductId": "railgun-ammo",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/railgun-ammo.png",
+    "icon": "./assets/icons/railgun-ammo.png",
     "isParameter": false
   },
   {
@@ -19291,7 +19291,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -19333,7 +19333,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -19385,7 +19385,7 @@
     "primaryProductId": "railgun-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/railgun-turret.png",
+    "icon": "./assets/icons/railgun-turret.png",
     "isParameter": false
   },
   {
@@ -19432,7 +19432,7 @@
     "primaryProductId": "quantum-processor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/quantum-processor.png",
+    "icon": "./assets/icons/quantum-processor.png",
     "isParameter": false
   },
   {
@@ -19464,7 +19464,7 @@
     "primaryProductId": "raw-fish",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/raw-fish.png",
+    "icon": "./assets/icons/raw-fish.png",
     "isParameter": false
   },
   {
@@ -19537,7 +19537,7 @@
     "primaryProductId": "recycler",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/recycler.png",
+    "icon": "./assets/icons/recycler.png",
     "isParameter": false
   },
   {
@@ -19584,7 +19584,7 @@
     "primaryProductId": "processing-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/processing-unit.png",
+    "icon": "./assets/icons/processing-unit.png",
     "isParameter": false
   },
   {
@@ -19631,7 +19631,7 @@
     "primaryProductId": "refined-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-concrete.png",
+    "icon": "./assets/icons/refined-concrete.png",
     "isParameter": false
   },
   {
@@ -19673,7 +19673,7 @@
     "primaryProductId": "concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/concrete.png",
+    "icon": "./assets/icons/concrete.png",
     "isParameter": false
   },
   {
@@ -19705,7 +19705,7 @@
     "primaryProductId": "refined-hazard-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-hazard-concrete.png",
+    "icon": "./assets/icons/refined-hazard-concrete.png",
     "isParameter": false
   },
   {
@@ -19737,7 +19737,7 @@
     "primaryProductId": "refined-concrete",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/refined-concrete.png",
+    "icon": "./assets/icons/refined-concrete.png",
     "isParameter": false
   },
   {
@@ -19774,7 +19774,7 @@
     "primaryProductId": "repair-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/repair-pack.png",
+    "icon": "./assets/icons/repair-pack.png",
     "isParameter": false
   },
   {
@@ -19811,7 +19811,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -19853,7 +19853,7 @@
     "primaryProductId": "requester-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/requester-chest.png",
+    "icon": "./assets/icons/requester-chest.png",
     "isParameter": false
   },
   {
@@ -19895,7 +19895,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -19937,7 +19937,7 @@
     "primaryProductId": "roboport",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/roboport.png",
+    "icon": "./assets/icons/roboport.png",
     "isParameter": false
   },
   {
@@ -19979,7 +19979,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -20016,7 +20016,7 @@
     "primaryProductId": "rocket",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket.png",
+    "icon": "./assets/icons/rocket.png",
     "isParameter": false
   },
   {
@@ -20053,7 +20053,7 @@
     "primaryProductId": "rocket-fuel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-fuel.png",
+    "icon": "./assets/icons/rocket-fuel.png",
     "isParameter": false
   },
   {
@@ -20095,7 +20095,7 @@
     "primaryProductId": "rocket-fuel",
     "subgroup": "agriculture-products",
     "order": "a[organic-products]-a[rocket-fuel-from-jelly]",
-    "icon": "assets/factorio/generated-icons/rocket-fuel-from-jelly.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -20127,7 +20127,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/solid-fuel.png",
+    "icon": "./assets/icons/solid-fuel.png",
     "isParameter": false
   },
   {
@@ -20169,7 +20169,7 @@
     "primaryProductId": "rocket-launcher",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-launcher.png",
+    "icon": "./assets/icons/rocket-launcher.png",
     "isParameter": false
   },
   {
@@ -20211,7 +20211,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -20253,7 +20253,7 @@
     "primaryProductId": "rocket-part",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-part.png",
+    "icon": "./assets/icons/rocket-part.png",
     "isParameter": false
   },
   {
@@ -20290,7 +20290,7 @@
     "primaryProductId": "explosives",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/explosives.png",
+    "icon": "./assets/icons/explosives.png",
     "isParameter": false
   },
   {
@@ -20342,7 +20342,7 @@
     "primaryProductId": "rocket-silo",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-silo.png",
+    "icon": "./assets/icons/rocket-silo.png",
     "isParameter": false
   },
   {
@@ -20394,7 +20394,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -20446,7 +20446,7 @@
     "primaryProductId": "rocket-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-turret.png",
+    "icon": "./assets/icons/rocket-turret.png",
     "isParameter": false
   },
   {
@@ -20498,7 +20498,7 @@
     "primaryProductId": "rocket-launcher",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/rocket-launcher.png",
+    "icon": "./assets/icons/rocket-launcher.png",
     "isParameter": false
   },
   {
@@ -20617,7 +20617,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": "fulgora-processes",
     "order": "a[trash]-a[trash-recycling]",
-    "icon": "assets/factorio/generated-icons/scrap-recycling.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -20686,7 +20686,7 @@
     "primaryProductId": "selector-combinator",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/selector-combinator.png",
+    "icon": "./assets/icons/selector-combinator.png",
     "isParameter": false
   },
   {
@@ -20723,7 +20723,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -20770,7 +20770,7 @@
     "primaryProductId": "shotgun",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/shotgun.png",
+    "icon": "./assets/icons/shotgun.png",
     "isParameter": false
   },
   {
@@ -20817,7 +20817,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -20891,7 +20891,7 @@
     "primaryProductId": "copper-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/copper-plate.png",
+    "icon": "./assets/icons/copper-plate.png",
     "isParameter": false
   },
   {
@@ -20933,7 +20933,7 @@
     "primaryProductId": "heavy-oil",
     "subgroup": "fluid-recipes",
     "order": "a[oil-processing]-c[coal-liquefaction]",
-    "icon": "assets/factorio/generated-icons/simple-coal-liquefaction.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -21039,7 +21039,7 @@
     "primaryProductId": "slowdown-capsule",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/slowdown-capsule.png",
+    "icon": "./assets/icons/slowdown-capsule.png",
     "isParameter": false
   },
   {
@@ -21081,7 +21081,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -21118,7 +21118,7 @@
     "primaryProductId": "small-electric-pole",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/small-electric-pole.png",
+    "icon": "./assets/icons/small-electric-pole.png",
     "isParameter": false
   },
   {
@@ -21155,7 +21155,7 @@
     "primaryProductId": "wood",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/wood.png",
+    "icon": "./assets/icons/wood.png",
     "isParameter": false
   },
   {
@@ -21239,7 +21239,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -21281,7 +21281,7 @@
     "primaryProductId": "solar-panel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/solar-panel.png",
+    "icon": "./assets/icons/solar-panel.png",
     "isParameter": false
   },
   {
@@ -21365,7 +21365,7 @@
     "primaryProductId": "solar-panel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/solar-panel.png",
+    "icon": "./assets/icons/solar-panel.png",
     "isParameter": false
   },
   {
@@ -21407,7 +21407,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -21444,7 +21444,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": "aquilo-processes",
     "order": "a[ammonia]-b[solid-fuel-from-ammonia]",
-    "icon": "assets/factorio/generated-icons/solid-fuel-from-ammonia.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -21476,7 +21476,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": "fluid-recipes",
     "order": "b[fluid-chemistry]-e[solid-fuel-from-heavy-oil]",
-    "icon": "assets/factorio/generated-icons/solid-fuel-from-heavy-oil.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -21508,7 +21508,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": "fluid-recipes",
     "order": "b[fluid-chemistry]-d[solid-fuel-from-light-oil]",
-    "icon": "assets/factorio/generated-icons/solid-fuel-from-light-oil.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -21540,7 +21540,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": "fluid-recipes",
     "order": "b[fluid-chemistry]-c[solid-fuel-from-petroleum-gas]",
-    "icon": "assets/factorio/generated-icons/solid-fuel-from-petroleum-gas.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -21572,7 +21572,7 @@
     "primaryProductId": "solid-fuel",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/solid-fuel.png",
+    "icon": "./assets/icons/solid-fuel.png",
     "isParameter": false
   },
   {
@@ -21609,7 +21609,7 @@
     "primaryProductId": "space-platform-foundation",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-platform-foundation.png",
+    "icon": "./assets/icons/space-platform-foundation.png",
     "isParameter": false
   },
   {
@@ -21646,7 +21646,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -21678,7 +21678,7 @@
     "primaryProductId": "space-platform-hub",
     "subgroup": "space-related",
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-platform-hub.png",
+    "icon": "./assets/icons/space-platform-hub.png",
     "isParameter": false
   },
   {
@@ -21720,7 +21720,7 @@
     "primaryProductId": "space-platform-starter-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-platform-starter-pack.png",
+    "icon": "./assets/icons/space-platform-starter-pack.png",
     "isParameter": false
   },
   {
@@ -21762,7 +21762,7 @@
     "primaryProductId": "space-platform-foundation",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-platform-foundation.png",
+    "icon": "./assets/icons/space-platform-foundation.png",
     "isParameter": false
   },
   {
@@ -21810,7 +21810,7 @@
     "primaryProductId": "space-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-science-pack.png",
+    "icon": "./assets/icons/space-science-pack.png",
     "isParameter": false
   },
   {
@@ -21842,7 +21842,7 @@
     "primaryProductId": "space-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/space-science-pack.png",
+    "icon": "./assets/icons/space-science-pack.png",
     "isParameter": false
   },
   {
@@ -21879,7 +21879,7 @@
     "primaryProductId": "speed-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/speed-module.png",
+    "icon": "./assets/icons/speed-module.png",
     "isParameter": false
   },
   {
@@ -21921,7 +21921,7 @@
     "primaryProductId": "speed-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/speed-module-2.png",
+    "icon": "./assets/icons/speed-module-2.png",
     "isParameter": false
   },
   {
@@ -21963,7 +21963,7 @@
     "primaryProductId": "speed-module",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/speed-module.png",
+    "icon": "./assets/icons/speed-module.png",
     "isParameter": false
   },
   {
@@ -22010,7 +22010,7 @@
     "primaryProductId": "speed-module-3",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/speed-module-3.png",
+    "icon": "./assets/icons/speed-module-3.png",
     "isParameter": false
   },
   {
@@ -22057,7 +22057,7 @@
     "primaryProductId": "speed-module-2",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/speed-module-2.png",
+    "icon": "./assets/icons/speed-module-2.png",
     "isParameter": false
   },
   {
@@ -22094,7 +22094,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -22146,7 +22146,7 @@
     "primaryProductId": "spidertron",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/spidertron.png",
+    "icon": "./assets/icons/spidertron.png",
     "isParameter": false
   },
   {
@@ -22240,7 +22240,7 @@
     "primaryProductId": "splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/splitter.png",
+    "icon": "./assets/icons/splitter.png",
     "isParameter": false
   },
   {
@@ -22282,7 +22282,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -22314,7 +22314,7 @@
     "primaryProductId": "spoilage",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/spoilage.png",
+    "icon": "./assets/icons/spoilage.png",
     "isParameter": false
   },
   {
@@ -22361,7 +22361,7 @@
     "primaryProductId": "stack-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stack-inserter.png",
+    "icon": "./assets/icons/stack-inserter.png",
     "isParameter": false
   },
   {
@@ -22408,7 +22408,7 @@
     "primaryProductId": "bulk-inserter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/bulk-inserter.png",
+    "icon": "./assets/icons/bulk-inserter.png",
     "isParameter": false
   },
   {
@@ -22440,7 +22440,7 @@
     "primaryProductId": "water",
     "subgroup": "fluid-recipes",
     "order": "d[other-chemistry]-b[steam-condensation]",
-    "icon": "assets/factorio/generated-icons/steam-condensation.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -22482,7 +22482,7 @@
     "primaryProductId": "steam-engine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steam-engine.png",
+    "icon": "./assets/icons/steam-engine.png",
     "isParameter": false
   },
   {
@@ -22524,7 +22524,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -22566,7 +22566,7 @@
     "primaryProductId": "steam-turbine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steam-turbine.png",
+    "icon": "./assets/icons/steam-turbine.png",
     "isParameter": false
   },
   {
@@ -22608,7 +22608,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -22640,7 +22640,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -22672,7 +22672,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -22709,7 +22709,7 @@
     "primaryProductId": "steel-furnace",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-furnace.png",
+    "icon": "./assets/icons/steel-furnace.png",
     "isParameter": false
   },
   {
@@ -22746,7 +22746,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -22778,7 +22778,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -22810,7 +22810,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -22842,7 +22842,7 @@
     "primaryProductId": "stone-brick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-brick.png",
+    "icon": "./assets/icons/stone-brick.png",
     "isParameter": false
   },
   {
@@ -22874,7 +22874,7 @@
     "primaryProductId": "stone-brick",
     "subgroup": "terrain",
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-brick.png",
+    "icon": "./assets/icons/stone-brick.png",
     "isParameter": false
   },
   {
@@ -22906,7 +22906,7 @@
     "primaryProductId": "stone-furnace",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-furnace.png",
+    "icon": "./assets/icons/stone-furnace.png",
     "isParameter": false
   },
   {
@@ -22938,7 +22938,7 @@
     "primaryProductId": "stone",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone.png",
+    "icon": "./assets/icons/stone.png",
     "isParameter": false
   },
   {
@@ -22970,7 +22970,7 @@
     "primaryProductId": "stone",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone.png",
+    "icon": "./assets/icons/stone.png",
     "isParameter": false
   },
   {
@@ -23002,7 +23002,7 @@
     "primaryProductId": "stone-wall",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-wall.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -23034,7 +23034,7 @@
     "primaryProductId": "stone-brick",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/stone-brick.png",
+    "icon": "./assets/icons/stone-brick.png",
     "isParameter": false
   },
   {
@@ -23076,7 +23076,7 @@
     "primaryProductId": "storage-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/storage-chest.png",
+    "icon": "./assets/icons/storage-chest.png",
     "isParameter": false
   },
   {
@@ -23118,7 +23118,7 @@
     "primaryProductId": "steel-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-chest.png",
+    "icon": "./assets/icons/steel-chest.png",
     "isParameter": false
   },
   {
@@ -23155,7 +23155,7 @@
     "primaryProductId": "storage-tank",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/storage-tank.png",
+    "icon": "./assets/icons/storage-tank.png",
     "isParameter": false
   },
   {
@@ -23192,7 +23192,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -23234,7 +23234,7 @@
     "primaryProductId": "submachine-gun",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/submachine-gun.png",
+    "icon": "./assets/icons/submachine-gun.png",
     "isParameter": false
   },
   {
@@ -23276,7 +23276,7 @@
     "primaryProductId": "iron-gear-wheel",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
+    "icon": "./assets/icons/iron-gear-wheel.png",
     "isParameter": false
   },
   {
@@ -23318,7 +23318,7 @@
     "primaryProductId": "substation",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/substation.png",
+    "icon": "./assets/icons/substation.png",
     "isParameter": false
   },
   {
@@ -23360,7 +23360,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -23397,7 +23397,7 @@
     "primaryProductId": "sulfur",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/sulfur.png",
+    "icon": "./assets/icons/sulfur.png",
     "isParameter": false
   },
   {
@@ -23429,7 +23429,7 @@
     "primaryProductId": "sulfur",
     "subgroup": "raw-material",
     "order": null,
-    "icon": "assets/factorio/generated-icons/sulfur.png",
+    "icon": "./assets/icons/sulfur.png",
     "isParameter": false
   },
   {
@@ -23471,7 +23471,7 @@
     "primaryProductId": "sulfuric-acid",
     "subgroup": "fluid-recipes",
     "order": "c[oil-products]-b[sulfuric-acid]",
-    "icon": "assets/factorio/generated-icons/sulfuric-acid.png",
+    "icon": "./assets/icons/sulfuric-acid.png",
     "isParameter": false
   },
   {
@@ -23508,7 +23508,7 @@
     "primaryProductId": "sulfuric-acid-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-b[oil]-f[sulfuric-acid]",
-    "icon": "assets/factorio/generated-icons/sulfuric-acid-barrel.png",
+    "icon": "./assets/icons/sulfuric-acid-barrel.png",
     "isParameter": false
   },
   {
@@ -23540,7 +23540,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -23592,7 +23592,7 @@
     "primaryProductId": "supercapacitor",
     "subgroup": "fulgora-processes",
     "order": "b[holmium]-f[supercapacitor]",
-    "icon": "assets/factorio/generated-icons/supercapacitor.png",
+    "icon": "./assets/icons/supercapacitor.png",
     "isParameter": false
   },
   {
@@ -23639,7 +23639,7 @@
     "primaryProductId": "holmium-plate",
     "subgroup": "fulgora-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "icon": "./assets/icons/holmium-plate.png",
     "isParameter": false
   },
   {
@@ -23686,7 +23686,7 @@
     "primaryProductId": "superconductor",
     "subgroup": "fulgora-processes",
     "order": "b[holmium]-d[superconductor]",
-    "icon": "assets/factorio/generated-icons/superconductor.png",
+    "icon": "./assets/icons/superconductor.png",
     "isParameter": false
   },
   {
@@ -23718,7 +23718,7 @@
     "primaryProductId": "superconductor",
     "subgroup": "fulgora-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/superconductor.png",
+    "icon": "./assets/icons/superconductor.png",
     "isParameter": false
   },
   {
@@ -23765,7 +23765,7 @@
     "primaryProductId": "tank",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tank.png",
+    "icon": "./assets/icons/tank.png",
     "isParameter": false
   },
   {
@@ -23812,7 +23812,7 @@
     "primaryProductId": "engine-unit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/engine-unit.png",
+    "icon": "./assets/icons/engine-unit.png",
     "isParameter": false
   },
   {
@@ -23854,7 +23854,7 @@
     "primaryProductId": "tesla-ammo",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tesla-ammo.png",
+    "icon": "./assets/icons/tesla-ammo.png",
     "isParameter": false
   },
   {
@@ -23891,7 +23891,7 @@
     "primaryProductId": "supercapacitor",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/supercapacitor.png",
+    "icon": "./assets/icons/supercapacitor.png",
     "isParameter": false
   },
   {
@@ -23943,7 +23943,7 @@
     "primaryProductId": "tesla-turret",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tesla-turret.png",
+    "icon": "./assets/icons/tesla-turret.png",
     "isParameter": false
   },
   {
@@ -24079,7 +24079,7 @@
     "primaryProductId": "holmium-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "icon": "./assets/icons/holmium-plate.png",
     "isParameter": false
   },
   {
@@ -24121,7 +24121,7 @@
     "primaryProductId": "thruster",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/thruster.png",
+    "icon": "./assets/icons/thruster.png",
     "isParameter": false
   },
   {
@@ -24164,7 +24164,7 @@
     "primaryProductId": "thruster-fuel",
     "subgroup": "space-processing",
     "order": "a[thruster-fuel]",
-    "icon": "assets/factorio/generated-icons/thruster-fuel.png",
+    "icon": "./assets/icons/thruster-fuel.png",
     "isParameter": false
   },
   {
@@ -24207,7 +24207,7 @@
     "primaryProductId": "thruster-oxidizer",
     "subgroup": "space-processing",
     "order": "c[thruster-oxidizer]",
-    "icon": "assets/factorio/generated-icons/thruster-oxidizer.png",
+    "icon": "./assets/icons/thruster-oxidizer.png",
     "isParameter": false
   },
   {
@@ -24249,7 +24249,7 @@
     "primaryProductId": "steel-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/steel-plate.png",
+    "icon": "./assets/icons/steel-plate.png",
     "isParameter": false
   },
   {
@@ -24286,7 +24286,7 @@
     "primaryProductId": "toolbelt-equipment",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/toolbelt-equipment.png",
+    "icon": "./assets/icons/toolbelt-equipment.png",
     "isParameter": false
   },
   {
@@ -24323,7 +24323,7 @@
     "primaryProductId": "advanced-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/advanced-circuit.png",
+    "icon": "./assets/icons/advanced-circuit.png",
     "isParameter": false
   },
   {
@@ -24402,7 +24402,7 @@
     "primaryProductId": "train-stop",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/train-stop.png",
+    "icon": "./assets/icons/train-stop.png",
     "isParameter": false
   },
   {
@@ -24449,7 +24449,7 @@
     "primaryProductId": "electronic-circuit",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/electronic-circuit.png",
+    "icon": "./assets/icons/electronic-circuit.png",
     "isParameter": false
   },
   {
@@ -24486,7 +24486,7 @@
     "primaryProductId": "transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/transport-belt.png",
+    "icon": "./assets/icons/transport-belt.png",
     "isParameter": false
   },
   {
@@ -24523,7 +24523,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -24555,7 +24555,7 @@
     "primaryProductId": "tree-seed",
     "subgroup": "nauvis-agriculture",
     "order": null,
-    "icon": "assets/factorio/generated-icons/tree-seed.png",
+    "icon": "./assets/icons/tree-seed.png",
     "isParameter": false
   },
   {
@@ -24597,7 +24597,7 @@
     "primaryProductId": "tungsten-carbide",
     "subgroup": "vulcanus-processes",
     "order": "c[tungsten]-b[tungsten-carbide]",
-    "icon": "assets/factorio/generated-icons/tungsten-carbide.png",
+    "icon": "./assets/icons/tungsten-carbide.png",
     "isParameter": false
   },
   {
@@ -24629,7 +24629,7 @@
     "primaryProductId": "tungsten-carbide",
     "subgroup": "vulcanus-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-carbide.png",
+    "icon": "./assets/icons/tungsten-carbide.png",
     "isParameter": false
   },
   {
@@ -24661,7 +24661,7 @@
     "primaryProductId": "tungsten-ore",
     "subgroup": "vulcanus-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-ore.png",
+    "icon": "./assets/icons/tungsten-ore.png",
     "isParameter": false
   },
   {
@@ -24698,7 +24698,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": "vulcanus-processes",
     "order": "c[tungsten]-c[tungsten-plate]",
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -24730,7 +24730,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": "vulcanus-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -24804,7 +24804,7 @@
     "primaryProductId": "turbo-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/turbo-transport-belt.png",
+    "icon": "./assets/icons/turbo-transport-belt.png",
     "isParameter": false
   },
   {
@@ -24857,7 +24857,7 @@
     "primaryProductId": "turbo-splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/turbo-splitter.png",
+    "icon": "./assets/icons/turbo-splitter.png",
     "isParameter": false
   },
   {
@@ -24899,7 +24899,7 @@
     "primaryProductId": "express-splitter",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/express-splitter.png",
+    "icon": "./assets/icons/express-splitter.png",
     "isParameter": false
   },
   {
@@ -24947,7 +24947,7 @@
     "primaryProductId": "turbo-transport-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/turbo-transport-belt.png",
+    "icon": "./assets/icons/turbo-transport-belt.png",
     "isParameter": false
   },
   {
@@ -24984,7 +24984,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -25032,7 +25032,7 @@
     "primaryProductId": "turbo-underground-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/turbo-underground-belt.png",
+    "icon": "./assets/icons/turbo-underground-belt.png",
     "isParameter": false
   },
   {
@@ -25069,7 +25069,7 @@
     "primaryProductId": "tungsten-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/tungsten-plate.png",
+    "icon": "./assets/icons/tungsten-plate.png",
     "isParameter": false
   },
   {
@@ -25106,7 +25106,7 @@
     "primaryProductId": "underground-belt",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/underground-belt.png",
+    "icon": "./assets/icons/underground-belt.png",
     "isParameter": false
   },
   {
@@ -25143,7 +25143,7 @@
     "primaryProductId": "iron-plate",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/iron-plate.png",
+    "icon": "./assets/icons/iron-plate.png",
     "isParameter": false
   },
   {
@@ -25175,7 +25175,7 @@
     "primaryProductId": "upgrade-planner",
     "subgroup": "tool",
     "order": null,
-    "icon": "assets/factorio/generated-icons/upgrade-planner.png",
+    "icon": "./assets/icons/upgrade-planner.png",
     "isParameter": false
   },
   {
@@ -25276,7 +25276,7 @@
     "primaryProductId": "uranium-cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/uranium-cannon-shell.png",
+    "icon": "./assets/icons/uranium-cannon-shell.png",
     "isParameter": false
   },
   {
@@ -25313,7 +25313,7 @@
     "primaryProductId": "cannon-shell",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/cannon-shell.png",
+    "icon": "./assets/icons/cannon-shell.png",
     "isParameter": false
   },
   {
@@ -25355,7 +25355,7 @@
     "primaryProductId": "uranium-fuel-cell",
     "subgroup": "uranium-processing",
     "order": null,
-    "icon": "assets/factorio/generated-icons/uranium-fuel-cell.png",
+    "icon": "./assets/icons/uranium-fuel-cell.png",
     "isParameter": false
   },
   {
@@ -25387,7 +25387,7 @@
     "primaryProductId": "uranium-fuel-cell",
     "subgroup": "uranium-processing",
     "order": null,
-    "icon": "assets/factorio/generated-icons/uranium-fuel-cell.png",
+    "icon": "./assets/icons/uranium-fuel-cell.png",
     "isParameter": false
   },
   {
@@ -25419,7 +25419,7 @@
     "primaryProductId": "uranium-ore",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/uranium-ore.png",
+    "icon": "./assets/icons/uranium-ore.png",
     "isParameter": false
   },
   {
@@ -25456,7 +25456,7 @@
     "primaryProductId": "uranium-235",
     "subgroup": "uranium-processing",
     "order": "a[uranium-processing]-a[uranium-processing]",
-    "icon": "assets/factorio/generated-icons/uranium-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -25493,7 +25493,7 @@
     "primaryProductId": "uranium-rounds-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/uranium-rounds-magazine.png",
+    "icon": "./assets/icons/uranium-rounds-magazine.png",
     "isParameter": false
   },
   {
@@ -25530,7 +25530,7 @@
     "primaryProductId": "piercing-rounds-magazine",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/piercing-rounds-magazine.png",
+    "icon": "./assets/icons/piercing-rounds-magazine.png",
     "isParameter": false
   },
   {
@@ -25572,7 +25572,7 @@
     "primaryProductId": "utility-science-pack",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/utility-science-pack.png",
+    "icon": "./assets/icons/utility-science-pack.png",
     "isParameter": false
   },
   {
@@ -25604,7 +25604,7 @@
     "primaryProductId": "utility-science-pack",
     "subgroup": "science-pack",
     "order": null,
-    "icon": "assets/factorio/generated-icons/utility-science-pack.png",
+    "icon": "./assets/icons/utility-science-pack.png",
     "isParameter": false
   },
   {
@@ -25641,7 +25641,7 @@
     "primaryProductId": "water-barrel",
     "subgroup": "fill-barrel",
     "order": "a[fluid]-a[water]-a[water]",
-    "icon": "assets/factorio/generated-icons/water-barrel.png",
+    "icon": "./assets/icons/water-barrel.png",
     "isParameter": false
   },
   {
@@ -25673,7 +25673,7 @@
     "primaryProductId": "barrel",
     "subgroup": "fill-barrel",
     "order": null,
-    "icon": "assets/factorio/generated-icons/barrel.png",
+    "icon": "./assets/icons/barrel.png",
     "isParameter": false
   },
   {
@@ -25711,7 +25711,7 @@
     "primaryProductId": "tree-seed",
     "subgroup": "nauvis-agriculture",
     "order": "a[seeds]-a[wood-processing]",
-    "icon": "assets/factorio/generated-icons/wood-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -25743,7 +25743,7 @@
     "primaryProductId": "wood",
     "subgroup": "raw-resource",
     "order": null,
-    "icon": "assets/factorio/generated-icons/wood.png",
+    "icon": "./assets/icons/wood.png",
     "isParameter": false
   },
   {
@@ -25775,7 +25775,7 @@
     "primaryProductId": "wooden-chest",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/wooden-chest.png",
+    "icon": "./assets/icons/wooden-chest.png",
     "isParameter": false
   },
   {
@@ -25807,7 +25807,7 @@
     "primaryProductId": "wood",
     "subgroup": null,
     "order": null,
-    "icon": "assets/factorio/generated-icons/wood.png",
+    "icon": "./assets/icons/wood.png",
     "isParameter": false
   },
   {
@@ -25839,7 +25839,7 @@
     "primaryProductId": "yumako-mash",
     "subgroup": "agriculture-products",
     "order": null,
-    "icon": "assets/factorio/generated-icons/yumako-mash.png",
+    "icon": "./assets/icons/yumako-mash.png",
     "isParameter": false
   },
   {
@@ -25876,7 +25876,7 @@
     "primaryProductId": "yumako-seed",
     "subgroup": "agriculture-processes",
     "order": "a[seeds]-a[yumako-processing]",
-    "icon": "assets/factorio/generated-icons/yumako-processing.png",
+    "icon": null,
     "isParameter": false
   },
   {
@@ -25908,7 +25908,7 @@
     "primaryProductId": "yumako",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/yumako.png",
+    "icon": "./assets/icons/yumako.png",
     "isParameter": false
   },
   {
@@ -25940,7 +25940,7 @@
     "primaryProductId": "yumako-seed",
     "subgroup": "agriculture-processes",
     "order": null,
-    "icon": "assets/factorio/generated-icons/yumako-seed.png",
+    "icon": "./assets/icons/yumako-seed.png",
     "isParameter": false
   }
 ]
