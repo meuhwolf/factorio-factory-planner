@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#14191d"><meta name="description" content="Factorio Factory Planner - catalogue de produits et planification de production"><title>Factorio Factory Planner</title>
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <header class="topbar"><div class="brand"><div class="logo">⚙</div><div><b>FACTORIO</b><small>FACTORY PLANNER <i>V0.3</i></small></div></div><div class="status"><span></span> NAUVIS / 2.0 + SPACE AGE</div></header>
@@ -12,7 +12,7 @@
 <button class="planet active">🌍 Nauvis</button><button class="planet" disabled>🌋 Vulcanus</button><button class="planet" disabled>⚡ Fulgora</button><button class="planet" disabled>🌿 Gleba</button><button class="planet" disabled>❄ Aquilo</button><button class="planet" disabled>🚀 Espace</button>
 </div>
 <nav class="main-tabs" aria-label="Onglets du planificateur">
-<button class="main-tab active" data-tab="product"><span class="step">01</span><span class="tab-icon">📦</span><span>Choisir un produit</span></button>
+<button class="main-tab active" data-tab="product"><span class="step">01</span><span class="tab-icon">📦</span><span>Produit & recette</span></button>
 <button class="main-tab" data-tab="machines"><span class="step">02</span><span class="tab-icon">🏭</span><span>Machines</span></button>
 <button class="main-tab" data-tab="quality"><span class="step">03</span><span class="tab-icon">💎</span><span>Qualité</span></button>
 <button class="main-tab" data-tab="tree"><span class="step">04</span><span class="tab-icon">🔗</span><span>Arbre</span></button>
@@ -25,7 +25,7 @@
 <label>Rechercher un objet ou un fluide<input id="product-search" type="search" placeholder="Ex. circuit, plaque, convoyeur…"></label>
 <div class="picker-heading"><b>Catégories d'objets</b><span id="item-count">Chargement…</span></div>
 <div class="category-grid" id="category-grid"></div><div class="item-grid" id="item-grid"><p class="muted">Chargement du catalogue…</p></div>
-<div class="selected-product" id="selected-product"></div>
+<div class="selected-product" id="selected-product"></div><div id="recipe-picker" class="recipe-picker"></div>
 <div class="selection-hint">Sélectionne un objet ou un fluide. Nous choisirons sa recette à l’étape suivante.</div>
 <p class="note" id="data-status">Chargement de la base Nauvis…</p>
 </div></section>
@@ -35,4 +35,4 @@
 <section class="panel tab-panel" id="panel-energy"><div class="panel-head"><strong>5. ÉNERGIE</strong><span>BILAN ÉLECTRIQUE</span></div><div class="panel-body"><div class="info-card"><b>Bilan énergétique</b><p>Le calcul des besoins électriques par machine sera ajouté après validation des quantités de production et des machines. Je préfère ne pas afficher de chiffres approximatifs comme s'ils étaient fiables.</p></div></div></section>
 <section class="panel tab-panel" id="panel-needs"><div class="panel-head"><strong>6. BESOINS</strong><span>RESSOURCES & COMPOSANTS</span></div><div class="panel-body" id="needs-content"><p class="muted">Calcule une production pour afficher les besoins.</p></div></section>
 <footer>MEUHWOLF · FACTORIO FACTORY PLANNER <span>NAUVIS · V0.3</span></footer>
-</main><script src="js/calculator.js?v=5"></script></body></html>
+</main><script src="js/calculator.js?v=6"></script></body></html>
