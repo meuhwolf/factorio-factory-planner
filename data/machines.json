@@ -2,6 +2,9 @@
   {
     "id": "assembling-machine-1",
     "nameFr": "Assembleuse 1",
+    "nameEn": "Assembling machine 1",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 0.5,
     "categories": [
       "advanced-crafting",
@@ -10,11 +13,19 @@
       "electronics",
       "pressing"
     ],
-    "moduleSlots": 0
+    "moduleSlots": 0,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "assembling-machine-1",
+    "icon": "assets/factorio/generated-icons/assembling-machine-1.png"
   },
   {
     "id": "assembling-machine-2",
     "nameFr": "Assembleuse 2",
+    "nameEn": "Assembling machine 2",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 0.75,
     "categories": [
       "advanced-crafting",
@@ -31,11 +42,19 @@
       "organic-or-hand-crafting",
       "pressing"
     ],
-    "moduleSlots": 2
+    "moduleSlots": 2,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "assembling-machine-2",
+    "icon": "assets/factorio/generated-icons/assembling-machine-2.png"
   },
   {
     "id": "assembling-machine-3",
     "nameFr": "Assembleuse 3",
+    "nameEn": "Assembling machine 3",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 1.25,
     "categories": [
       "advanced-crafting",
@@ -52,71 +71,263 @@
       "organic-or-hand-crafting",
       "pressing"
     ],
-    "moduleSlots": 4
+    "moduleSlots": 4,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "assembling-machine-3",
+    "icon": "assets/factorio/generated-icons/assembling-machine-3.png"
+  },
+  {
+    "id": "biochamber",
+    "nameFr": "Biochamber",
+    "nameEn": "Biochamber",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 2,
+    "categories": [
+      "organic",
+      "organic-or-assembling",
+      "organic-or-chemistry",
+      "organic-or-hand-crafting"
+    ],
+    "moduleSlots": 4,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "biochamber",
+    "icon": "assets/factorio/generated-icons/biochamber.png"
+  },
+  {
+    "id": "captive-biter-spawner",
+    "nameFr": "Captive biter spawner",
+    "nameEn": "Captive biter spawner",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 1,
+    "categories": [
+      "captive-spawner-process"
+    ],
+    "moduleSlots": 0,
+    "ingredientCount": null,
+    "width": 5,
+    "height": 5,
+    "itemId": "captive-biter-spawner",
+    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png"
   },
   {
     "id": "centrifuge",
     "nameFr": "Centrifugeuse",
+    "nameEn": "Centrifuge",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 1,
     "categories": [
       "centrifuging"
     ],
-    "moduleSlots": 2
+    "moduleSlots": 2,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "centrifuge",
+    "icon": "assets/factorio/generated-icons/centrifuge.png"
   },
   {
     "id": "chemical-plant",
     "nameFr": "Usine chimique",
+    "nameEn": "Chemical plant",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 1,
     "categories": [
       "chemistry",
       "chemistry-or-cryogenics",
       "organic-or-chemistry"
     ],
-    "moduleSlots": 3
+    "moduleSlots": 3,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "chemical-plant",
+    "icon": "assets/factorio/generated-icons/chemical-plant.png"
+  },
+  {
+    "id": "crusher",
+    "nameFr": "Crusher",
+    "nameEn": "Crusher",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 1,
+    "categories": [
+      "crushing"
+    ],
+    "moduleSlots": 2,
+    "ingredientCount": null,
+    "width": 2,
+    "height": 3,
+    "itemId": "crusher",
+    "icon": "assets/factorio/generated-icons/crusher.png"
+  },
+  {
+    "id": "cryogenic-plant",
+    "nameFr": "Cryogenic plant",
+    "nameEn": "Cryogenic plant",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 2,
+    "categories": [
+      "chemistry-or-cryogenics",
+      "cryogenics",
+      "cryogenics-or-assembling"
+    ],
+    "moduleSlots": 8,
+    "ingredientCount": null,
+    "width": 5,
+    "height": 5,
+    "itemId": "cryogenic-plant",
+    "icon": "assets/factorio/generated-icons/cryogenic-plant.png"
+  },
+  {
+    "id": "electromagnetic-plant",
+    "nameFr": "Electromagnetic plant",
+    "nameEn": "Electromagnetic plant",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 2,
+    "categories": [
+      "electromagnetics",
+      "electronics",
+      "electronics-or-assembling",
+      "electronics-with-fluid"
+    ],
+    "moduleSlots": 5,
+    "ingredientCount": null,
+    "width": 4,
+    "height": 4,
+    "itemId": "electromagnetic-plant",
+    "icon": "assets/factorio/generated-icons/electromagnetic-plant.png"
+  },
+  {
+    "id": "foundry",
+    "nameFr": "Foundry",
+    "nameEn": "Foundry",
+    "edition": "space-age",
+    "type": "assembling-machine",
+    "speed": 4,
+    "categories": [
+      "crafting-with-fluid-or-metallurgy",
+      "metallurgy",
+      "metallurgy-or-assembling",
+      "pressing"
+    ],
+    "moduleSlots": 4,
+    "ingredientCount": null,
+    "width": 5,
+    "height": 5,
+    "itemId": "foundry",
+    "icon": "assets/factorio/generated-icons/foundry.png"
   },
   {
     "id": "oil-refinery",
     "nameFr": "Raffinerie",
+    "nameEn": "Oil refinery",
+    "edition": "base",
+    "type": "assembling-machine",
     "speed": 1,
     "categories": [
       "oil-processing"
     ],
-    "moduleSlots": 3
+    "moduleSlots": 3,
+    "ingredientCount": null,
+    "width": 5,
+    "height": 5,
+    "itemId": "oil-refinery",
+    "icon": "assets/factorio/generated-icons/oil-refinery.png"
   },
   {
     "id": "electric-furnace",
     "nameFr": "Four électrique",
+    "nameEn": "Electric furnace",
+    "edition": "base",
+    "type": "furnace",
     "speed": 2,
     "categories": [
       "smelting"
     ],
-    "moduleSlots": 2
+    "moduleSlots": 2,
+    "ingredientCount": null,
+    "width": 3,
+    "height": 3,
+    "itemId": "electric-furnace",
+    "icon": "assets/factorio/generated-icons/electric-furnace.png"
+  },
+  {
+    "id": "recycler",
+    "nameFr": "Recycler",
+    "nameEn": "Recycler",
+    "edition": "space-age",
+    "type": "furnace",
+    "speed": 0.5,
+    "categories": [
+      "recycling",
+      "recycling-or-hand-crafting"
+    ],
+    "moduleSlots": 4,
+    "ingredientCount": null,
+    "width": 2,
+    "height": 4,
+    "itemId": "recycler",
+    "icon": "assets/factorio/generated-icons/recycler.png"
   },
   {
     "id": "steel-furnace",
     "nameFr": "Four en acier",
+    "nameEn": "Steel furnace",
+    "edition": "base",
+    "type": "furnace",
     "speed": 2,
     "categories": [
       "smelting"
     ],
-    "moduleSlots": 0
+    "moduleSlots": 0,
+    "ingredientCount": null,
+    "width": 2,
+    "height": 2,
+    "itemId": "steel-furnace",
+    "icon": "assets/factorio/generated-icons/steel-furnace.png"
   },
   {
     "id": "stone-furnace",
     "nameFr": "Four en pierre",
+    "nameEn": "Stone furnace",
+    "edition": "base",
+    "type": "furnace",
     "speed": 1,
     "categories": [
       "smelting"
     ],
-    "moduleSlots": 0
+    "moduleSlots": 0,
+    "ingredientCount": null,
+    "width": 2,
+    "height": 2,
+    "itemId": "stone-furnace",
+    "icon": "assets/factorio/generated-icons/stone-furnace.png"
   },
   {
     "id": "rocket-silo",
     "nameFr": "Silo de fusée",
+    "nameEn": "Rocket silo",
+    "edition": "base",
+    "type": "rocket-silo",
     "speed": 1,
     "categories": [
       "rocket-building"
     ],
-    "moduleSlots": 4
+    "moduleSlots": 4,
+    "ingredientCount": null,
+    "width": 9,
+    "height": 9,
+    "itemId": "rocket-silo",
+    "icon": "assets/factorio/generated-icons/rocket-silo.png"
   }
 ]
