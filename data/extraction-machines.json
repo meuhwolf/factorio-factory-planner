@@ -6,7 +6,7 @@
     "edition": "base",
     "kind": "solid-resource-drill",
     "prototypeType": "mining-drill",
-    "icon": "assets/factorio/generated-icons/burner-mining-drill.png",
+    "icon": "./assets/icons/burner-mining-drill.png",
     "miningSpeed": 0.25,
     "miningArea": {
       "width": 2,
@@ -45,7 +45,7 @@
     "edition": "base",
     "kind": "solid-resource-drill",
     "prototypeType": "mining-drill",
-    "icon": "assets/factorio/generated-icons/electric-mining-drill.png",
+    "icon": "./assets/icons/electric-mining-drill.png",
     "miningSpeed": 0.5,
     "miningArea": {
       "width": 5,
@@ -86,7 +86,7 @@
     "edition": "space-age",
     "kind": "solid-resource-drill",
     "prototypeType": "mining-drill",
-    "icon": "assets/factorio/generated-icons/big-mining-drill.png",
+    "icon": "./assets/icons/big-mining-drill.png",
     "miningSpeed": 2.5,
     "miningArea": {
       "width": 13,
@@ -126,7 +126,7 @@
     "edition": "base",
     "kind": "fluid-resource-extractor",
     "prototypeType": "mining-drill",
-    "icon": "assets/factorio/generated-icons/pumpjack.png",
+    "icon": "./assets/icons/pumpjack.png",
     "miningSpeed": 1,
     "miningArea": {
       "width": 1,
@@ -178,7 +178,7 @@
     "edition": "base",
     "kind": "infinite-fluid-source",
     "prototypeType": "offshore-pump",
-    "icon": "assets/factorio/generated-icons/offshore-pump.png",
+    "icon": "./assets/icons/offshore-pump.png",
     "pumpingSpeed": 1200,
     "pumpingSpeedUnit": "fluid/s",
     "footprint": {
