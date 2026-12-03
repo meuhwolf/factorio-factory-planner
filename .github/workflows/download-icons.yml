@@ -1,0 +1,67 @@
+name: Download Factorio icons
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/download-icons.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Download item icons from Factorio Wiki
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const items = JSON.parse(fs.readFileSync('data/items.json', 'utf8'));
+          const dir = 'assets/icons';
+          fs.mkdirSync(dir, {recursive:true});
+          const missing = [];
+          let saved = 0;
+          for (const item of items) {
+            if (!item.id) continue;
+            const file = item.id.replace(/-/g, '_');
+            const title = file.charAt(0).toUpperCase() + file.slice(1) + '.png';
+            const url = 'https://wiki.factorio.com/images/' + encodeURIComponent(title);
+            try {
+              const response = await fetch(url, {headers:{'User-Agent':'FactorioFactoryPlanner/1.0 icon archive'}});
+              const type = response.headers.get('content-type') || '';
+              if (!response.ok || !type.includes('image')) {
+                missing.push(item.id);
+                continue;
+              }
+              const bytes = Buffer.from(await response.arrayBuffer());
+              if (bytes.length < 100) { missing.push(item.id); continue; }
+              fs.writeFileSync(path.join(dir, item.id + '.png'), bytes);
+              saved++;
+            } catch (error) {
+              missing.push(item.id);
+            }
+            await new Promise(resolve => setTimeout(resolve, 120));
+          }
+          fs.writeFileSync('assets/icons/missing-icons.txt', missing.join('\n') + (missing.length ? '\n' : ''));
+          fs.writeFileSync('assets/icons/README.md',
+            '# Factorio item icons\n\n' +
+            'Icons copied from the Factorio Wiki for local use by this planner.\n' +
+            'Source: https://wiki.factorio.com/\n\n' +
+            'Downloaded: ' + saved + '\nMissing: ' + missing.length + '\n');
+          console.log('Downloaded ' + saved + ' icons; missing ' + missing.length);
+          NODE
+      - name: Commit downloaded icons
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/icons
+          if git diff --cached --quiet; then
+            echo "No icon changes"
+          else
+            git commit -m "Add local Factorio item icons"
+            git push
+          fi
