@@ -1,0 +1,218 @@
+[
+  {
+    "id": "burner-mining-drill",
+    "nameFr": "Foreuse thermique",
+    "nameEn": "Burner mining drill",
+    "edition": "base",
+    "kind": "solid-resource-drill",
+    "prototypeType": "mining-drill",
+    "icon": "assets/factorio/generated-icons/burner-mining-drill.png",
+    "miningSpeed": 0.25,
+    "miningArea": {
+      "width": 2,
+      "height": 2
+    },
+    "footprint": {
+      "width": 2,
+      "height": 2
+    },
+    "miningPower": {
+      "value": 150,
+      "unit": "kW",
+      "source": "burner"
+    },
+    "energySource": "burner",
+    "moduleSlots": 0,
+    "resourceDrainPercent": 100,
+    "pollutionPerMinute": 12,
+    "allowedResourceTypes": [
+      "basic-solid"
+    ],
+    "notes": [
+      "Pas de module accepté.",
+      "Ne peut pas extraire l'uranium car elle ne possède pas d'entrée de fluide.",
+      "Production par seconde = vitesse de minage / temps de minage de la ressource."
+    ],
+    "sources": [
+      "https://wiki.factorio.com/Mining",
+      "https://wiki.factorio.com/Burner_mining_drill"
+    ]
+  },
+  {
+    "id": "electric-mining-drill",
+    "nameFr": "Foreuse électrique",
+    "nameEn": "Electric mining drill",
+    "edition": "base",
+    "kind": "solid-resource-drill",
+    "prototypeType": "mining-drill",
+    "icon": "assets/factorio/generated-icons/electric-mining-drill.png",
+    "miningSpeed": 0.5,
+    "miningArea": {
+      "width": 5,
+      "height": 5
+    },
+    "footprint": {
+      "width": 3,
+      "height": 3
+    },
+    "miningPower": {
+      "value": 90,
+      "unit": "kW",
+      "source": "electric"
+    },
+    "energySource": "electric",
+    "moduleSlots": 3,
+    "resourceDrainPercent": 100,
+    "pollutionPerMinute": 10,
+    "allowedResourceTypes": [
+      "basic-solid"
+    ],
+    "fluidInputs": [
+      "sulfuric-acid"
+    ],
+    "notes": [
+      "Peut extraire l'uranium avec une alimentation en acide sulfurique.",
+      "La production dépend du temps de minage propre à chaque ressource."
+    ],
+    "sources": [
+      "https://wiki.factorio.com/Mining",
+      "https://wiki.factorio.com/Electric_mining_drill"
+    ]
+  },
+  {
+    "id": "big-mining-drill",
+    "nameFr": "Grande foreuse minière",
+    "nameEn": "Big mining drill",
+    "edition": "space-age",
+    "kind": "solid-resource-drill",
+    "prototypeType": "mining-drill",
+    "icon": "assets/factorio/generated-icons/big-mining-drill.png",
+    "miningSpeed": 2.5,
+    "miningArea": {
+      "width": 13,
+      "height": 13
+    },
+    "footprint": {
+      "width": 5,
+      "height": 5
+    },
+    "miningPower": {
+      "value": 300,
+      "unit": "kW",
+      "source": "electric"
+    },
+    "energySource": "electric",
+    "moduleSlots": 4,
+    "resourceDrainPercent": 50,
+    "pollutionPerMinute": 40,
+    "allowedResourceTypes": [
+      "basic-solid",
+      "hard-solid"
+    ],
+    "notes": [
+      "Seule foreuse standard capable d'extraire les ressources solides dures comme le tungstène.",
+      "La consommation du gisement est réduite de 50 %, sans réduire la production par seconde.",
+      "La production dépend du temps de minage propre à chaque ressource."
+    ],
+    "sources": [
+      "https://wiki.factorio.com/Mining",
+      "https://wiki.factorio.com/Big_mining_drill"
+    ]
+  },
+  {
+    "id": "pumpjack",
+    "nameFr": "Chevalet de pompage",
+    "nameEn": "Pumpjack",
+    "edition": "base",
+    "kind": "fluid-resource-extractor",
+    "prototypeType": "mining-drill",
+    "icon": "assets/factorio/generated-icons/pumpjack.png",
+    "miningSpeed": 1,
+    "miningArea": {
+      "width": 1,
+      "height": 1
+    },
+    "footprint": {
+      "width": 3,
+      "height": 3
+    },
+    "miningPower": {
+      "value": 90,
+      "unit": "kW",
+      "source": "electric"
+    },
+    "energySource": "electric",
+    "moduleSlots": 2,
+    "resourceDrainPercent": 100,
+    "pollutionPerMinute": 10,
+    "fluidOutputs": [
+      "crude-oil"
+    ],
+    "fluidStorage": 1000,
+    "baseOutputFormula": "10 × rendement du gisement (%) / 100 = fluides par seconde avant modificateurs",
+    "supportedResourcesByPlanet": {
+      "nauvis": [
+        "crude-oil"
+      ],
+      "vulcanus": [
+        "sulfuric-acid"
+      ],
+      "aquilo": [
+        "fluorine",
+        "lithium-brine"
+      ]
+    },
+    "notes": [
+      "Chaque case de gisement ne peut être couverte que par un seul chevalet.",
+      "Sur les gisements pétroliers classiques, le débit dépend du rendement du gisement et diminue progressivement jusqu'à un minimum.",
+      "Le lithium brine d'Aquilo est une ressource finie avec un comportement spécifique."
+    ],
+    "sources": [
+      "https://wiki.factorio.com/Pumpjack"
+    ]
+  },
+  {
+    "id": "offshore-pump",
+    "nameFr": "Pompe côtière",
+    "nameEn": "Offshore pump",
+    "edition": "base",
+    "kind": "infinite-fluid-source",
+    "prototypeType": "offshore-pump",
+    "icon": "assets/factorio/generated-icons/offshore-pump.png",
+    "pumpingSpeed": 1200,
+    "pumpingSpeedUnit": "fluid/s",
+    "footprint": {
+      "width": 2,
+      "height": 1
+    },
+    "energySource": "none",
+    "energyConsumption": 0,
+    "resourceDrainPercent": 0,
+    "fluidOutputsByPlanet": {
+      "nauvis": [
+        "water"
+      ],
+      "gleba": [
+        "water"
+      ],
+      "vulcanus": [
+        "lava"
+      ],
+      "fulgora": [
+        "heavy-oil"
+      ],
+      "aquilo": [
+        "ammoniacal-solution"
+      ]
+    },
+    "placement": "shoreline",
+    "notes": [
+      "Ne consomme ni électricité ni carburant.",
+      "La source de fluide est infinie et ne s'épuise pas.",
+      "Le débit de base indiqué est 1200 unités par seconde; la qualité peut le modifier."
+    ],
+    "sources": [
+      "https://wiki.factorio.com/Offshore_pump"
+    ]
+  }
+]
