@@ -4,7 +4,7 @@
   "game_version": "2.0.77",
   "expansion": "Space Age",
   "active_planet": "nauvis",
-  "catalogue": "Nauvis / recettes de l'édition de base",
+  "catalogue": "Catalogue complet Factorio 2.0 + Space Age (base et Space Age)",
   "source": {
     "url": "https://raw.githubusercontent.com/0sdknum/factorio-live-planner/main/internal/entities/factorio-recipe/config/catalog-2.0.77.json",
     "distribution": "official-headless",
@@ -13,22 +13,48 @@
       "elevated-rails",
       "quality",
       "space-age"
-    ]
+    ],
+    "iconSource": "https://wiki.factorio.com/api.php",
+    "attribution": "Catalogue de prototypes communautaire construit depuis la distribution officielle headless; ce dépôt conserve la provenance."
   },
-  "note": "Données de prototypes 2.0.77 filtrées sur les recettes de l'édition base. Les recettes non débloquées restent présentes et sont signalées comme verrouillées. Vérification en jeu à poursuivre.",
+  "note": "Import brut structuré du catalogue Factorio 2.0.77. Les champs source sont conservés. Les recettes Space Age avec surfaceConditions nécessitent une planète/environnement compatible. Les recettes cachées sont conservées et marquées hidden. Les noms français existants sont préservés; les autres noms restent dans la langue source.",
   "rawMaterialIds": [
+    "ammoniacal-solution",
     "calcite",
+    "carbon",
+    "carbonic-asteroid-chunk",
     "coal",
     "copper-ore",
     "crude-oil",
+    "fluorine",
     "heavy-oil",
     "iron-ore",
+    "jellynut",
+    "lava",
+    "lithium-brine",
+    "metallic-asteroid-chunk",
+    "oxide-asteroid-chunk",
+    "promethium-asteroid-chunk",
     "raw-fish",
+    "scrap",
     "spoilage",
     "stone",
     "sulfuric-acid",
+    "tungsten-ore",
     "uranium-ore",
     "water",
-    "wood"
-  ]
+    "wood",
+    "yumako"
+  ],
+  "counts": {
+    "materials": 333,
+    "recipes": 659,
+    "machines": 17
+  },
+  "editions": {
+    "recipes": {
+      "base": 216,
+      "space-age": 443
+    }
+  }
 }
