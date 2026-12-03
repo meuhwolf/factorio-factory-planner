@@ -2,6 +2,7 @@
   {
     "id": "accumulator",
     "nameFr": "Accumulateur",
+    "nameEn": "Accumulator",
     "type": "item",
     "icon": "assets/factorio/generated-icons/accumulator.png",
     "raw": false
@@ -9,6 +10,7 @@
   {
     "id": "active-provider-chest",
     "nameFr": "Active provider chest",
+    "nameEn": "Active provider chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/active-provider-chest.png",
     "raw": false
@@ -16,20 +18,71 @@
   {
     "id": "advanced-circuit",
     "nameFr": "Circuit avancé",
+    "nameEn": "Advanced circuit",
     "type": "item",
     "icon": "assets/factorio/generated-icons/advanced-circuit.png",
     "raw": false
   },
   {
+    "id": "agricultural-science-pack",
+    "nameFr": "Agricultural science pack",
+    "nameEn": "Agricultural science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/agricultural-science-pack.png",
+    "raw": false
+  },
+  {
+    "id": "agricultural-tower",
+    "nameFr": "Agricultural tower",
+    "nameEn": "Agricultural tower",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/agricultural-tower.png",
+    "raw": false
+  },
+  {
+    "id": "ammonia",
+    "nameFr": "Ammonia",
+    "nameEn": "Ammonia",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/ammonia.png",
+    "raw": false
+  },
+  {
+    "id": "ammoniacal-solution",
+    "nameFr": "Ammoniacal solution",
+    "nameEn": "Ammoniacal solution",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/ammoniacal-solution.png",
+    "raw": true
+  },
+  {
     "id": "arithmetic-combinator",
     "nameFr": "Arithmetic combinator",
+    "nameEn": "Arithmetic combinator",
     "type": "item",
     "icon": "assets/factorio/generated-icons/arithmetic-combinator.png",
     "raw": false
   },
   {
+    "id": "artificial-jellynut-soil",
+    "nameFr": "Artificial jellynut soil",
+    "nameEn": "Artificial jellynut soil",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/artificial-jellynut-soil.png",
+    "raw": false
+  },
+  {
+    "id": "artificial-yumako-soil",
+    "nameFr": "Artificial yumako soil",
+    "nameEn": "Artificial yumako soil",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/artificial-yumako-soil.png",
+    "raw": false
+  },
+  {
     "id": "artillery-shell",
     "nameFr": "Artillery shell",
+    "nameEn": "Artillery shell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/artillery-shell.png",
     "raw": false
@@ -37,6 +90,7 @@
   {
     "id": "artillery-turret",
     "nameFr": "Artillery turret",
+    "nameEn": "Artillery turret",
     "type": "item",
     "icon": "assets/factorio/generated-icons/artillery-turret.png",
     "raw": false
@@ -44,6 +98,7 @@
   {
     "id": "artillery-wagon",
     "nameFr": "Artillery wagon",
+    "nameEn": "Artillery wagon",
     "type": "item",
     "icon": "assets/factorio/generated-icons/artillery-wagon.png",
     "raw": false
@@ -51,6 +106,7 @@
   {
     "id": "assembling-machine-1",
     "nameFr": "Assembleuse 1",
+    "nameEn": "Assembling machine 1",
     "type": "item",
     "icon": "assets/factorio/generated-icons/assembling-machine-1.png",
     "raw": false
@@ -58,6 +114,7 @@
   {
     "id": "assembling-machine-2",
     "nameFr": "Assembleuse 2",
+    "nameEn": "Assembling machine 2",
     "type": "item",
     "icon": "assets/factorio/generated-icons/assembling-machine-2.png",
     "raw": false
@@ -65,13 +122,23 @@
   {
     "id": "assembling-machine-3",
     "nameFr": "Assembleuse 3",
+    "nameEn": "Assembling machine 3",
     "type": "item",
     "icon": "assets/factorio/generated-icons/assembling-machine-3.png",
     "raw": false
   },
   {
+    "id": "asteroid-collector",
+    "nameFr": "Asteroid collector",
+    "nameEn": "Asteroid collector",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/asteroid-collector.png",
+    "raw": false
+  },
+  {
     "id": "atomic-bomb",
     "nameFr": "Atomic bomb",
+    "nameEn": "Atomic bomb",
     "type": "item",
     "icon": "assets/factorio/generated-icons/atomic-bomb.png",
     "raw": false
@@ -79,6 +146,7 @@
   {
     "id": "automation-science-pack",
     "nameFr": "Science d'automatisation",
+    "nameEn": "Automation science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/automation-science-pack.png",
     "raw": false
@@ -86,6 +154,7 @@
   {
     "id": "barrel",
     "nameFr": "Barrel",
+    "nameEn": "Barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/barrel.png",
     "raw": false
@@ -93,6 +162,7 @@
   {
     "id": "battery",
     "nameFr": "Batterie",
+    "nameEn": "Battery",
     "type": "item",
     "icon": "assets/factorio/generated-icons/battery.png",
     "raw": false
@@ -100,6 +170,7 @@
   {
     "id": "battery-equipment",
     "nameFr": "Personal battery",
+    "nameEn": "Personal battery",
     "type": "item",
     "icon": null,
     "raw": false
@@ -107,6 +178,15 @@
   {
     "id": "battery-mk2-equipment",
     "nameFr": "Personal battery MK2",
+    "nameEn": "Personal battery MK2",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "battery-mk3-equipment",
+    "nameFr": "Personal battery MK3",
+    "nameEn": "Personal battery MK3",
     "type": "item",
     "icon": null,
     "raw": false
@@ -114,6 +194,7 @@
   {
     "id": "beacon",
     "nameFr": "Beacon",
+    "nameEn": "Beacon",
     "type": "item",
     "icon": "assets/factorio/generated-icons/beacon.png",
     "raw": false
@@ -121,6 +202,7 @@
   {
     "id": "belt-immunity-equipment",
     "nameFr": "Belt immunity equipment",
+    "nameEn": "Belt immunity equipment",
     "type": "item",
     "icon": "assets/factorio/generated-icons/belt-immunity-equipment.png",
     "raw": false
@@ -128,27 +210,87 @@
   {
     "id": "big-electric-pole",
     "nameFr": "Grand poteau électrique",
+    "nameEn": "Big electric pole",
     "type": "item",
     "icon": "assets/factorio/generated-icons/big-electric-pole.png",
     "raw": false
   },
   {
+    "id": "big-mining-drill",
+    "nameFr": "Big mining drill",
+    "nameEn": "Big mining drill",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/big-mining-drill.png",
+    "raw": false
+  },
+  {
+    "id": "biochamber",
+    "nameFr": "Biochamber",
+    "nameEn": "Biochamber",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/biochamber.png",
+    "raw": false
+  },
+  {
+    "id": "bioflux",
+    "nameFr": "Bioflux",
+    "nameEn": "Bioflux",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/bioflux.png",
+    "raw": false
+  },
+  {
+    "id": "biolab",
+    "nameFr": "Biolab",
+    "nameEn": "Biolab",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/biolab.png",
+    "raw": false
+  },
+  {
     "id": "biter-egg",
     "nameFr": "Biter egg",
+    "nameEn": "Biter egg",
     "type": "item",
     "icon": "assets/factorio/generated-icons/biter-egg.png",
     "raw": false
   },
   {
+    "id": "blueprint",
+    "nameFr": "Blueprint",
+    "nameEn": "Blueprint",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/blueprint.png",
+    "raw": false
+  },
+  {
+    "id": "blueprint-book",
+    "nameFr": "Blueprint book",
+    "nameEn": "Blueprint book",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/blueprint-book.png",
+    "raw": false
+  },
+  {
     "id": "boiler",
     "nameFr": "Chaudière",
+    "nameEn": "Boiler",
     "type": "item",
     "icon": "assets/factorio/generated-icons/boiler.png",
     "raw": false
   },
   {
+    "id": "bottomless-chest",
+    "nameFr": "Bottomless chest",
+    "nameEn": "Bottomless chest",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "buffer-chest",
     "nameFr": "Buffer chest",
+    "nameEn": "Buffer chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/buffer-chest.png",
     "raw": false
@@ -156,13 +298,23 @@
   {
     "id": "bulk-inserter",
     "nameFr": "Bulk inserter",
+    "nameEn": "Bulk inserter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/bulk-inserter.png",
     "raw": false
   },
   {
+    "id": "burner-generator",
+    "nameFr": "Burner generator",
+    "nameEn": "Burner generator",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/burner-generator.png",
+    "raw": false
+  },
+  {
     "id": "burner-inserter",
     "nameFr": "Bras thermique",
+    "nameEn": "Burner inserter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/burner-inserter.png",
     "raw": false
@@ -170,6 +322,7 @@
   {
     "id": "burner-mining-drill",
     "nameFr": "Foreuse thermique",
+    "nameEn": "Burner mining drill",
     "type": "item",
     "icon": "assets/factorio/generated-icons/burner-mining-drill.png",
     "raw": false
@@ -177,6 +330,7 @@
   {
     "id": "calcite",
     "nameFr": "Calcite",
+    "nameEn": "Calcite",
     "type": "item",
     "icon": "assets/factorio/generated-icons/calcite.png",
     "raw": true
@@ -184,20 +338,71 @@
   {
     "id": "cannon-shell",
     "nameFr": "Cannon shell",
+    "nameEn": "Cannon shell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/cannon-shell.png",
     "raw": false
   },
   {
+    "id": "captive-biter-spawner",
+    "nameFr": "Captive biter spawner",
+    "nameEn": "Captive biter spawner",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/captive-biter-spawner.png",
+    "raw": false
+  },
+  {
+    "id": "capture-robot-rocket",
+    "nameFr": "Capture bot rocket",
+    "nameEn": "Capture bot rocket",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "car",
     "nameFr": "Car",
+    "nameEn": "Car",
     "type": "item",
     "icon": "assets/factorio/generated-icons/car.png",
     "raw": false
   },
   {
+    "id": "carbon",
+    "nameFr": "Carbon",
+    "nameEn": "Carbon",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/carbon.png",
+    "raw": true
+  },
+  {
+    "id": "carbon-fiber",
+    "nameFr": "Carbon fiber",
+    "nameEn": "Carbon fiber",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/carbon-fiber.png",
+    "raw": false
+  },
+  {
+    "id": "carbonic-asteroid-chunk",
+    "nameFr": "Carbonic asteroid chunk",
+    "nameEn": "Carbonic asteroid chunk",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/carbonic-asteroid-chunk.png",
+    "raw": true
+  },
+  {
+    "id": "cargo-bay",
+    "nameFr": "Cargo bay",
+    "nameEn": "Cargo bay",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/cargo-bay.png",
+    "raw": false
+  },
+  {
     "id": "cargo-landing-pad",
     "nameFr": "Cargo landing pad",
+    "nameEn": "Cargo landing pad",
     "type": "item",
     "icon": "assets/factorio/generated-icons/cargo-landing-pad.png",
     "raw": false
@@ -205,6 +410,7 @@
   {
     "id": "cargo-wagon",
     "nameFr": "Cargo wagon",
+    "nameEn": "Cargo wagon",
     "type": "item",
     "icon": "assets/factorio/generated-icons/cargo-wagon.png",
     "raw": false
@@ -212,6 +418,7 @@
   {
     "id": "centrifuge",
     "nameFr": "Centrifugeuse",
+    "nameEn": "Centrifuge",
     "type": "item",
     "icon": "assets/factorio/generated-icons/centrifuge.png",
     "raw": false
@@ -219,6 +426,7 @@
   {
     "id": "chemical-plant",
     "nameFr": "Usine chimique",
+    "nameEn": "Chemical plant",
     "type": "item",
     "icon": "assets/factorio/generated-icons/chemical-plant.png",
     "raw": false
@@ -226,6 +434,7 @@
   {
     "id": "chemical-science-pack",
     "nameFr": "Science chimique",
+    "nameEn": "Chemical science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/chemical-science-pack.png",
     "raw": false
@@ -233,6 +442,7 @@
   {
     "id": "cliff-explosives",
     "nameFr": "Explosifs de falaise",
+    "nameEn": "Cliff explosives",
     "type": "item",
     "icon": "assets/factorio/generated-icons/cliff-explosives.png",
     "raw": false
@@ -240,6 +450,7 @@
   {
     "id": "cluster-grenade",
     "nameFr": "Cluster grenade",
+    "nameEn": "Cluster grenade",
     "type": "item",
     "icon": "assets/factorio/generated-icons/cluster-grenade.png",
     "raw": false
@@ -247,13 +458,23 @@
   {
     "id": "coal",
     "nameFr": "Charbon",
+    "nameEn": "Coal",
     "type": "item",
     "icon": "assets/factorio/generated-icons/coal.png",
     "raw": true
   },
   {
+    "id": "coin",
+    "nameFr": "Coin",
+    "nameEn": "Coin",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "combat-shotgun",
     "nameFr": "Combat shotgun",
+    "nameEn": "Combat shotgun",
     "type": "item",
     "icon": "assets/factorio/generated-icons/combat-shotgun.png",
     "raw": false
@@ -261,6 +482,7 @@
   {
     "id": "concrete",
     "nameFr": "Béton",
+    "nameEn": "Concrete",
     "type": "item",
     "icon": "assets/factorio/generated-icons/concrete.png",
     "raw": false
@@ -268,6 +490,7 @@
   {
     "id": "constant-combinator",
     "nameFr": "Constant combinator",
+    "nameEn": "Constant combinator",
     "type": "item",
     "icon": "assets/factorio/generated-icons/constant-combinator.png",
     "raw": false
@@ -275,13 +498,23 @@
   {
     "id": "construction-robot",
     "nameFr": "Construction robot",
+    "nameEn": "Construction robot",
     "type": "item",
     "icon": "assets/factorio/generated-icons/construction-robot.png",
     "raw": false
   },
   {
+    "id": "copper-bacteria",
+    "nameFr": "Copper bacteria",
+    "nameEn": "Copper bacteria",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/copper-bacteria.png",
+    "raw": false
+  },
+  {
     "id": "copper-cable",
     "nameFr": "Câble en cuivre",
+    "nameEn": "Copper cable",
     "type": "item",
     "icon": "assets/factorio/generated-icons/copper-cable.png",
     "raw": false
@@ -289,6 +522,7 @@
   {
     "id": "copper-ore",
     "nameFr": "Minerai de cuivre",
+    "nameEn": "Copper ore",
     "type": "item",
     "icon": "assets/factorio/generated-icons/copper-ore.png",
     "raw": true
@@ -296,6 +530,7 @@
   {
     "id": "copper-plate",
     "nameFr": "Plaque de cuivre",
+    "nameEn": "Copper plate",
     "type": "item",
     "icon": "assets/factorio/generated-icons/copper-plate.png",
     "raw": false
@@ -303,6 +538,7 @@
   {
     "id": "crude-oil",
     "nameFr": "Pétrole brut",
+    "nameEn": "Crude oil",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/crude-oil.png",
     "raw": true
@@ -310,20 +546,55 @@
   {
     "id": "crude-oil-barrel",
     "nameFr": "Crude oil barrel",
+    "nameEn": "Crude oil barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/crude-oil-barrel.png",
     "raw": false
   },
   {
+    "id": "crusher",
+    "nameFr": "Crusher",
+    "nameEn": "Crusher",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/crusher.png",
+    "raw": false
+  },
+  {
+    "id": "cryogenic-plant",
+    "nameFr": "Cryogenic plant",
+    "nameEn": "Cryogenic plant",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/cryogenic-plant.png",
+    "raw": false
+  },
+  {
+    "id": "cryogenic-science-pack",
+    "nameFr": "Cryogenic science pack",
+    "nameEn": "Cryogenic science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/cryogenic-science-pack.png",
+    "raw": false
+  },
+  {
     "id": "decider-combinator",
     "nameFr": "Decider combinator",
+    "nameEn": "Decider combinator",
     "type": "item",
     "icon": "assets/factorio/generated-icons/decider-combinator.png",
     "raw": false
   },
   {
+    "id": "deconstruction-planner",
+    "nameFr": "Deconstruction planner",
+    "nameEn": "Deconstruction planner",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/deconstruction-planner.png",
+    "raw": false
+  },
+  {
     "id": "defender-capsule",
     "nameFr": "Defender capsule",
+    "nameEn": "Defender capsule",
     "type": "item",
     "icon": "assets/factorio/generated-icons/defender-capsule.png",
     "raw": false
@@ -331,6 +602,7 @@
   {
     "id": "depleted-uranium-fuel-cell",
     "nameFr": "Depleted uranium fuel cell",
+    "nameEn": "Depleted uranium fuel cell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/depleted-uranium-fuel-cell.png",
     "raw": false
@@ -338,6 +610,7 @@
   {
     "id": "destroyer-capsule",
     "nameFr": "Destroyer capsule",
+    "nameEn": "Destroyer capsule",
     "type": "item",
     "icon": "assets/factorio/generated-icons/destroyer-capsule.png",
     "raw": false
@@ -345,6 +618,7 @@
   {
     "id": "discharge-defense-equipment",
     "nameFr": "Discharge defense",
+    "nameEn": "Discharge defense",
     "type": "item",
     "icon": null,
     "raw": false
@@ -352,6 +626,7 @@
   {
     "id": "display-panel",
     "nameFr": "Display panel",
+    "nameEn": "Display panel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/display-panel.png",
     "raw": false
@@ -359,6 +634,7 @@
   {
     "id": "distractor-capsule",
     "nameFr": "Distractor capsule",
+    "nameEn": "Distractor capsule",
     "type": "item",
     "icon": "assets/factorio/generated-icons/distractor-capsule.png",
     "raw": false
@@ -366,6 +642,7 @@
   {
     "id": "efficiency-module",
     "nameFr": "Efficiency module",
+    "nameEn": "Efficiency module",
     "type": "item",
     "icon": "assets/factorio/generated-icons/efficiency-module.png",
     "raw": false
@@ -373,6 +650,7 @@
   {
     "id": "efficiency-module-2",
     "nameFr": "Efficiency module 2",
+    "nameEn": "Efficiency module 2",
     "type": "item",
     "icon": "assets/factorio/generated-icons/efficiency-module-2.png",
     "raw": false
@@ -380,13 +658,23 @@
   {
     "id": "efficiency-module-3",
     "nameFr": "Efficiency module 3",
+    "nameEn": "Efficiency module 3",
     "type": "item",
     "icon": "assets/factorio/generated-icons/efficiency-module-3.png",
     "raw": false
   },
   {
+    "id": "electric-energy-interface",
+    "nameFr": "Electric energy interface",
+    "nameEn": "Electric energy interface",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/electric-energy-interface.png",
+    "raw": false
+  },
+  {
     "id": "electric-engine-unit",
     "nameFr": "Moteur électrique",
+    "nameEn": "Electric engine unit",
     "type": "item",
     "icon": "assets/factorio/generated-icons/electric-engine-unit.png",
     "raw": false
@@ -394,6 +682,7 @@
   {
     "id": "electric-furnace",
     "nameFr": "Four électrique",
+    "nameEn": "Electric furnace",
     "type": "item",
     "icon": "assets/factorio/generated-icons/electric-furnace.png",
     "raw": false
@@ -401,20 +690,55 @@
   {
     "id": "electric-mining-drill",
     "nameFr": "Foreuse électrique",
+    "nameEn": "Electric mining drill",
     "type": "item",
     "icon": "assets/factorio/generated-icons/electric-mining-drill.png",
     "raw": false
   },
   {
+    "id": "electrolyte",
+    "nameFr": "Electrolyte",
+    "nameEn": "Electrolyte",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/electrolyte.png",
+    "raw": false
+  },
+  {
+    "id": "electromagnetic-plant",
+    "nameFr": "Electromagnetic plant",
+    "nameEn": "Electromagnetic plant",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/electromagnetic-plant.png",
+    "raw": false
+  },
+  {
+    "id": "electromagnetic-science-pack",
+    "nameFr": "Electromagnetic science pack",
+    "nameEn": "Electromagnetic science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/electromagnetic-science-pack.png",
+    "raw": false
+  },
+  {
     "id": "electronic-circuit",
     "nameFr": "Circuit électronique",
+    "nameEn": "Electronic circuit",
     "type": "item",
     "icon": "assets/factorio/generated-icons/electronic-circuit.png",
     "raw": false
   },
   {
+    "id": "empty-module-slot",
+    "nameFr": "Empty module slot",
+    "nameEn": "Empty module slot",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "energy-shield-equipment",
     "nameFr": "Energy shield",
+    "nameEn": "Energy shield",
     "type": "item",
     "icon": null,
     "raw": false
@@ -422,6 +746,7 @@
   {
     "id": "energy-shield-mk2-equipment",
     "nameFr": "Energy shield MK2",
+    "nameEn": "Energy shield MK2",
     "type": "item",
     "icon": null,
     "raw": false
@@ -429,6 +754,7 @@
   {
     "id": "engine-unit",
     "nameFr": "Moteur",
+    "nameEn": "Engine unit",
     "type": "item",
     "icon": "assets/factorio/generated-icons/engine-unit.png",
     "raw": false
@@ -436,6 +762,7 @@
   {
     "id": "exoskeleton-equipment",
     "nameFr": "Exoskeleton",
+    "nameEn": "Exoskeleton",
     "type": "item",
     "icon": null,
     "raw": false
@@ -443,6 +770,7 @@
   {
     "id": "explosive-cannon-shell",
     "nameFr": "Explosive cannon shell",
+    "nameEn": "Explosive cannon shell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/explosive-cannon-shell.png",
     "raw": false
@@ -450,6 +778,7 @@
   {
     "id": "explosive-rocket",
     "nameFr": "Explosive rocket",
+    "nameEn": "Explosive rocket",
     "type": "item",
     "icon": "assets/factorio/generated-icons/explosive-rocket.png",
     "raw": false
@@ -457,6 +786,7 @@
   {
     "id": "explosive-uranium-cannon-shell",
     "nameFr": "Explosive uranium cannon shell",
+    "nameEn": "Explosive uranium cannon shell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/explosive-uranium-cannon-shell.png",
     "raw": false
@@ -464,13 +794,23 @@
   {
     "id": "explosives",
     "nameFr": "Explosifs",
+    "nameEn": "Explosives",
     "type": "item",
     "icon": "assets/factorio/generated-icons/explosives.png",
     "raw": false
   },
   {
+    "id": "express-loader",
+    "nameFr": "Express loader",
+    "nameEn": "Express loader",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "express-splitter",
     "nameFr": "Express splitter",
+    "nameEn": "Express splitter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/express-splitter.png",
     "raw": false
@@ -478,6 +818,7 @@
   {
     "id": "express-transport-belt",
     "nameFr": "Express transport belt",
+    "nameEn": "Express transport belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/express-transport-belt.png",
     "raw": false
@@ -485,6 +826,7 @@
   {
     "id": "express-underground-belt",
     "nameFr": "Express underground belt",
+    "nameEn": "Express underground belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/express-underground-belt.png",
     "raw": false
@@ -492,13 +834,23 @@
   {
     "id": "fast-inserter",
     "nameFr": "Bras robotisé rapide",
+    "nameEn": "Fast inserter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/fast-inserter.png",
     "raw": false
   },
   {
+    "id": "fast-loader",
+    "nameFr": "Fast loader",
+    "nameEn": "Fast loader",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "fast-splitter",
     "nameFr": "Répartiteur rapide",
+    "nameEn": "Fast splitter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/fast-splitter.png",
     "raw": false
@@ -506,6 +858,7 @@
   {
     "id": "fast-transport-belt",
     "nameFr": "Convoyeur rapide",
+    "nameEn": "Fast transport belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/fast-transport-belt.png",
     "raw": false
@@ -513,6 +866,7 @@
   {
     "id": "fast-underground-belt",
     "nameFr": "Fast underground belt",
+    "nameEn": "Fast underground belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/fast-underground-belt.png",
     "raw": false
@@ -520,6 +874,7 @@
   {
     "id": "firearm-magazine",
     "nameFr": "Chargeur de munitions",
+    "nameEn": "Firearm magazine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/firearm-magazine.png",
     "raw": false
@@ -527,6 +882,7 @@
   {
     "id": "fission-reactor-equipment",
     "nameFr": "Portable fission reactor",
+    "nameEn": "Portable fission reactor",
     "type": "item",
     "icon": null,
     "raw": false
@@ -534,6 +890,7 @@
   {
     "id": "flamethrower",
     "nameFr": "Flamethrower",
+    "nameEn": "Flamethrower",
     "type": "item",
     "icon": "assets/factorio/generated-icons/flamethrower.png",
     "raw": false
@@ -541,6 +898,7 @@
   {
     "id": "flamethrower-ammo",
     "nameFr": "Flamethrower ammo",
+    "nameEn": "Flamethrower ammo",
     "type": "item",
     "icon": "assets/factorio/generated-icons/flamethrower-ammo.png",
     "raw": false
@@ -548,6 +906,7 @@
   {
     "id": "flamethrower-turret",
     "nameFr": "Flamethrower turret",
+    "nameEn": "Flamethrower turret",
     "type": "item",
     "icon": "assets/factorio/generated-icons/flamethrower-turret.png",
     "raw": false
@@ -555,20 +914,111 @@
   {
     "id": "fluid-wagon",
     "nameFr": "Fluid wagon",
+    "nameEn": "Fluid wagon",
     "type": "item",
     "icon": "assets/factorio/generated-icons/fluid-wagon.png",
     "raw": false
   },
   {
+    "id": "fluorine",
+    "nameFr": "Fluorine",
+    "nameEn": "Fluorine",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/fluorine.png",
+    "raw": true
+  },
+  {
+    "id": "fluoroketone-cold",
+    "nameFr": "Fluoroketone (Cold)",
+    "nameEn": "Fluoroketone (Cold)",
+    "type": "fluid",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "fluoroketone-cold-barrel",
+    "nameFr": "Fluoroketone (Cold) barrel",
+    "nameEn": "Fluoroketone (Cold) barrel",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "fluoroketone-hot",
+    "nameFr": "Fluoroketone (Hot)",
+    "nameEn": "Fluoroketone (Hot)",
+    "type": "fluid",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "fluoroketone-hot-barrel",
+    "nameFr": "Fluoroketone (Hot) barrel",
+    "nameEn": "Fluoroketone (Hot) barrel",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "flying-robot-frame",
     "nameFr": "Flying robot frame",
+    "nameEn": "Flying robot frame",
     "type": "item",
     "icon": "assets/factorio/generated-icons/flying-robot-frame.png",
     "raw": false
   },
   {
+    "id": "foundation",
+    "nameFr": "Foundation",
+    "nameEn": "Foundation",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/foundation.png",
+    "raw": false
+  },
+  {
+    "id": "foundry",
+    "nameFr": "Foundry",
+    "nameEn": "Foundry",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/foundry.png",
+    "raw": false
+  },
+  {
+    "id": "fusion-generator",
+    "nameFr": "Fusion generator",
+    "nameEn": "Fusion generator",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/fusion-generator.png",
+    "raw": false
+  },
+  {
+    "id": "fusion-power-cell",
+    "nameFr": "Fusion power cell",
+    "nameEn": "Fusion power cell",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/fusion-power-cell.png",
+    "raw": false
+  },
+  {
+    "id": "fusion-reactor",
+    "nameFr": "Fusion reactor",
+    "nameEn": "Fusion reactor",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/fusion-reactor.png",
+    "raw": false
+  },
+  {
+    "id": "fusion-reactor-equipment",
+    "nameFr": "Portable fusion reactor",
+    "nameEn": "Portable fusion reactor",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "gate",
     "nameFr": "Gate",
+    "nameEn": "Gate",
     "type": "item",
     "icon": "assets/factorio/generated-icons/gate.png",
     "raw": false
@@ -576,6 +1026,7 @@
   {
     "id": "grenade",
     "nameFr": "Grenade",
+    "nameEn": "Grenade",
     "type": "item",
     "icon": "assets/factorio/generated-icons/grenade.png",
     "raw": false
@@ -583,6 +1034,7 @@
   {
     "id": "gun-turret",
     "nameFr": "Tourelle",
+    "nameEn": "Gun turret",
     "type": "item",
     "icon": "assets/factorio/generated-icons/gun-turret.png",
     "raw": false
@@ -590,6 +1042,7 @@
   {
     "id": "hazard-concrete",
     "nameFr": "Hazard concrete",
+    "nameEn": "Hazard concrete",
     "type": "item",
     "icon": "assets/factorio/generated-icons/hazard-concrete.png",
     "raw": false
@@ -597,20 +1050,39 @@
   {
     "id": "heat-exchanger",
     "nameFr": "Heat exchanger",
+    "nameEn": "Heat exchanger",
     "type": "item",
     "icon": "assets/factorio/generated-icons/heat-exchanger.png",
     "raw": false
   },
   {
+    "id": "heat-interface",
+    "nameFr": "Heat interface",
+    "nameEn": "Heat interface",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/heat-interface.png",
+    "raw": false
+  },
+  {
     "id": "heat-pipe",
     "nameFr": "Heat pipe",
+    "nameEn": "Heat pipe",
     "type": "item",
     "icon": "assets/factorio/generated-icons/heat-pipe.png",
     "raw": false
   },
   {
+    "id": "heating-tower",
+    "nameFr": "Heating tower",
+    "nameEn": "Heating tower",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/heating-tower.png",
+    "raw": false
+  },
+  {
     "id": "heavy-armor",
     "nameFr": "Heavy armor",
+    "nameEn": "Heavy armor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/heavy-armor.png",
     "raw": false
@@ -618,6 +1090,7 @@
   {
     "id": "heavy-oil",
     "nameFr": "Pétrole lourd",
+    "nameEn": "Heavy oil",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/heavy-oil.png",
     "raw": true
@@ -625,20 +1098,95 @@
   {
     "id": "heavy-oil-barrel",
     "nameFr": "Heavy oil barrel",
+    "nameEn": "Heavy oil barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/heavy-oil-barrel.png",
     "raw": false
   },
   {
+    "id": "holmium-ore",
+    "nameFr": "Holmium ore",
+    "nameEn": "Holmium ore",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/holmium-ore.png",
+    "raw": false
+  },
+  {
+    "id": "holmium-plate",
+    "nameFr": "Holmium plate",
+    "nameEn": "Holmium plate",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/holmium-plate.png",
+    "raw": false
+  },
+  {
+    "id": "holmium-solution",
+    "nameFr": "Holmium solution",
+    "nameEn": "Holmium solution",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/holmium-solution.png",
+    "raw": false
+  },
+  {
+    "id": "ice",
+    "nameFr": "Ice",
+    "nameEn": "Ice",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/ice.png",
+    "raw": false
+  },
+  {
+    "id": "ice-platform",
+    "nameFr": "Ice platform",
+    "nameEn": "Ice platform",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/ice-platform.png",
+    "raw": false
+  },
+  {
+    "id": "infinity-cargo-wagon",
+    "nameFr": "Infinity cargo wagon",
+    "nameEn": "Infinity cargo wagon",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "infinity-chest",
+    "nameFr": "Infinity chest",
+    "nameEn": "Infinity chest",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/infinity-chest.png",
+    "raw": false
+  },
+  {
+    "id": "infinity-pipe",
+    "nameFr": "Infinity pipe",
+    "nameEn": "Infinity pipe",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/infinity-pipe.png",
+    "raw": false
+  },
+  {
     "id": "inserter",
     "nameFr": "Bras robotisé",
+    "nameEn": "Inserter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/inserter.png",
     "raw": false
   },
   {
+    "id": "iron-bacteria",
+    "nameFr": "Iron bacteria",
+    "nameEn": "Iron bacteria",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/iron-bacteria.png",
+    "raw": false
+  },
+  {
     "id": "iron-chest",
     "nameFr": "Coffre en fer",
+    "nameEn": "Iron chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/iron-chest.png",
     "raw": false
@@ -646,6 +1194,7 @@
   {
     "id": "iron-gear-wheel",
     "nameFr": "Engrenage en fer",
+    "nameEn": "Iron gear wheel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/iron-gear-wheel.png",
     "raw": false
@@ -653,6 +1202,7 @@
   {
     "id": "iron-ore",
     "nameFr": "Minerai de fer",
+    "nameEn": "Iron ore",
     "type": "item",
     "icon": "assets/factorio/generated-icons/iron-ore.png",
     "raw": true
@@ -660,6 +1210,7 @@
   {
     "id": "iron-plate",
     "nameFr": "Plaque de fer",
+    "nameEn": "Iron plate",
     "type": "item",
     "icon": "assets/factorio/generated-icons/iron-plate.png",
     "raw": false
@@ -667,13 +1218,47 @@
   {
     "id": "iron-stick",
     "nameFr": "Bâton de fer",
+    "nameEn": "Iron stick",
     "type": "item",
     "icon": "assets/factorio/generated-icons/iron-stick.png",
     "raw": false
   },
   {
+    "id": "item-unknown",
+    "nameFr": "Unknown item",
+    "nameEn": "Unknown item",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "jelly",
+    "nameFr": "Jelly",
+    "nameEn": "Jelly",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/jelly.png",
+    "raw": false
+  },
+  {
+    "id": "jellynut",
+    "nameFr": "Jellynut",
+    "nameEn": "Jellynut",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/jellynut.png",
+    "raw": true
+  },
+  {
+    "id": "jellynut-seed",
+    "nameFr": "Jellynut seed",
+    "nameEn": "Jellynut seed",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/jellynut-seed.png",
+    "raw": false
+  },
+  {
     "id": "lab",
     "nameFr": "Laboratoire",
+    "nameEn": "Lab",
     "type": "item",
     "icon": "assets/factorio/generated-icons/lab.png",
     "raw": false
@@ -681,6 +1266,7 @@
   {
     "id": "land-mine",
     "nameFr": "Land mine",
+    "nameEn": "Land mine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/land-mine.png",
     "raw": false
@@ -688,20 +1274,39 @@
   {
     "id": "landfill",
     "nameFr": "Landfill",
+    "nameEn": "Landfill",
     "type": "item",
     "icon": "assets/factorio/generated-icons/landfill.png",
     "raw": false
   },
   {
+    "id": "lane-splitter",
+    "nameFr": "Lane splitter",
+    "nameEn": "Lane splitter",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/lane-splitter.png",
+    "raw": false
+  },
+  {
     "id": "laser-turret",
     "nameFr": "Laser turret",
+    "nameEn": "Laser turret",
     "type": "item",
     "icon": "assets/factorio/generated-icons/laser-turret.png",
     "raw": false
   },
   {
+    "id": "lava",
+    "nameFr": "Lava",
+    "nameEn": "Lava",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/lava.png",
+    "raw": true
+  },
+  {
     "id": "light-armor",
     "nameFr": "Light armor",
+    "nameEn": "Light armor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/light-armor.png",
     "raw": false
@@ -709,6 +1314,7 @@
   {
     "id": "light-oil",
     "nameFr": "Pétrole léger",
+    "nameEn": "Light oil",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/light-oil.png",
     "raw": false
@@ -716,13 +1322,79 @@
   {
     "id": "light-oil-barrel",
     "nameFr": "Light oil barrel",
+    "nameEn": "Light oil barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/light-oil-barrel.png",
     "raw": false
   },
   {
+    "id": "lightning-collector",
+    "nameFr": "Lightning collector",
+    "nameEn": "Lightning collector",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/lightning-collector.png",
+    "raw": false
+  },
+  {
+    "id": "lightning-rod",
+    "nameFr": "Lightning rod",
+    "nameEn": "Lightning rod",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/lightning-rod.png",
+    "raw": false
+  },
+  {
+    "id": "linked-belt",
+    "nameFr": "Linked belt",
+    "nameEn": "Linked belt",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/linked-belt.png",
+    "raw": false
+  },
+  {
+    "id": "linked-chest",
+    "nameFr": "Linked chest",
+    "nameEn": "Linked chest",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/linked-chest.png",
+    "raw": false
+  },
+  {
+    "id": "lithium",
+    "nameFr": "Lithium",
+    "nameEn": "Lithium",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/lithium.png",
+    "raw": false
+  },
+  {
+    "id": "lithium-brine",
+    "nameFr": "Lithium brine",
+    "nameEn": "Lithium brine",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/lithium-brine.png",
+    "raw": true
+  },
+  {
+    "id": "lithium-plate",
+    "nameFr": "Lithium plate",
+    "nameEn": "Lithium plate",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/lithium-plate.png",
+    "raw": false
+  },
+  {
+    "id": "loader",
+    "nameFr": "Loader",
+    "nameEn": "Loader",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/loader.png",
+    "raw": false
+  },
+  {
     "id": "locomotive",
     "nameFr": "Locomotive",
+    "nameEn": "Locomotive",
     "type": "item",
     "icon": "assets/factorio/generated-icons/locomotive.png",
     "raw": false
@@ -730,6 +1402,7 @@
   {
     "id": "logistic-robot",
     "nameFr": "Logistic robot",
+    "nameEn": "Logistic robot",
     "type": "item",
     "icon": "assets/factorio/generated-icons/logistic-robot.png",
     "raw": false
@@ -737,6 +1410,7 @@
   {
     "id": "logistic-science-pack",
     "nameFr": "Science logistique",
+    "nameEn": "Logistic science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/logistic-science-pack.png",
     "raw": false
@@ -744,6 +1418,7 @@
   {
     "id": "long-handed-inserter",
     "nameFr": "Bras robotisé long",
+    "nameEn": "Long-handed inserter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/long-handed-inserter.png",
     "raw": false
@@ -751,6 +1426,7 @@
   {
     "id": "low-density-structure",
     "nameFr": "Structure de faible densité",
+    "nameEn": "Low density structure",
     "type": "item",
     "icon": "assets/factorio/generated-icons/low-density-structure.png",
     "raw": false
@@ -758,6 +1434,7 @@
   {
     "id": "lubricant",
     "nameFr": "Lubrifiant",
+    "nameEn": "Lubricant",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/lubricant.png",
     "raw": false
@@ -765,20 +1442,47 @@
   {
     "id": "lubricant-barrel",
     "nameFr": "Lubricant barrel",
+    "nameEn": "Lubricant barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/lubricant-barrel.png",
     "raw": false
   },
   {
+    "id": "mech-armor",
+    "nameFr": "Mech armor",
+    "nameEn": "Mech armor",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/mech-armor.png",
+    "raw": false
+  },
+  {
     "id": "medium-electric-pole",
     "nameFr": "Poteau électrique moyen",
+    "nameEn": "Medium electric pole",
     "type": "item",
     "icon": "assets/factorio/generated-icons/medium-electric-pole.png",
     "raw": false
   },
   {
+    "id": "metallic-asteroid-chunk",
+    "nameFr": "Metallic asteroid chunk",
+    "nameEn": "Metallic asteroid chunk",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/metallic-asteroid-chunk.png",
+    "raw": true
+  },
+  {
+    "id": "metallurgic-science-pack",
+    "nameFr": "Metallurgic science pack",
+    "nameEn": "Metallurgic science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/metallurgic-science-pack.png",
+    "raw": false
+  },
+  {
     "id": "military-science-pack",
     "nameFr": "Military science pack",
+    "nameEn": "Military science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/military-science-pack.png",
     "raw": false
@@ -786,13 +1490,31 @@
   {
     "id": "modular-armor",
     "nameFr": "Modular armor",
+    "nameEn": "Modular armor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/modular-armor.png",
     "raw": false
   },
   {
+    "id": "molten-copper",
+    "nameFr": "Molten copper",
+    "nameEn": "Molten copper",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/molten-copper.png",
+    "raw": false
+  },
+  {
+    "id": "molten-iron",
+    "nameFr": "Molten iron",
+    "nameEn": "Molten iron",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/molten-iron.png",
+    "raw": false
+  },
+  {
     "id": "night-vision-equipment",
     "nameFr": "Nightvision",
+    "nameEn": "Nightvision",
     "type": "item",
     "icon": null,
     "raw": false
@@ -800,6 +1522,7 @@
   {
     "id": "nuclear-fuel",
     "nameFr": "Combustible nucléaire",
+    "nameEn": "Nuclear fuel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/nuclear-fuel.png",
     "raw": false
@@ -807,13 +1530,23 @@
   {
     "id": "nuclear-reactor",
     "nameFr": "Nuclear reactor",
+    "nameEn": "Nuclear reactor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/nuclear-reactor.png",
     "raw": false
   },
   {
+    "id": "nutrients",
+    "nameFr": "Nutrients",
+    "nameEn": "Nutrients",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/nutrients.png",
+    "raw": false
+  },
+  {
     "id": "offshore-pump",
     "nameFr": "Pompe côtière",
+    "nameEn": "Offshore pump",
     "type": "item",
     "icon": "assets/factorio/generated-icons/offshore-pump.png",
     "raw": false
@@ -821,20 +1554,71 @@
   {
     "id": "oil-refinery",
     "nameFr": "Raffinerie",
+    "nameEn": "Oil refinery",
     "type": "item",
     "icon": "assets/factorio/generated-icons/oil-refinery.png",
     "raw": false
   },
   {
+    "id": "one-way-valve",
+    "nameFr": "One-way valve",
+    "nameEn": "One-way valve",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "overflow-valve",
+    "nameFr": "Overflow valve",
+    "nameEn": "Overflow valve",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "overgrowth-jellynut-soil",
+    "nameFr": "Overgrowth jellynut soil",
+    "nameEn": "Overgrowth jellynut soil",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/overgrowth-jellynut-soil.png",
+    "raw": false
+  },
+  {
+    "id": "overgrowth-yumako-soil",
+    "nameFr": "Overgrowth yumako soil",
+    "nameEn": "Overgrowth yumako soil",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/overgrowth-yumako-soil.png",
+    "raw": false
+  },
+  {
+    "id": "oxide-asteroid-chunk",
+    "nameFr": "Oxide asteroid chunk",
+    "nameEn": "Oxide asteroid chunk",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/oxide-asteroid-chunk.png",
+    "raw": true
+  },
+  {
     "id": "passive-provider-chest",
     "nameFr": "Passive provider chest",
+    "nameEn": "Passive provider chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/passive-provider-chest.png",
     "raw": false
   },
   {
+    "id": "pentapod-egg",
+    "nameFr": "Pentapod egg",
+    "nameEn": "Pentapod egg",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/pentapod-egg.png",
+    "raw": false
+  },
+  {
     "id": "personal-laser-defense-equipment",
     "nameFr": "Personal laser defense",
+    "nameEn": "Personal laser defense",
     "type": "item",
     "icon": null,
     "raw": false
@@ -842,6 +1626,7 @@
   {
     "id": "personal-roboport-equipment",
     "nameFr": "Personal roboport",
+    "nameEn": "Personal roboport",
     "type": "item",
     "icon": null,
     "raw": false
@@ -849,6 +1634,7 @@
   {
     "id": "personal-roboport-mk2-equipment",
     "nameFr": "Personal roboport MK2",
+    "nameEn": "Personal roboport MK2",
     "type": "item",
     "icon": null,
     "raw": false
@@ -856,6 +1642,7 @@
   {
     "id": "petroleum-gas",
     "nameFr": "Gaz pétrolifère",
+    "nameEn": "Petroleum gas",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/petroleum-gas.png",
     "raw": false
@@ -863,6 +1650,7 @@
   {
     "id": "petroleum-gas-barrel",
     "nameFr": "Petroleum gas barrel",
+    "nameEn": "Petroleum gas barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/petroleum-gas-barrel.png",
     "raw": false
@@ -870,6 +1658,7 @@
   {
     "id": "piercing-rounds-magazine",
     "nameFr": "Chargeur perforant",
+    "nameEn": "Piercing rounds magazine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/piercing-rounds-magazine.png",
     "raw": false
@@ -877,6 +1666,7 @@
   {
     "id": "piercing-shotgun-shell",
     "nameFr": "Piercing shotgun shells",
+    "nameEn": "Piercing shotgun shells",
     "type": "item",
     "icon": null,
     "raw": false
@@ -884,6 +1674,7 @@
   {
     "id": "pipe",
     "nameFr": "Tuyau",
+    "nameEn": "Pipe",
     "type": "item",
     "icon": "assets/factorio/generated-icons/pipe.png",
     "raw": false
@@ -891,13 +1682,23 @@
   {
     "id": "pipe-to-ground",
     "nameFr": "Pipe to ground",
+    "nameEn": "Pipe to ground",
     "type": "item",
     "icon": "assets/factorio/generated-icons/pipe-to-ground.png",
     "raw": false
   },
   {
+    "id": "pistol",
+    "nameFr": "Pistol",
+    "nameEn": "Pistol",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/pistol.png",
+    "raw": false
+  },
+  {
     "id": "plastic-bar",
     "nameFr": "Plastique",
+    "nameEn": "Plastic bar",
     "type": "item",
     "icon": "assets/factorio/generated-icons/plastic-bar.png",
     "raw": false
@@ -905,6 +1706,7 @@
   {
     "id": "poison-capsule",
     "nameFr": "Poison capsule",
+    "nameEn": "Poison capsule",
     "type": "item",
     "icon": "assets/factorio/generated-icons/poison-capsule.png",
     "raw": false
@@ -912,6 +1714,7 @@
   {
     "id": "power-armor",
     "nameFr": "Power armor",
+    "nameEn": "Power armor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/power-armor.png",
     "raw": false
@@ -919,6 +1722,7 @@
   {
     "id": "power-armor-mk2",
     "nameFr": "Power armor MK2",
+    "nameEn": "Power armor MK2",
     "type": "item",
     "icon": null,
     "raw": false
@@ -926,6 +1730,7 @@
   {
     "id": "power-switch",
     "nameFr": "Power switch",
+    "nameEn": "Power switch",
     "type": "item",
     "icon": "assets/factorio/generated-icons/power-switch.png",
     "raw": false
@@ -933,6 +1738,7 @@
   {
     "id": "processing-unit",
     "nameFr": "Processeur",
+    "nameEn": "Processing unit",
     "type": "item",
     "icon": "assets/factorio/generated-icons/processing-unit.png",
     "raw": false
@@ -940,6 +1746,7 @@
   {
     "id": "production-science-pack",
     "nameFr": "Production science pack",
+    "nameEn": "Production science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/production-science-pack.png",
     "raw": false
@@ -947,6 +1754,7 @@
   {
     "id": "productivity-module",
     "nameFr": "Productivity module",
+    "nameEn": "Productivity module",
     "type": "item",
     "icon": "assets/factorio/generated-icons/productivity-module.png",
     "raw": false
@@ -954,6 +1762,7 @@
   {
     "id": "productivity-module-2",
     "nameFr": "Productivity module 2",
+    "nameEn": "Productivity module 2",
     "type": "item",
     "icon": "assets/factorio/generated-icons/productivity-module-2.png",
     "raw": false
@@ -961,6 +1770,7 @@
   {
     "id": "productivity-module-3",
     "nameFr": "Productivity module 3",
+    "nameEn": "Productivity module 3",
     "type": "item",
     "icon": "assets/factorio/generated-icons/productivity-module-3.png",
     "raw": false
@@ -968,13 +1778,39 @@
   {
     "id": "programmable-speaker",
     "nameFr": "Programmable speaker",
+    "nameEn": "Programmable speaker",
     "type": "item",
     "icon": "assets/factorio/generated-icons/programmable-speaker.png",
     "raw": false
   },
   {
+    "id": "promethium-asteroid-chunk",
+    "nameFr": "Promethium asteroid chunk",
+    "nameEn": "Promethium asteroid chunk",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/promethium-asteroid-chunk.png",
+    "raw": true
+  },
+  {
+    "id": "promethium-science-pack",
+    "nameFr": "Promethium science pack",
+    "nameEn": "Promethium science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/promethium-science-pack.png",
+    "raw": false
+  },
+  {
+    "id": "proxy-container",
+    "nameFr": "Proxy container",
+    "nameEn": "Proxy container",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "pump",
     "nameFr": "Pump",
+    "nameEn": "Pump",
     "type": "item",
     "icon": "assets/factorio/generated-icons/pump.png",
     "raw": false
@@ -982,13 +1818,47 @@
   {
     "id": "pumpjack",
     "nameFr": "Chevalet de pompage",
+    "nameEn": "Pumpjack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/pumpjack.png",
     "raw": false
   },
   {
+    "id": "quality-module",
+    "nameFr": "Quality module",
+    "nameEn": "Quality module",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/quality-module.png",
+    "raw": false
+  },
+  {
+    "id": "quality-module-2",
+    "nameFr": "Quality module 2",
+    "nameEn": "Quality module 2",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/quality-module-2.png",
+    "raw": false
+  },
+  {
+    "id": "quality-module-3",
+    "nameFr": "Quality module 3",
+    "nameEn": "Quality module 3",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/quality-module-3.png",
+    "raw": false
+  },
+  {
+    "id": "quantum-processor",
+    "nameFr": "Quantum processor",
+    "nameEn": "Quantum processor",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/quantum-processor.png",
+    "raw": false
+  },
+  {
     "id": "radar",
     "nameFr": "Radar",
+    "nameEn": "Radar",
     "type": "item",
     "icon": "assets/factorio/generated-icons/radar.png",
     "raw": false
@@ -996,6 +1866,7 @@
   {
     "id": "rail",
     "nameFr": "Rail",
+    "nameEn": "Rail",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rail.png",
     "raw": false
@@ -1003,27 +1874,79 @@
   {
     "id": "rail-chain-signal",
     "nameFr": "Rail chain signal",
+    "nameEn": "Rail chain signal",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rail-chain-signal.png",
     "raw": false
   },
   {
+    "id": "rail-ramp",
+    "nameFr": "Rail ramp",
+    "nameEn": "Rail ramp",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/rail-ramp.png",
+    "raw": false
+  },
+  {
     "id": "rail-signal",
     "nameFr": "Rail signal",
+    "nameEn": "Rail signal",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rail-signal.png",
     "raw": false
   },
   {
+    "id": "rail-support",
+    "nameFr": "Rail support",
+    "nameEn": "Rail support",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/rail-support.png",
+    "raw": false
+  },
+  {
+    "id": "railgun",
+    "nameFr": "Railgun",
+    "nameEn": "Railgun",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/railgun.png",
+    "raw": false
+  },
+  {
+    "id": "railgun-ammo",
+    "nameFr": "Railgun ammo",
+    "nameEn": "Railgun ammo",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/railgun-ammo.png",
+    "raw": false
+  },
+  {
+    "id": "railgun-turret",
+    "nameFr": "Railgun turret",
+    "nameEn": "Railgun turret",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/railgun-turret.png",
+    "raw": false
+  },
+  {
     "id": "raw-fish",
     "nameFr": "Raw fish",
+    "nameEn": "Raw fish",
     "type": "item",
     "icon": "assets/factorio/generated-icons/raw-fish.png",
     "raw": true
   },
   {
+    "id": "recycler",
+    "nameFr": "Recycler",
+    "nameEn": "Recycler",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/recycler.png",
+    "raw": false
+  },
+  {
     "id": "refined-concrete",
     "nameFr": "Béton raffiné",
+    "nameEn": "Refined concrete",
     "type": "item",
     "icon": "assets/factorio/generated-icons/refined-concrete.png",
     "raw": false
@@ -1031,6 +1954,7 @@
   {
     "id": "refined-hazard-concrete",
     "nameFr": "Refined hazard concrete",
+    "nameEn": "Refined hazard concrete",
     "type": "item",
     "icon": "assets/factorio/generated-icons/refined-hazard-concrete.png",
     "raw": false
@@ -1038,6 +1962,7 @@
   {
     "id": "repair-pack",
     "nameFr": "Repair pack",
+    "nameEn": "Repair pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/repair-pack.png",
     "raw": false
@@ -1045,6 +1970,7 @@
   {
     "id": "requester-chest",
     "nameFr": "Requester chest",
+    "nameEn": "Requester chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/requester-chest.png",
     "raw": false
@@ -1052,6 +1978,7 @@
   {
     "id": "roboport",
     "nameFr": "Roboport",
+    "nameEn": "Roboport",
     "type": "item",
     "icon": "assets/factorio/generated-icons/roboport.png",
     "raw": false
@@ -1059,6 +1986,7 @@
   {
     "id": "rocket",
     "nameFr": "Rocket",
+    "nameEn": "Rocket",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket.png",
     "raw": false
@@ -1066,6 +1994,7 @@
   {
     "id": "rocket-fuel",
     "nameFr": "Carburant de fusée",
+    "nameEn": "Rocket fuel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket-fuel.png",
     "raw": false
@@ -1073,6 +2002,7 @@
   {
     "id": "rocket-launcher",
     "nameFr": "Rocket launcher",
+    "nameEn": "Rocket launcher",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket-launcher.png",
     "raw": false
@@ -1080,6 +2010,7 @@
   {
     "id": "rocket-part",
     "nameFr": "Partie de fusée",
+    "nameEn": "Rocket part",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket-part.png",
     "raw": false
@@ -1087,6 +2018,7 @@
   {
     "id": "rocket-silo",
     "nameFr": "Silo de fusée",
+    "nameEn": "Rocket silo",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket-silo.png",
     "raw": false
@@ -1094,13 +2026,39 @@
   {
     "id": "rocket-turret",
     "nameFr": "Rocket turret",
+    "nameEn": "Rocket turret",
     "type": "item",
     "icon": "assets/factorio/generated-icons/rocket-turret.png",
     "raw": false
   },
   {
+    "id": "science",
+    "nameFr": "Science",
+    "nameEn": "Science",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "scrap",
+    "nameFr": "Scrap",
+    "nameEn": "Scrap",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/scrap.png",
+    "raw": true
+  },
+  {
+    "id": "selection-tool",
+    "nameFr": "Selection tool",
+    "nameEn": "Selection tool",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "selector-combinator",
     "nameFr": "Selector combinator",
+    "nameEn": "Selector combinator",
     "type": "item",
     "icon": "assets/factorio/generated-icons/selector-combinator.png",
     "raw": false
@@ -1108,6 +2066,7 @@
   {
     "id": "shotgun",
     "nameFr": "Shotgun",
+    "nameEn": "Shotgun",
     "type": "item",
     "icon": "assets/factorio/generated-icons/shotgun.png",
     "raw": false
@@ -1115,6 +2074,23 @@
   {
     "id": "shotgun-shell",
     "nameFr": "Shotgun shells",
+    "nameEn": "Shotgun shells",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "simple-entity-with-force",
+    "nameFr": "Simple entity with force",
+    "nameEn": "Simple entity with force",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "simple-entity-with-owner",
+    "nameFr": "Simple entity with owner",
+    "nameEn": "Simple entity with owner",
     "type": "item",
     "icon": null,
     "raw": false
@@ -1122,6 +2098,7 @@
   {
     "id": "slowdown-capsule",
     "nameFr": "Slowdown capsule",
+    "nameEn": "Slowdown capsule",
     "type": "item",
     "icon": "assets/factorio/generated-icons/slowdown-capsule.png",
     "raw": false
@@ -1129,6 +2106,7 @@
   {
     "id": "small-electric-pole",
     "nameFr": "Petit poteau électrique",
+    "nameEn": "Small electric pole",
     "type": "item",
     "icon": "assets/factorio/generated-icons/small-electric-pole.png",
     "raw": false
@@ -1136,6 +2114,7 @@
   {
     "id": "small-lamp",
     "nameFr": "Lamp",
+    "nameEn": "Lamp",
     "type": "item",
     "icon": null,
     "raw": false
@@ -1143,6 +2122,7 @@
   {
     "id": "solar-panel",
     "nameFr": "Panneau solaire",
+    "nameEn": "Solar panel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/solar-panel.png",
     "raw": false
@@ -1150,6 +2130,7 @@
   {
     "id": "solar-panel-equipment",
     "nameFr": "Portable solar panel",
+    "nameEn": "Portable solar panel",
     "type": "item",
     "icon": null,
     "raw": false
@@ -1157,13 +2138,47 @@
   {
     "id": "solid-fuel",
     "nameFr": "Combustible solide",
+    "nameEn": "Solid fuel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/solid-fuel.png",
     "raw": false
   },
   {
+    "id": "space-platform-foundation",
+    "nameFr": "Space platform foundation",
+    "nameEn": "Space platform foundation",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/space-platform-foundation.png",
+    "raw": false
+  },
+  {
+    "id": "space-platform-hub",
+    "nameFr": "Space platform hub",
+    "nameEn": "Space platform hub",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/space-platform-hub.png",
+    "raw": false
+  },
+  {
+    "id": "space-platform-starter-pack",
+    "nameFr": "Space platform starter pack",
+    "nameEn": "Space platform starter pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/space-platform-starter-pack.png",
+    "raw": false
+  },
+  {
+    "id": "space-science-pack",
+    "nameFr": "Space science pack",
+    "nameEn": "Space science pack",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/space-science-pack.png",
+    "raw": false
+  },
+  {
     "id": "speed-module",
     "nameFr": "Speed module",
+    "nameEn": "Speed module",
     "type": "item",
     "icon": "assets/factorio/generated-icons/speed-module.png",
     "raw": false
@@ -1171,6 +2186,7 @@
   {
     "id": "speed-module-2",
     "nameFr": "Speed module 2",
+    "nameEn": "Speed module 2",
     "type": "item",
     "icon": "assets/factorio/generated-icons/speed-module-2.png",
     "raw": false
@@ -1178,6 +2194,7 @@
   {
     "id": "speed-module-3",
     "nameFr": "Speed module 3",
+    "nameEn": "Speed module 3",
     "type": "item",
     "icon": "assets/factorio/generated-icons/speed-module-3.png",
     "raw": false
@@ -1185,6 +2202,7 @@
   {
     "id": "spidertron",
     "nameFr": "Spidertron",
+    "nameEn": "Spidertron",
     "type": "item",
     "icon": "assets/factorio/generated-icons/spidertron.png",
     "raw": false
@@ -1192,6 +2210,7 @@
   {
     "id": "splitter",
     "nameFr": "Répartiteur",
+    "nameEn": "Splitter",
     "type": "item",
     "icon": "assets/factorio/generated-icons/splitter.png",
     "raw": false
@@ -1199,13 +2218,23 @@
   {
     "id": "spoilage",
     "nameFr": "Spoilage",
+    "nameEn": "Spoilage",
     "type": "item",
     "icon": "assets/factorio/generated-icons/spoilage.png",
     "raw": true
   },
   {
+    "id": "stack-inserter",
+    "nameFr": "Stack inserter",
+    "nameEn": "Stack inserter",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/stack-inserter.png",
+    "raw": false
+  },
+  {
     "id": "steam",
     "nameFr": "Vapeur",
+    "nameEn": "Steam",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/steam.png",
     "raw": false
@@ -1213,6 +2242,7 @@
   {
     "id": "steam-engine",
     "nameFr": "Machine à vapeur",
+    "nameEn": "Steam engine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/steam-engine.png",
     "raw": false
@@ -1220,6 +2250,7 @@
   {
     "id": "steam-turbine",
     "nameFr": "Steam turbine",
+    "nameEn": "Steam turbine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/steam-turbine.png",
     "raw": false
@@ -1227,6 +2258,7 @@
   {
     "id": "steel-chest",
     "nameFr": "Coffre en acier",
+    "nameEn": "Steel chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/steel-chest.png",
     "raw": false
@@ -1234,6 +2266,7 @@
   {
     "id": "steel-furnace",
     "nameFr": "Four en acier",
+    "nameEn": "Steel furnace",
     "type": "item",
     "icon": "assets/factorio/generated-icons/steel-furnace.png",
     "raw": false
@@ -1241,6 +2274,7 @@
   {
     "id": "steel-plate",
     "nameFr": "Plaque d'acier",
+    "nameEn": "Steel plate",
     "type": "item",
     "icon": "assets/factorio/generated-icons/steel-plate.png",
     "raw": false
@@ -1248,6 +2282,7 @@
   {
     "id": "stone",
     "nameFr": "Pierre",
+    "nameEn": "Stone",
     "type": "item",
     "icon": "assets/factorio/generated-icons/stone.png",
     "raw": true
@@ -1255,6 +2290,7 @@
   {
     "id": "stone-brick",
     "nameFr": "Brique en pierre",
+    "nameEn": "Stone brick",
     "type": "item",
     "icon": "assets/factorio/generated-icons/stone-brick.png",
     "raw": false
@@ -1262,6 +2298,7 @@
   {
     "id": "stone-furnace",
     "nameFr": "Four en pierre",
+    "nameEn": "Stone furnace",
     "type": "item",
     "icon": "assets/factorio/generated-icons/stone-furnace.png",
     "raw": false
@@ -1269,6 +2306,7 @@
   {
     "id": "stone-wall",
     "nameFr": "Mur en pierre",
+    "nameEn": "Wall",
     "type": "item",
     "icon": "assets/factorio/generated-icons/stone-wall.png",
     "raw": false
@@ -1276,6 +2314,7 @@
   {
     "id": "storage-chest",
     "nameFr": "Storage chest",
+    "nameEn": "Storage chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/storage-chest.png",
     "raw": false
@@ -1283,6 +2322,7 @@
   {
     "id": "storage-tank",
     "nameFr": "Storage tank",
+    "nameEn": "Storage tank",
     "type": "item",
     "icon": "assets/factorio/generated-icons/storage-tank.png",
     "raw": false
@@ -1290,6 +2330,7 @@
   {
     "id": "submachine-gun",
     "nameFr": "Submachine gun",
+    "nameEn": "Submachine gun",
     "type": "item",
     "icon": "assets/factorio/generated-icons/submachine-gun.png",
     "raw": false
@@ -1297,6 +2338,7 @@
   {
     "id": "substation",
     "nameFr": "Sous-station",
+    "nameEn": "Substation",
     "type": "item",
     "icon": "assets/factorio/generated-icons/substation.png",
     "raw": false
@@ -1304,6 +2346,7 @@
   {
     "id": "sulfur",
     "nameFr": "Soufre",
+    "nameEn": "Sulfur",
     "type": "item",
     "icon": "assets/factorio/generated-icons/sulfur.png",
     "raw": false
@@ -1311,6 +2354,7 @@
   {
     "id": "sulfuric-acid",
     "nameFr": "Acide sulfurique",
+    "nameEn": "Sulfuric acid",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/sulfuric-acid.png",
     "raw": true
@@ -1318,13 +2362,23 @@
   {
     "id": "sulfuric-acid-barrel",
     "nameFr": "Sulfuric acid barrel",
+    "nameEn": "Sulfuric acid barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/sulfuric-acid-barrel.png",
     "raw": false
   },
   {
+    "id": "supercapacitor",
+    "nameFr": "Supercapacitor",
+    "nameEn": "Supercapacitor",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/supercapacitor.png",
+    "raw": false
+  },
+  {
     "id": "superconductor",
     "nameFr": "Superconductor",
+    "nameEn": "Superconductor",
     "type": "item",
     "icon": "assets/factorio/generated-icons/superconductor.png",
     "raw": false
@@ -1332,13 +2386,79 @@
   {
     "id": "tank",
     "nameFr": "Tank",
+    "nameEn": "Tank",
     "type": "item",
     "icon": "assets/factorio/generated-icons/tank.png",
     "raw": false
   },
   {
+    "id": "tesla-ammo",
+    "nameFr": "Tesla ammo",
+    "nameEn": "Tesla ammo",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/tesla-ammo.png",
+    "raw": false
+  },
+  {
+    "id": "tesla-turret",
+    "nameFr": "Tesla turret",
+    "nameEn": "Tesla turret",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/tesla-turret.png",
+    "raw": false
+  },
+  {
+    "id": "teslagun",
+    "nameFr": "Tesla gun",
+    "nameEn": "Tesla gun",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "thruster",
+    "nameFr": "Thruster",
+    "nameEn": "Thruster",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/thruster.png",
+    "raw": false
+  },
+  {
+    "id": "thruster-fuel",
+    "nameFr": "Thruster fuel",
+    "nameEn": "Thruster fuel",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/thruster-fuel.png",
+    "raw": false
+  },
+  {
+    "id": "thruster-oxidizer",
+    "nameFr": "Thruster oxidizer",
+    "nameEn": "Thruster oxidizer",
+    "type": "fluid",
+    "icon": "assets/factorio/generated-icons/thruster-oxidizer.png",
+    "raw": false
+  },
+  {
+    "id": "toolbelt-equipment",
+    "nameFr": "Toolbelt equipment",
+    "nameEn": "Toolbelt equipment",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/toolbelt-equipment.png",
+    "raw": false
+  },
+  {
+    "id": "top-up-valve",
+    "nameFr": "Top-up valve",
+    "nameEn": "Top-up valve",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
     "id": "train-stop",
     "nameFr": "Train stop",
+    "nameEn": "Train stop",
     "type": "item",
     "icon": "assets/factorio/generated-icons/train-stop.png",
     "raw": false
@@ -1346,34 +2466,95 @@
   {
     "id": "transport-belt",
     "nameFr": "Convoyeur",
+    "nameEn": "Transport belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/transport-belt.png",
     "raw": false
   },
   {
+    "id": "tree-seed",
+    "nameFr": "Tree seed",
+    "nameEn": "Tree seed",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/tree-seed.png",
+    "raw": false
+  },
+  {
     "id": "tungsten-carbide",
     "nameFr": "Tungsten carbide",
+    "nameEn": "Tungsten carbide",
     "type": "item",
     "icon": "assets/factorio/generated-icons/tungsten-carbide.png",
     "raw": false
   },
   {
+    "id": "tungsten-ore",
+    "nameFr": "Tungsten ore",
+    "nameEn": "Tungsten ore",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/tungsten-ore.png",
+    "raw": true
+  },
+  {
     "id": "tungsten-plate",
     "nameFr": "Tungsten plate",
+    "nameEn": "Tungsten plate",
     "type": "item",
     "icon": "assets/factorio/generated-icons/tungsten-plate.png",
     "raw": false
   },
   {
+    "id": "turbo-loader",
+    "nameFr": "Turbo loader",
+    "nameEn": "Turbo loader",
+    "type": "item",
+    "icon": null,
+    "raw": false
+  },
+  {
+    "id": "turbo-splitter",
+    "nameFr": "Turbo splitter",
+    "nameEn": "Turbo splitter",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/turbo-splitter.png",
+    "raw": false
+  },
+  {
+    "id": "turbo-transport-belt",
+    "nameFr": "Turbo transport belt",
+    "nameEn": "Turbo transport belt",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/turbo-transport-belt.png",
+    "raw": false
+  },
+  {
+    "id": "turbo-underground-belt",
+    "nameFr": "Turbo underground belt",
+    "nameEn": "Turbo underground belt",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/turbo-underground-belt.png",
+    "raw": false
+  },
+  {
     "id": "underground-belt",
     "nameFr": "Convoyeur souterrain",
+    "nameEn": "Underground belt",
     "type": "item",
     "icon": "assets/factorio/generated-icons/underground-belt.png",
     "raw": false
   },
   {
+    "id": "upgrade-planner",
+    "nameFr": "Upgrade planner",
+    "nameEn": "Upgrade planner",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/upgrade-planner.png",
+    "raw": false
+  },
+  {
     "id": "uranium-235",
     "nameFr": "Uranium 235",
+    "nameEn": "Uranium-235",
     "type": "item",
     "icon": null,
     "raw": false
@@ -1381,6 +2562,7 @@
   {
     "id": "uranium-238",
     "nameFr": "Uranium 238",
+    "nameEn": "Uranium-238",
     "type": "item",
     "icon": null,
     "raw": false
@@ -1388,6 +2570,7 @@
   {
     "id": "uranium-cannon-shell",
     "nameFr": "Uranium cannon shell",
+    "nameEn": "Uranium cannon shell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/uranium-cannon-shell.png",
     "raw": false
@@ -1395,6 +2578,7 @@
   {
     "id": "uranium-fuel-cell",
     "nameFr": "Uranium fuel cell",
+    "nameEn": "Uranium fuel cell",
     "type": "item",
     "icon": "assets/factorio/generated-icons/uranium-fuel-cell.png",
     "raw": false
@@ -1402,6 +2586,7 @@
   {
     "id": "uranium-ore",
     "nameFr": "Minerai d'uranium",
+    "nameEn": "Uranium ore",
     "type": "item",
     "icon": "assets/factorio/generated-icons/uranium-ore.png",
     "raw": true
@@ -1409,6 +2594,7 @@
   {
     "id": "uranium-rounds-magazine",
     "nameFr": "Uranium rounds magazine",
+    "nameEn": "Uranium rounds magazine",
     "type": "item",
     "icon": "assets/factorio/generated-icons/uranium-rounds-magazine.png",
     "raw": false
@@ -1416,6 +2602,7 @@
   {
     "id": "utility-science-pack",
     "nameFr": "Utility science pack",
+    "nameEn": "Utility science pack",
     "type": "item",
     "icon": "assets/factorio/generated-icons/utility-science-pack.png",
     "raw": false
@@ -1423,6 +2610,7 @@
   {
     "id": "water",
     "nameFr": "Eau",
+    "nameEn": "Water",
     "type": "fluid",
     "icon": "assets/factorio/generated-icons/water.png",
     "raw": true
@@ -1430,6 +2618,7 @@
   {
     "id": "water-barrel",
     "nameFr": "Baril d'eau",
+    "nameEn": "Water barrel",
     "type": "item",
     "icon": "assets/factorio/generated-icons/water-barrel.png",
     "raw": false
@@ -1437,6 +2626,7 @@
   {
     "id": "wood",
     "nameFr": "Bois",
+    "nameEn": "Wood",
     "type": "item",
     "icon": "assets/factorio/generated-icons/wood.png",
     "raw": true
@@ -1444,8 +2634,33 @@
   {
     "id": "wooden-chest",
     "nameFr": "Coffre en bois",
+    "nameEn": "Wooden chest",
     "type": "item",
     "icon": "assets/factorio/generated-icons/wooden-chest.png",
+    "raw": false
+  },
+  {
+    "id": "yumako",
+    "nameFr": "Yumako",
+    "nameEn": "Yumako",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/yumako.png",
+    "raw": true
+  },
+  {
+    "id": "yumako-mash",
+    "nameFr": "Yumako mash",
+    "nameEn": "Yumako mash",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/yumako-mash.png",
+    "raw": false
+  },
+  {
+    "id": "yumako-seed",
+    "nameFr": "Yumako seed",
+    "nameEn": "Yumako seed",
+    "type": "item",
+    "icon": "assets/factorio/generated-icons/yumako-seed.png",
     "raw": false
   }
 ]
