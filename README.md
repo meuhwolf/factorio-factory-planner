@@ -8,10 +8,10 @@ Import du catalogue complet de prototypes, sans filtrer les recettes par planèt
 
 - **333 objets et fluides**
 - **659 recettes** (216 édition de base, 443 Space Age)
-- **17 machines**
+- **17 machines de fabrication**
 - **26 matières premières identifiées par la source**
 
-Les recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
+Les 17 machines correspondent aux bâtiments de fabrication associés aux catégories de recettes. Les machines d'extraction (foreuses, pompes, etc.), les centrales et les consommateurs d'énergie devront être ajoutés dans un catalogue séparé, avec leurs propres propriétés.\n\nLes recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
 
 ## Fichiers
 
@@ -29,7 +29,7 @@ La source indique Factorio **2.0.77**, distribution **official-headless**, avec 
 ## Vérifications effectuées à l'import
 
 - Chaque ingrédient et chaque produit d'une recette doit correspondre à un objet ou fluide du catalogue.
-- Les catégories de recettes sont recoupées avec les catégories des machines.
+- Les catégories de recettes sont recoupées avec les catégories des machines. Les 10 recettes techniques `parameters` sont identifiées séparément et ne sont pas des recettes de fabrication ordinaires.
 - Les identifiants sont conservés tels que fournis par la source.
 
 **Important :** cette base est une importation du catalogue de prototypes, pas encore une validation manuelle de chaque recette en jeu. Les conditions de surface doivent être utilisées pour déterminer les recettes accessibles sur chaque planète. Les icônes référencées ne sont pas encore toutes copiées comme fichiers image dans le dépôt.
