@@ -1,0 +1,41 @@
+[
+  {
+    "id":"iron-plate",
+    "name":"Fonte du fer",
+    "category":"smelting",
+    "planet":"nauvis",
+    "time":3.2,
+    "machine":"Four en pierre",
+    "machineSpeed":1,
+    "ingredients":[{"id":"iron-ore","amount":1}],
+    "products":[{"id":"iron-plate","amount":1}],
+    "verification":"prototype-known",
+    "source":"À recouper avec les prototypes du jeu avant validation Nauvis complète"
+  },
+  {
+    "id":"copper-plate",
+    "name":"Fonte du cuivre",
+    "category":"smelting",
+    "planet":"nauvis",
+    "time":3.2,
+    "machine":"Four en pierre",
+    "machineSpeed":1,
+    "ingredients":[{"id":"copper-ore","amount":1}],
+    "products":[{"id":"copper-plate","amount":1}],
+    "verification":"prototype-known",
+    "source":"À recouper avec les prototypes du jeu avant validation Nauvis complète"
+  },
+  {
+    "id":"stone-brick",
+    "name":"Brique en pierre",
+    "category":"smelting",
+    "planet":"nauvis",
+    "time":3.2,
+    "machine":"Four en pierre",
+    "machineSpeed":1,
+    "ingredients":[{"id":"stone","amount":2}],
+    "products":[{"id":"stone-brick","amount":1}],
+    "verification":"prototype-known",
+    "source":"À recouper avec les prototypes du jeu avant validation Nauvis complète"
+  }
+]
