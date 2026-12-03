@@ -1,3 +1,122 @@
 [
-  {"id":"stone-furnace","name":"Four en pierre","craftingSpeed":1,"categories":["smelting"],"planet":"nauvis","verification":"prototype-known"}
+  {
+    "id": "assembling-machine-1",
+    "nameFr": "Assembleuse 1",
+    "speed": 0.5,
+    "categories": [
+      "advanced-crafting",
+      "basic-crafting",
+      "crafting",
+      "electronics",
+      "pressing"
+    ],
+    "moduleSlots": 0
+  },
+  {
+    "id": "assembling-machine-2",
+    "nameFr": "Assembleuse 2",
+    "speed": 0.75,
+    "categories": [
+      "advanced-crafting",
+      "basic-crafting",
+      "crafting",
+      "crafting-with-fluid",
+      "crafting-with-fluid-or-metallurgy",
+      "cryogenics-or-assembling",
+      "electronics",
+      "electronics-or-assembling",
+      "electronics-with-fluid",
+      "metallurgy-or-assembling",
+      "organic-or-assembling",
+      "organic-or-hand-crafting",
+      "pressing"
+    ],
+    "moduleSlots": 2
+  },
+  {
+    "id": "assembling-machine-3",
+    "nameFr": "Assembleuse 3",
+    "speed": 1.25,
+    "categories": [
+      "advanced-crafting",
+      "basic-crafting",
+      "crafting",
+      "crafting-with-fluid",
+      "crafting-with-fluid-or-metallurgy",
+      "cryogenics-or-assembling",
+      "electronics",
+      "electronics-or-assembling",
+      "electronics-with-fluid",
+      "metallurgy-or-assembling",
+      "organic-or-assembling",
+      "organic-or-hand-crafting",
+      "pressing"
+    ],
+    "moduleSlots": 4
+  },
+  {
+    "id": "centrifuge",
+    "nameFr": "Centrifugeuse",
+    "speed": 1,
+    "categories": [
+      "centrifuging"
+    ],
+    "moduleSlots": 2
+  },
+  {
+    "id": "chemical-plant",
+    "nameFr": "Usine chimique",
+    "speed": 1,
+    "categories": [
+      "chemistry",
+      "chemistry-or-cryogenics",
+      "organic-or-chemistry"
+    ],
+    "moduleSlots": 3
+  },
+  {
+    "id": "oil-refinery",
+    "nameFr": "Raffinerie",
+    "speed": 1,
+    "categories": [
+      "oil-processing"
+    ],
+    "moduleSlots": 3
+  },
+  {
+    "id": "electric-furnace",
+    "nameFr": "Four électrique",
+    "speed": 2,
+    "categories": [
+      "smelting"
+    ],
+    "moduleSlots": 2
+  },
+  {
+    "id": "steel-furnace",
+    "nameFr": "Four en acier",
+    "speed": 2,
+    "categories": [
+      "smelting"
+    ],
+    "moduleSlots": 0
+  },
+  {
+    "id": "stone-furnace",
+    "nameFr": "Four en pierre",
+    "speed": 1,
+    "categories": [
+      "smelting"
+    ],
+    "moduleSlots": 0
+  },
+  {
+    "id": "rocket-silo",
+    "nameFr": "Silo de fusée",
+    "speed": 1,
+    "categories": [
+      "rocket-building"
+    ],
+    "moduleSlots": 4
+  }
 ]
