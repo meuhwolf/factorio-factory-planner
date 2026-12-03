@@ -254,7 +254,7 @@
     "plasmaOutputMW": 100,
     "fluidInputs": [
       {
-        "id": "fluoroketone",
+        "id": "fluoroketone-cold",
         "temperature": "cold",
         "ratePerSecond": 4
       }
@@ -285,13 +285,13 @@
     "electricOutputMW": 50,
     "fluidInputs": [
       {
-        "id": "plasma",
+        "id": "fusion-plasma",
         "ratePerSecond": 2
       }
     ],
     "fluidOutputs": [
       {
-        "id": "fluoroketone",
+        "id": "fluoroketone-hot",
         "temperature": "hot",
         "ratePerSecond": 2
       }
