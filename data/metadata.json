@@ -50,7 +50,8 @@
     "materials": 333,
     "recipes": 659,
     "machines": 17,
-    "extractionMachines": 5
+    "extractionMachines": 5,
+    "powerMachines": 11
   },
   "editions": {
     "recipes": {
@@ -71,7 +72,8 @@
     "note": "Contrôles structurels réalisés à l'import. Les recettes paramétriques sont des entrées techniques sans ingrédients ni produits; elles ne doivent pas être traitées comme des recettes de fabrication ordinaires."
   },
   "dataFiles": [
-    "data/extraction-machines.json"
+    "data/extraction-machines.json",
+    "data/power-machines.json"
   ],
   "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent."
 }
