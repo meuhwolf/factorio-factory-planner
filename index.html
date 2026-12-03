@@ -1,19 +1,8 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171d20"><title>Factorio Factory Planner</title><link rel="stylesheet" href="css/style.css?v=5"></head>
-<body>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171d20"><title>Factorio Factory Planner</title><link rel="stylesheet" href="css/style.css?v=6"></head><body>
 <header class="topbar"><a class="brand" href="./"><span class="gear">⚙</span><span><b>FACTORIO</b><small>FACTORY PLANNER <i>SPACE AGE</i></small></span></a><span class="version">NAUVIS · 2.0</span></header>
-<main class="wrap">
-<section class="intro"><div class="eyebrow">ÉTAPE 01 · NAUVIS UNIQUEMENT</div><h1>Que veux-tu<br><em>fabriquer ?</em></h1><p>Choisis une recette et indique la quantité souhaitée. Les machines et les calculs viendront dans les étapes suivantes.</p></section>
-<section class="workspace">
-<div class="section-title"><span class="number">01</span><div><h2>Choisir une recette</h2><p>Les recettes sont séparées par type de fabrication</p></div><span class="count" id="recipe-count">Chargement…</span></div>
-<div class="filters"><input id="search" type="search" placeholder="🔎  Rechercher un produit ou une recette…"><select id="family"><option value="all">Toutes les familles</option><option value="assembly">Assemblage · assembleuses</option><option value="other">Autres fabrications</option></select></div>
-<div id="recipe-groups"><div class="loading">Chargement du catalogue de Nauvis…</div></div>
-</section>
-<section class="workspace selected" id="selection" hidden>
-<div class="section-title"><span class="number">02</span><div><h2>Quantité souhaitée</h2><p>Combien veux-tu produire ?</p></div></div>
-<div class="selected-recipe" id="selected-recipe"></div>
-<div class="quantity-panel"><label for="quantity">Objectif de production</label><div class="input-unit"><input id="quantity" type="number" min="0.01" step="1" value="60" inputmode="decimal"><select id="unit"><option value="min">objets / minute</option><option value="sec">objets / seconde</option><option value="hour">objets / heure</option></select></div></div>
-<div class="actions"><button id="reset" class="reset-button" type="button">↺ Réinitialiser le calculateur</button><span>Retour à l'état initial</span></div>
-</section>
-<footer><span>MEUHWOLF · FACTORIO FACTORY PLANNER</span><span>RECETTES COMPATIBLES AVEC NAUVIS</span></footer>
-</main><script src="js/calculator.js?v=5"></script></body></html>
+<main class="wrap"><section class="intro"><div class="eyebrow">ÉTAPE 01 · NAUVIS UNIQUEMENT</div><h1>Que veux-tu<br><em>fabriquer ?</em></h1><p>Choisis une recette et indique la quantité souhaitée. Les machines et les calculs viendront ensuite.</p></section>
+<section class="workspace"><div class="section-title"><span class="number">01</span><div><h2>Choisir une recette</h2><p>Les recettes d'assembleuses sont affichées en premier</p></div><span class="count" id="recipe-count">Chargement…</span></div>
+<div class="filters"><input id="search" type="search" placeholder="🔎  Rechercher : circuit, engrenage, plaque…"><select id="category"><option value="">Toutes les catégories</option></select></div>
+<div class="recipe-grid" id="recipes"><div class="loading">Chargement des recettes de Nauvis…</div></div></section>
+<section class="workspace selected" id="selection" hidden><div class="section-title"><span class="number">02</span><div><h2>Quantité souhaitée</h2><p>Combien veux-tu fabriquer ?</p></div></div><div class="selected-recipe" id="selected-recipe"></div><div class="quantity-panel"><label for="quantity">Objectif de production</label><div class="input-unit"><input id="quantity" type="number" min="0.01" step="1" value="60" inputmode="decimal"><select id="unit"><option value="min">objets / minute</option><option value="sec">objets / seconde</option><option value="hour">objets / heure</option></select></div></div><div class="actions"><button id="reset" class="reset-button" type="button">↺ Réinitialiser le calculateur</button><span>Tout remettre à zéro</span></div></section>
+<footer><span>MEUHWOLF · FACTORIO FACTORY PLANNER</span><span>RECETTES DE NAUVIS</span></footer></main><script src="js/calculator.js?v=6"></script></body></html>
