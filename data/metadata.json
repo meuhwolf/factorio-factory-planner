@@ -53,7 +53,8 @@
     "extractionMachines": 5,
     "powerMachines": 11,
     "logisticsEquipment": 28,
-    "storageModulesNetwork": 23
+    "storageModulesNetwork": 23,
+    "machineRecipeCompatibility": 17
   },
   "editions": {
     "recipes": {
@@ -71,13 +72,19 @@
     "hiddenRecipes": 319,
     "recipesWithSurfaceConditions": 36,
     "parameterPlaceholderRecipes": 10,
-    "note": "Contrôles structurels réalisés à l'import. Les recettes paramétriques sont des entrées techniques sans ingrédients ni produits; elles ne doivent pas être traitées comme des recettes de fabrication ordinaires."
+    "note": "Contrôles structurels réalisés à l'import. Les recettes paramétriques sont des entrées techniques sans ingrédients ni produits; elles ne doivent pas être traitées comme des recettes de fabrication ordinaires.",
+    "machineRecipeCompatibility": {
+      "machines": 17,
+      "unmatchedRecipeReferences": 0,
+      "note": "Correspondance calculée à partir des catégories de fabrication et catégories de recettes du catalogue 2.0.77."
+    }
   },
   "dataFiles": [
     "data/extraction-machines.json",
     "data/power-machines.json",
     "data/logistics-equipment.json",
-    "data/storage-modules-network.json"
+    "data/storage-modules-network.json",
+    "data/machine-recipe-compatibility.json"
   ],
   "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent.",
   "logisticsNote": "Débits de convoyeurs et pompes documentés. Les tuyaux n'ont pas de débit fixe universel : leur débit dépend du réseau et de sa configuration. Le débit réel des bras dépend des distances, objets, bonus de capacité et contexte de transfert."
