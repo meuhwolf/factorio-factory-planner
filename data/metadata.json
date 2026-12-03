@@ -51,7 +51,8 @@
     "recipes": 659,
     "machines": 17,
     "extractionMachines": 5,
-    "powerMachines": 11
+    "powerMachines": 11,
+    "logisticsEquipment": 28
   },
   "editions": {
     "recipes": {
@@ -73,7 +74,9 @@
   },
   "dataFiles": [
     "data/extraction-machines.json",
-    "data/power-machines.json"
+    "data/power-machines.json",
+    "data/logistics-equipment.json"
   ],
-  "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent."
+  "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent.",
+  "logisticsNote": "Débits de convoyeurs et pompes documentés. Les tuyaux n'ont pas de débit fixe universel : leur débit dépend du réseau et de sa configuration. Le débit réel des bras dépend des distances, objets, bonus de capacité et contexte de transfert."
 }
