@@ -1,44 +1,39 @@
 # Factorio Factory Planner
 
-Calculateur de production pour **Factorio 2.0.77 + Space Age**, avec Nauvis comme première planète.
+Base de données structurée pour **Factorio 2.0.77 + Space Age**.
 
-## Version actuelle : V0.2 — calculateur Nauvis testable
+## État de la base
 
-- Sélection d'un objet et d'un débit en objets/minute.
-- Sélection de la recette quand plusieurs recettes produisent le même objet.
-- Choix de la machine pour le produit final.
-- Décomposition récursive de la chaîne de production.
-- Besoins en ressources brutes, composants intermédiaires et machines.
-- Arbre de production consultable étape par étape.
-- Interface adaptée au téléphone.
+Import du catalogue complet de prototypes, sans filtrer les recettes par planète ou par extension :
 
-Le calcul actuel n'applique pas encore les modules, bonus de recherche, productivité, foreuses, pompes ni consommation électrique. Les machines des étapes intermédiaires utilisent automatiquement une machine de base compatible.
+- **333 objets et fluides**
+- **659 recettes** (216 édition de base, 443 Space Age)
+- **17 machines**
+- **26 matières premières identifiées par la source**
 
-## Données
+Les recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
 
-Le catalogue embarqué contient les recettes non cachées de l'édition de base, filtrées sur les catégories de machines de Nauvis :
-- 201 recettes
-- 207 objets et fluides utilisés
-- 10 machines de base
-- 13 ressources brutes identifiées
+## Fichiers
 
-Source de départ : catalogue de prototypes Factorio 2.0.77 (distribution official-headless), référencé dans `data/metadata.json`. Les recettes non débloquées par technologie restent présentes et sont signalées comme verrouillées. Les données doivent encore être comparées en jeu avant d'être considérées comme définitivement validées.
+- `data/items.json` : objets, fluides, noms source, icônes référencées et indicateur de matière première.
+- `data/recipes.json` : recettes, ingrédients, quantités, produits, temps, catégorie, extension, déblocage, productivité, qualité et conditions de surface.
+- `data/machines.json` : machines, vitesse de fabrication, catégories compatibles, emplacements de modules et dimensions.
+- `data/metadata.json` : version du jeu, provenance, extensions et liste des matières premières.
 
-## Lancer le calculateur
+## Provenance
 
-Ouvrir la page GitHub Pages du dépôt. Le navigateur charge les fichiers JSON locaux du dépôt ; aucune API externe n'est requise au fonctionnement.
+Catalogue source : [catalog-2.0.77.json](https://raw.githubusercontent.com/0sdknum/factorio-live-planner/main/internal/entities/factorio-recipe/config/catalog-2.0.77.json)
 
-## Structure
+La source indique Factorio **2.0.77**, distribution **official-headless**, avec les mods `base`, `elevated-rails`, `quality` et `space-age`. Les données sont importées et normalisées pour le projet; les noms français précédemment présents sont conservés. Les autres noms gardent le nom de la source.
 
-- `data/` : objets, recettes, machines et métadonnées Nauvis.
-- `css/` : présentation.
-- `js/` : chargement des données et calculs.
-- `docs/` : notes de validation et provenance des données.
+## Vérifications effectuées à l'import
 
-## Prochaines étapes
+- Chaque ingrédient et chaque produit d'une recette doit correspondre à un objet ou fluide du catalogue.
+- Les catégories de recettes sont recoupées avec les catégories des machines.
+- Les identifiants sont conservés tels que fournis par la source.
 
-1. Tester les chaînes simples et intermédiaires sur téléphone.
-2. Corriger les écarts constatés avec le jeu.
-3. Ajouter le choix de machine pour chaque recette intermédiaire.
-4. Ajouter les modules, bonus et dimensionnement des foreuses/fluides.
-5. Compléter les recettes et contraintes Nauvis avant d'ouvrir les autres planètes.
+**Important :** cette base est une importation du catalogue de prototypes, pas encore une validation manuelle de chaque recette en jeu. Les conditions de surface doivent être utilisées pour déterminer les recettes accessibles sur chaque planète. Les icônes référencées ne sont pas encore toutes copiées comme fichiers image dans le dépôt.
+
+## Étape suivante
+
+Auditer et compléter les données par planète et vérifier les chaînes de production avant de reconstruire l'interface et le moteur de calcul.
