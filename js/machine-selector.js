@@ -12,7 +12,7 @@ function chainRecipeAvailable(recipe){
  const props=chainPlanetProperties[chainPlanet]||{};
  return (recipe.surfaceConditions||[]).every(c=>props[c.property]!==undefined&&props[c.property]>=c.min&&props[c.property]<=c.max);
 }
-const chainRecipesFor=id=>chainRecipes.filter(r=>!r.isParameter&&!r.hidden&&chainRecipeAvailable(r)&&r.products?.some(p=>p.id===id));
+const chainRecipesFor=id=>chainRecipes.filter(r=>!r.isParameter&&chainRecipeAvailable(r)&&r.products?.some(p=>p.id===id));
 const chainMachineOptions=recipe=>chainMachines.filter(m=>(m.categories||[]).includes(recipe.category));
 function chainMethodsFor(id){
  const methods=chainRecipesFor(id).map(r=>({kind:"recipe",id:r.id,label:r.nameFr||r.nameEn||r.id,recipe:r}));
