@@ -2,22 +2,37 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14191d"><title>Factorio Factory Planner</title>
-<link rel="stylesheet" href="css/style.css?v=7">
+<meta name="theme-color" content="#171d20"><title>Factorio Factory Planner</title>
+<link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body>
-<header class="topbar"><div class="brand"><div class="logo">⚙</div><div><b>FACTORIO</b><small>FACTORY PLANNER <i>V0.3</i></small></div></div><div class="status"><span></span> NAUVIS / 2.0 + SPACE AGE</div></header>
+<header class="topbar"><a class="brand" href="./"><span class="logo">⚙</span><span><b>FACTORIO</b><small>FACTORY PLANNER <i>SPACE AGE</i></small></span></a><span class="status">NAUVIS · 2.0</span></header>
 <main class="shell">
-<div class="planetbar"><button class="planet active">🌍 Nauvis</button></div>
-<section class="panel">
-<div class="panel-head"><strong>1. CHOISIR CE QUE TU VEUX FABRIQUER</strong><span>PRODUIT FINAL</span></div>
+<div class="planetbar" id="planetbar">
+<button class="planet active">🌍 Nauvis</button><button class="planet" disabled>🌋 Vulcanus</button><button class="planet" disabled>⚡ Fulgora</button><button class="planet" disabled>🌿 Gleba</button><button class="planet" disabled>❄ Aquilo</button><button class="planet" disabled>🚀 Espace</button>
+</div>
+<nav class="main-tabs" aria-label="Étapes du planificateur">
+<button class="main-tab active" data-tab="product"><span class="step">01</span><span class="tab-icon">📦</span><span>Produit & recette</span></button>
+<button class="main-tab" data-tab="machines"><span class="step">02</span><span class="tab-icon">🏭</span><span>Machines</span></button>
+<button class="main-tab" data-tab="quality"><span class="step">03</span><span class="tab-icon">💎</span><span>Qualité</span></button>
+<button class="main-tab" data-tab="tree"><span class="step">04</span><span class="tab-icon">🔗</span><span>Arbre</span></button>
+<button class="main-tab" data-tab="energy"><span class="step">05</span><span class="tab-icon">⚡</span><span>Énergie</span></button>
+<button class="main-tab" data-tab="needs"><span class="step">06</span><span class="tab-icon">📊</span><span>Besoins</span></button>
+</nav>
+<section class="panel tab-panel active" id="panel-product">
+<div class="panel-head"><strong>1. CHOISIR LE PRODUIT</strong><span>PRODUIT & OBJECTIF</span></div>
 <div class="panel-body">
-<label>Rechercher un objet ou un fluide<input id="product-search" type="search" placeholder="Ex. circuit, plaque, convoyeur…"></label>
+<label>Rechercher un objet ou un fluide<input id="product-search" type="search" placeholder="Ex. circuit, plaque, bioflux…"></label>
 <div class="picker-heading"><b>Catégories d'objets</b><span id="item-count">Chargement…</span></div>
 <div class="category-grid" id="category-grid"></div>
 <div class="item-grid" id="item-grid"><p class="muted">Chargement du catalogue…</p></div>
 <div class="selected-product" id="selected-product" hidden></div>
-<p class="note" id="data-status">Chargement de la base Nauvis…</p>
+<p class="note" id="data-status">Chargement du catalogue Nauvis…</p>
 </div></section>
-<footer>MEUHWOLF · FACTORIO FACTORY PLANNER <span>ÉTAPE 01 · PRODUIT</span></footer>
-</main><script src="js/calculator.js?v=7"></script></body></html>
+<section class="panel tab-panel" id="panel-machines"><div class="panel-head"><strong>2. MACHINES</strong><span>INSTALLATIONS</span></div><div class="panel-body"><div class="info-card"><b>Étape suivante</b><p>Le choix des machines sera disponible après la sélection du produit et de sa recette.</p></div></div></section>
+<section class="panel tab-panel" id="panel-quality"><div class="panel-head"><strong>3. QUALITÉ</strong><span>MODULES & BONUS</span></div><div class="panel-body"><div class="info-card"><b>Étape à venir</b><p>La configuration de la qualité sera ajoutée dans une prochaine étape.</p></div></div></section>
+<section class="panel tab-panel" id="panel-tree"><div class="panel-head"><strong>4. ARBRE</strong><span>CHAÎNE DE PRODUCTION</span></div><div class="panel-body"><div class="info-card"><b>Étape à venir</b><p>L'arbre de production sera construit après le choix de la recette.</p></div></div></section>
+<section class="panel tab-panel" id="panel-energy"><div class="panel-head"><strong>5. ÉNERGIE</strong><span>BILAN ÉLECTRIQUE</span></div><div class="panel-body"><div class="info-card"><b>Étape à venir</b><p>Le bilan énergétique sera ajouté plus tard.</p></div></div></section>
+<section class="panel tab-panel" id="panel-needs"><div class="panel-head"><strong>6. BESOINS</strong><span>RESSOURCES & COMPOSANTS</span></div><div class="panel-body"><div class="info-card"><b>Étape à venir</b><p>Les besoins seront calculés après la configuration de la production.</p></div></div></section>
+<footer><span>MEUHWOLF · FACTORIO FACTORY PLANNER</span><span>NAUVIS · 2.0 + SPACE AGE</span></footer>
+</main><script src="js/calculator.js?v=8"></script></body></html>
