@@ -12,6 +12,7 @@ Import du catalogue complet de prototypes, sans filtrer les recettes par planèt
 - **5 équipements d'extraction** (foreuses, chevalet de pompage et pompe côtière)
 - **11 équipements énergétiques** (production, stockage, transfert de chaleur et fusion)
 - **28 équipements de logistique** (convoyeurs, bras, tuyaux, trains et robots)
+- **22 éléments de stockage et réseau** (coffres, roboports, diffuseur et modules)
 - **26 matières premières identifiées par la source**
 
 Les 17 machines correspondent aux bâtiments de fabrication associés aux catégories de recettes. Les équipements d'extraction sont dans `data/extraction-machines.json`. Les centrales et les consommateurs d'énergie devront être ajoutés dans un catalogue séparé, avec leurs propres propriétés.\n\nLes recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
@@ -24,6 +25,7 @@ Les 17 machines correspondent aux bâtiments de fabrication associés aux catég
 - `data/extraction-machines.json` : foreuses, chevalet de pompage et pompe côtière, avec vitesses, zones, énergie, modules, pollution et règles d'extraction.
 - `data/power-machines.json` : chaudières, générateurs vapeur, solaire, accumulateurs, nucléaire, échangeurs, tuyaux de chaleur, tour de chauffage et fusion.
 - `data/logistics-equipment.json` : convoyeurs, souterrains, répartiteurs, bras, tuyaux, pompes, réservoirs, véhicules ferroviaires et robots logistiques.
+- `data/storage-modules-network.json` : coffres, roboports, diffuseur, modules de vitesse, efficacité, productivité et qualité.
 - `data/metadata.json` : version du jeu, provenance, extensions et liste des matières premières.
 
 ## Provenance
