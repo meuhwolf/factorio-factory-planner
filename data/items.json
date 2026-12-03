@@ -1,0 +1,8 @@
+[
+  {"id":"iron-ore","name":"Minerai de fer","type":"item","selectable":false},
+  {"id":"iron-plate","name":"Plaque de fer","type":"item","selectable":true},
+  {"id":"copper-ore","name":"Minerai de cuivre","type":"item","selectable":false},
+  {"id":"copper-plate","name":"Plaque de cuivre","type":"item","selectable":true},
+  {"id":"stone","name":"Pierre","type":"item","selectable":false},
+  {"id":"stone-brick","name":"Brique en pierre","type":"item","selectable":true}
+]
