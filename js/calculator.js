@@ -96,7 +96,7 @@ function calculate() {
     itemTotals[itemId] = (itemTotals[itemId] || 0) + neededPerMinute;
     if (db.metadata.rawMaterialIds.includes(itemId)) {
       raw[itemId] = (raw[itemId] || 0) + neededPerMinute;
-      return null;
+      return {itemId, neededPerMinute, raw:true, children:[]};
     }
     if (depth > 20) {
       raw[itemId] = (raw[itemId] || 0) + neededPerMinute;
@@ -171,9 +171,10 @@ function renderTable(rows, empty) {
 }
 function renderNode(node, root = false) {
   if (!node) return "";
+  if (node.raw) return '<div class="tree-leaf">↳ '+esc(itemName(node.itemId))+' · '+fmt(node.neededPerMinute)+'/min · ressource brute</div>';
   const children = node.children.filter(c=>c.node);
   return '<details class="tree-node" '+(root?'open':'')+'><summary><span>'+esc(itemName(node.itemId))+'</span><small>'+fmt(node.neededPerMinute)+'/min · '+esc(node.recipe.nameFr)+' · '+esc(node.machine.nameFr)+' × '+fmt(node.machineCount)+'</small></summary>' +
-    (children.length ? '<div class="tree-children">'+children.map(c=>renderNode(c.node)).join("")+'</div>' : '<div class="tree-leaf">Ressource brute : '+esc(itemName(node.itemId))+'</div>')+'</details>';
+    (children.length ? '<div class="tree-children">'+children.map(c=>renderNode(c.node)).join("")+'</div>' : '<div class="tree-leaf">Aucun ingrédient détaillé</div>')+'</details>';
 }
 $("calculate-btn").addEventListener("click", calculate);
 $("product-select").addEventListener("change",()=>{updateRecipeControls();calculate();});
