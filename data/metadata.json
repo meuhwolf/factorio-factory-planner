@@ -17,7 +17,7 @@
     "iconSource": "https://wiki.factorio.com/api.php",
     "attribution": "Catalogue de prototypes communautaire construit depuis la distribution officielle headless; ce dépôt conserve la provenance."
   },
-  "note": "Import brut structuré du catalogue Factorio 2.0.77. Les champs source sont conservés. Les recettes Space Age avec surfaceConditions nécessitent une planète/environnement compatible. Les recettes cachées sont conservées et marquées hidden. Les noms français existants sont préservés; les autres noms restent dans la langue source. Les propriétés natives de péremption des objets (spoilResult et spoilTicks) sont conservées dans les données des objets; elles ne sont pas modélisées comme des recettes artificielles.",
+  "note": "Import brut structuré du catalogue Factorio 2.0.77. Les champs source sont conservés. Les recettes Space Age avec surfaceConditions nécessitent une planète/environnement compatible. Les recettes cachées sont conservées et marquées hidden. Les noms français existants sont préservés; les autres noms restent dans la langue source. Les propriétés natives de péremption des objets (spoilResult et spoilTicks) sont conservées dans les données des objets; elles ne sont pas modélisées comme des recettes artificielles. Le catalogue inclut les 13 objets périssables de Space Age avec leur durée native en ticks, leur résultat de péremption ou leur effet d'entité, ainsi que le bonus de durée lié à la qualité.",
   "rawMaterialIds": [
     "ammoniacal-solution",
     "calcite",
