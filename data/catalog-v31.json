@@ -25179,17 +25179,14 @@
             {
               "id": "acid-neutralisation",
               "reason": "Requires pressure 4000; Aquilo surface pressure is 300."
-            },
-            {
-              "id": "promethium-science-pack",
-              "reason": "Requires zero gravity; it is a space-platform recipe, not an Aquilo surface recipe."
             }
           ],
           "notes": [
             "The list is based on the Space Age 2.x recipe categories and Aquilo surface conditions.",
             "This list identifies recipes whose machine category and surface conditions allow crafting on Aquilo; it does not assert that every ingredient is locally obtainable.",
             "Ingredients such as iron, copper, stone, coal, holmium plate, tungsten products, biter eggs and other off-planet items may need to be imported or produced from imported materials.",
-            "Recipes already in the catalog were not altered; this is a planet-availability index."
+            "Recipes already in the catalog were not altered; this is a planet-availability index.",
+            "Recipes requiring zero gravity are indexed under the space-platform planet, not Aquilo."
           ],
           "sources": [
             "https://teemo.dev/game-design/factorio/systems/recipes-and-intermediates-reference/",
@@ -25202,7 +25199,28 @@
     {
       "id": "space-platform",
       "name": "Plateforme spatiale",
-      "status": "planned"
+      "status": "planned",
+      "details": {
+        "source": "verified-game-reference",
+        "scope": "recipes requiring zero gravity and therefore craftable on a space platform",
+        "recipeIds": [
+          "advanced-thruster-fuel",
+          "advanced-thruster-oxidizer",
+          "promethium-science-pack",
+          "space-science-pack",
+          "thruster-fuel",
+          "thruster-oxidizer"
+        ],
+        "notes": [
+          "All listed recipes require gravity 0 according to their catalog surfaceConditions.",
+          "This is a recipe-availability index; it does not mean all ingredients are obtainable on the platform without imports or asteroid processing."
+        ],
+        "sources": [
+          "https://wiki.factorio.com/Space_platform",
+          "https://wiki.factorio.com/Thruster",
+          "https://wiki.factorio.com/Promethium_science_pack"
+        ]
+      }
     }
   ]
 }
