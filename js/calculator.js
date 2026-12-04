@@ -60,7 +60,7 @@ function renderRecipePicker(){
  const box=$("recipe-picker"),list=getProductRecipes();
  if(!selectedProductId){box.innerHTML="";return;}
  box.innerHTML='<div class="recipe-picker-head"><strong>Choisir une recette</strong><span>'+list.length+' disponibles</span></div><div class="recipe-options">'+(list.length?list.map(r=>'<button type="button" class="recipe-option '+(r.id===selectedRecipeId?"selected":"")+'" data-recipe="'+esc(r.id)+'"><span><b>'+esc(r.nameFr||r.nameEn||r.id)+'</b><small>'+esc(r.category)+' · '+r.time+' s'+(r.edition==="space-age"?" · Space Age":"")+'</small></span><span>'+(r.id===selectedRecipeId?"✓":"Choisir")+'</span></button>').join(""):'<p class="muted">Aucune recette disponible.</p>')+'</div>';
- box.querySelectorAll("[data-recipe]").forEach(b=>b.addEventListener("click",()=>{selectedRecipeId=b.dataset.recipe;showRecipes=false;renderSelected();renderRecipePicker();}));\n
+ box.querySelectorAll("[data-recipe]").forEach(b=>b.addEventListener("click",()=>{selectedRecipeId=b.dataset.recipe;showRecipes=false;renderSelected();renderRecipePicker();}));
 }
 function wireTabs(){
  document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".tab-panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+b.dataset.tab));}));
