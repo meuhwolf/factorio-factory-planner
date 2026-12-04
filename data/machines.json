@@ -162,6 +162,9 @@
     "notes": [
       "Consomme du bioflux comme nourriture; cesse de produire et perd de la vie si affamé.",
       "Ne reçoit ni modules ni effets de diffuseur."
+    ],
+    "placeableOn": [
+      "nauvis"
     ]
   },
   {
