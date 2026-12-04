@@ -59,15 +59,20 @@ function buildProductionTree(rootId,rootRate){
    }
    const recipe=method.recipe,output=recipe.products.find(p=>p.id===itemId);
    if(!output||!(output.amount>0)){nodes.push({itemId,rate,depth,method:null,path,error:"Rendement indisponible"});return;}
-   const craftsPerMinute=rate*recipe.time/output.amount;
+   // Catalytic recipes consume part of the same item they produce. Calculate the net gain,
+   // otherwise the planner incorrectly treats the catalyst as a fresh external input.
+   const catalystInput=(recipe.ingredients||[]).filter(x=>x.id===itemId).reduce((sum,x)=>sum+x.amount,0);
+   const netOutput=output.amount-catalystInput;
+   if(!(netOutput>0)){nodes.push({itemId,rate,depth,method:null,path,error:"Rendement net nul ou négatif"});return;}
+   const craftsPerMinute=rate*recipe.time/netOutput;
    const machines=chainMachineOptions(recipe);
    const machine=machines.find(m=>m.id===chainMachineChoices[itemId])||null;
    const cyclesPerMinutePerMachine=60/(recipe.time||1)*(machine?.speed||1);
    const machineCount=machine?craftsPerMinute/cyclesPerMinutePerMachine:null;
    const fuelPerMinute=machine?.nutrientConsumptionPerSecond?machine.nutrientConsumptionPerSecond*60*machineCount:0;
-   const node={itemId,rate,depth,method,recipe,machine,machines,machineCount,fuelPerMinute,craftsPerMinute,path};
+   const node={itemId,rate,depth,method,recipe,machine,machines,machineCount,fuelPerMinute,craftsPerMinute,netOutput,catalystInput,path};
    nodes.push(node);visiting.add(itemId);
-   (recipe.ingredients||[]).forEach(ingredient=>visit(ingredient.id,craftsPerMinute*ingredient.amount,depth+1,path.concat(itemId)));
+   (recipe.ingredients||[]).filter(ingredient=>ingredient.id!==itemId).forEach(ingredient=>visit(ingredient.id,craftsPerMinute*ingredient.amount,depth+1,path.concat(itemId)));
    visiting.delete(itemId);
  }
  const rootRecipe=chainRecipes.find(r=>r.id===selectedRecipeId);
