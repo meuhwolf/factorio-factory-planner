@@ -17,6 +17,10 @@ const chainMachineOptions=recipe=>chainMachines.filter(m=>(m.categories||[]).inc
 function chainMethodsFor(id){
  const methods=chainRecipesFor(id).map(r=>({kind:"recipe",id:r.id,label:r.nameFr||r.nameEn||r.id,recipe:r}));
  const item=chainItem(id);
+ // Native Factorio item spoilage: this is an item transformation, not a crafting recipe.
+ chainItems.filter(source=>source.spoilResult===id&&Number(source.spoilTicks)>0).forEach(source=>{
+   methods.push({kind:"spoilage",id:"spoil:"+source.id,label:(source.nameFr||source.nameEn||source.id)+" → "+(item?.nameFr||item?.nameEn||id)+" (péremption)",sourceItem:source});
+ });
  if(item?.raw){
    const extractors=chainExtractors.filter(m=>{
      if(item.type==="fluid")return id==="crude-oil"?m.id==="pumpjack":m.id==="offshore-pump"&&id==="water";
@@ -38,6 +42,16 @@ function buildProductionTree(rootId,rootRate){
    const method=forcedRecipe?{kind:"recipe",id:forcedRecipe.id,recipe:forcedRecipe}:chainChosenMethod(itemId);
    if(!method){nodes.push({itemId,rate,depth,method:null,path});return;}
    if(method.kind==="extraction"){nodes.push({itemId,rate,depth,method,extractor:method.extractor,path});return;}
+   if(method.kind==="spoilage"){
+     const source=method.sourceItem;
+     const spoilSeconds=source.spoilTicks/60;
+     const buffer=rate*spoilSeconds/60;
+     const node={itemId,rate,depth,method,sourceItem:source,spoilSeconds,spoilBuffer:buffer,path};
+     nodes.push(node);visiting.add(itemId);
+     visit(source.id,rate,depth+1,path.concat(itemId));
+     visiting.delete(itemId);
+     return;
+   }
    const recipe=method.recipe,output=recipe.products.find(p=>p.id===itemId);
    if(!output||!(output.amount>0)){nodes.push({itemId,rate,depth,method:null,path,error:"Rendement indisponible"});return;}
    const craftsPerMinute=rate*recipe.time/output.amount;
@@ -80,7 +94,9 @@ function renderChainNode(node){
  const methods=chainMethodsFor(node.itemId),method=node.method;
  let controls='<label class="chain-label">Méthode pour obtenir cette ressource<select data-chain-method="'+chainEsc(node.itemId)+'"><option value="">— Choisir une méthode —</option>'+methods.map(m=>'<option value="'+chainEsc(m.id)+'" '+(method?.id===m.id?'selected':'')+'>'+chainEsc(m.label)+(m.kind==="extraction"?' · Extraction':'')+'</option>').join("")+'</select></label>';
  let details="";
- if(method?.kind==="recipe"){
+ if(method?.kind==="spoilage"){
+   details='<div class="chain-machine-stats">Transformation native par péremption : <b>'+chainEsc(node.sourceItem.nameFr||node.sourceItem.nameEn||node.sourceItem.id)+' → '+chainEsc(chainName(node.itemId))+'</b></div><div class="chain-recipe-meta">Durée de péremption : '+node.spoilSeconds.toLocaleString("fr-FR",{maximumFractionDigits:2})+' s · Stock en maturation nécessaire : '+node.spoilBuffer.toLocaleString("fr-FR",{maximumFractionDigits:2})+' '+chainEsc(node.sourceItem.nameFr||node.sourceItem.nameEn||node.sourceItem.id)+'</div>';
+ }else if(method?.kind==="recipe"){
    const recipe=method.recipe,machines=chainMachineOptions(recipe),machine=node.machine;
    details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div><div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle</div>';
  }else if(method?.kind==="extraction"){
@@ -94,7 +110,7 @@ function renderProductionTree(existing){
  const host=document.getElementById("tree-content");if(!host)return;
  if(!selectedProductId||!selectedRecipeId){host.innerHTML='<p class="muted">Choisis un produit et une recette pour construire l’arbre.</p>';return;}
  const tree=existing||buildProductionTree(selectedProductId,chainQuantityPerMinute);
- host.innerHTML='<div class="tree-summary"><strong>'+chainEsc(chainName(selectedProductId))+'</strong><span>'+chainQuantityPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' / minute</span></div><div class="tree-list">'+tree.nodes.map(n=>'<div class="tree-row" style="--depth:'+Math.min(n.depth,5)+'"><span class="tree-depth">'+(n.depth===0?'FINAL':'↳ '+n.depth)+'</span><b>'+chainEsc(chainName(n.itemId))+'</b><span>'+n.rate.toLocaleString("fr-FR",{maximumFractionDigits:3})+'/min</span><small>'+(n.method?.kind==="recipe"?chainEsc(n.method.recipe.nameFr||n.method.recipe.nameEn):n.method?.kind==="extraction"?"Extraction : "+chainEsc(n.method.extractor.nameFr):"Méthode à choisir")+'</small></div>').join("")+'</div>';
+ host.innerHTML='<div class="tree-summary"><strong>'+chainEsc(chainName(selectedProductId))+'</strong><span>'+chainQuantityPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' / minute</span></div><div class="tree-list">'+tree.nodes.map(n=>'<div class="tree-row" style="--depth:'+Math.min(n.depth,5)+'"><span class="tree-depth">'+(n.depth===0?'FINAL':'↳ '+n.depth)+'</span><b>'+chainEsc(chainName(n.itemId))+'</b><span>'+n.rate.toLocaleString("fr-FR",{maximumFractionDigits:3})+'/min</span><small>'+(n.method?.kind==="recipe"?chainEsc(n.method.recipe.nameFr||n.method.recipe.nameEn):n.method?.kind==="extraction"?"Extraction : "+chainEsc(n.method.extractor.nameFr):n.method?.kind==="spoilage"?"Péremption de "+chainEsc(n.method.sourceItem.nameFr||n.method.sourceItem.nameEn):"Méthode à choisir")+'</small></div>').join("")+'</div>';
 }
 async function loadProductionChain(){
  const [ir,rr,mr,er]=await Promise.all([fetch("./data/items.json"),fetch("./data/recipes.json"),fetch("./data/machines.json"),fetch("./data/extraction-machines.json")]);
