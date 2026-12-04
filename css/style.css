@@ -2,7 +2,7 @@
 /* Catalogue d'objets */
 .planetbar{display:flex;gap:8px;overflow-x:auto;padding:16px 0 8px}
 .planet{flex:0 0 auto;border:1px solid var(--line);background:#192127;color:var(--text);border-radius:7px;padding:9px 13px}
-.planet.active{border-color:var(--orange);color:#ffc17d}
+.planet.active{border-color:var(--orange);color:#ffc17d}.planet:disabled{opacity:.42;cursor:not-allowed}
 .main-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:12px 0}
 .main-tab{display:flex;align-items:center;gap:7px;justify-content:center;min-height:43px;border:1px solid var(--line);border-radius:7px;background:#1a2228;color:var(--muted);font-size:11px;padding:7px}
 .main-tab.active{border-color:var(--orange);color:var(--text);background:#33271c}
