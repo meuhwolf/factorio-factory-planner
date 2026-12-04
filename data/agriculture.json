@@ -1,0 +1,66 @@
+{
+  "sourceGameVersion": "2.0.77",
+  "sourceUrls": [
+    "https://wiki.factorio.com/Agricultural_tower",
+    "https://wiki.factorio.com/Yumako_tree",
+    "https://wiki.factorio.com/Jellystem"
+  ],
+  "machines": [
+    {
+      "id": "agricultural-tower",
+      "nameFr": "Tour agricole",
+      "nameEn": "Agricultural tower",
+      "planet": "gleba",
+      "footprint": {
+        "width": 3,
+        "height": 3
+      },
+      "workingAreaSectors": {
+        "width": 7,
+        "height": 7
+      },
+      "maxPlants": 48,
+      "practicalPlants": 47,
+      "energyConsumptionW": 100000,
+      "energyWhenIdleW": 0,
+      "plantingAndHarvestingOnly": true
+    }
+  ],
+  "crops": [
+    {
+      "id": "yumako",
+      "plantId": "yumako-tree",
+      "seedId": "yumako-seed",
+      "harvestItemId": "yumako",
+      "yieldPerMaturePlant": 50,
+      "growthSeconds": 300,
+      "harvestMiningTimeSeconds": 0.5,
+      "sporesPerHarvest": 15,
+      "soilIds": [
+        "yumako-soil",
+        "artificial-yumako-soil",
+        "overgrowth-yumako-soil"
+      ]
+    },
+    {
+      "id": "jellynut",
+      "plantId": "jellystem",
+      "seedId": "jellynut-seed",
+      "harvestItemId": "jellynut",
+      "yieldPerMaturePlant": 50,
+      "growthSeconds": 300,
+      "harvestMiningTimeSeconds": 0.5,
+      "sporesPerHarvest": 15,
+      "soilIds": [
+        "jellynut-soil",
+        "artificial-jellynut-soil",
+        "overgrowth-jellynut-soil"
+      ]
+    }
+  ],
+  "calculation": {
+    "ratePerPlantPerMinute": "yieldPerMaturePlant * 60 / growthSeconds",
+    "practicalRatePerTowerPerMinute": "ratePerPlantPerMinute * practicalPlants",
+    "note": "Débit moyen théorique en régime établi, avec toutes les plantes mûres et replantées sans interruption. Ne modélise pas encore les sols disponibles, les temps de déplacement, les graines manquantes ni les à-coups de récolte."
+  }
+}
