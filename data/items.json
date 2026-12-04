@@ -262,7 +262,7 @@
     "raw": false,
     "spoilTicks": 108000,
     "spoilQualityBonusPerLevel": 0.3,
-    "spoilEffect": "spawn-big-biter"
+    "spoilResultEntity": "Big biter"
   },
   {
     "id": "blueprint",
@@ -361,7 +361,7 @@
     "raw": false,
     "spoilTicks": 108000,
     "spoilQualityBonusPerLevel": 0.3,
-    "spoilEffect": "spawn-behemoth-biter"
+    "spoilResultEntity": "Behemoth biter"
   },
   {
     "id": "capture-robot-rocket",
@@ -1643,7 +1643,7 @@
     "raw": false,
     "spoilTicks": 54000,
     "spoilQualityBonusPerLevel": 0.3,
-    "spoilEffect": "spawn-premature-wriggler"
+    "spoilResultEntity": "Premature wriggler"
   },
   {
     "id": "personal-laser-defense-equipment",
