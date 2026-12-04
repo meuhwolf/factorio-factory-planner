@@ -72,7 +72,7 @@ function buildProductionTree(rootId,rootRate){
    const effectiveNetOutput=fullOutputProductivity
      ? output.amount*(1+productivityBonus)-catalystInput
      : netOutput*(1+productivityBonus);
-   const craftsPerMinute=rate*recipe.time/effectiveNetOutput;
+   const craftsPerMinute=rate/effectiveNetOutput;
    const cyclesPerMinutePerMachine=60/(recipe.time||1)*(machine?.speed||1);
    const machineCount=machine?craftsPerMinute/cyclesPerMinutePerMachine:null;
    const fuelPerMinute=machine?.nutrientConsumptionPerSecond?machine.nutrientConsumptionPerSecond*60*machineCount:0;
