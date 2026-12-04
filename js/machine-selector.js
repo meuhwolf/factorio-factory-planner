@@ -2,7 +2,7 @@
 let chainQuantityPerMinute=60;
 const chainRecipeChoices={};
 const chainMachineChoices={};
-let chainItems=[],chainRecipes=[],chainMachines=[],chainExtractors=[];
+let chainItems=[],chainRecipes=[],chainMachines=[],chainExtractors=[],chainAgriculture={machines:[],crops:[]};
 let chainPlanet="nauvis";
 const chainEsc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chainItem=id=>chainItems.find(x=>x.id===id);
@@ -24,7 +24,7 @@ function chainMethodsFor(id){
    methods.push({kind:"spoilage",id:"spoil:"+source.id,label:(source.nameFr||source.nameEn||source.id)+" → "+(item?.nameFr||item?.nameEn||id)+" (péremption)",sourceItem:source});
  });
  if(item?.raw){
-   if(chainPlanet==="gleba"&&["yumako","jellynut"].includes(id))methods.push({kind:"harvest",id:"agricultural-harvest:"+id,label:"Récolte par tour agricole",crop:id});
+   if(chainPlanet==="gleba"){const crop=chainAgriculture.crops.find(c=>c.harvestItemId===id);if(crop)methods.push({kind:"harvest",id:"agricultural-harvest:"+id,label:"Récolte par tour agricole",crop:id,cropData:crop});}
    const extractors=chainExtractors.filter(m=>{
      if(item.type==="fluid")return id==="crude-oil"?m.id==="pumpjack":m.id==="offshore-pump"&&(id==="water"||id==="lava"||id==="heavy-oil"||id==="ammoniacal-solution");
      if(chainPlanet==="gleba")return id==="stone"&&m.kind==="solid-resource-drill";
@@ -45,7 +45,8 @@ function buildProductionTree(rootId,rootRate){
    if(visiting.has(itemId)){nodes.push({itemId,rate,depth,cycle:true});return;}
    const method=forcedRecipe?{kind:"recipe",id:forcedRecipe.id,recipe:forcedRecipe}:chainChosenMethod(itemId);
    if(!method){nodes.push({itemId,rate,depth,method:null,path});return;}
-   if(method.kind==="extraction"||method.kind==="harvest"){nodes.push({itemId,rate,depth,method,extractor:method.extractor,path});return;}
+   if(method.kind==="extraction"){nodes.push({itemId,rate,depth,method,extractor:method.extractor,path});return;}
+   if(method.kind==="harvest"){const crop=method.cropData,tower=chainAgriculture.machines.find(m=>m.id==="agricultural-tower");const ratePerPlant=crop.yieldPerMaturePlant*60/crop.growthSeconds;const plantsRequired=rate/ratePerPlant;const towersRequired=Math.ceil(plantsRequired/(tower?.practicalPlants||47));nodes.push({itemId,rate,depth,method,plantsRequired,towersRequired,ratePerPlant,energyW:towersRequired*(tower?.energyConsumptionW||0),path});return;}
    if(method.kind==="spoilage"){
      const source=method.sourceItem;
      const spoilSeconds=source.spoilTicks/60;
@@ -104,7 +105,7 @@ function renderChainNode(node){
    const recipe=method.recipe,machines=chainMachineOptions(recipe),machine=node.machine;
    details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div><div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle</div>';
  }else if(method?.kind==="harvest"){
-   details='<div class="chain-machine-stats">Culture : <b>tour agricole</b></div><div class="chain-recipe-meta">Le débit dépend du sol, de la disposition des cultures et des paramètres de la tour. Le catalogue ne fournit pas encore de rendement certifié : aucun nombre de tours ne sera estimé sans données fiables.</div>';
+   details='<div class="chain-machine-stats">Tour agricole : <b>'+node.towersRequired+' tour(s)</b> · '+node.plantsRequired.toLocaleString("fr-FR",{maximumFractionDigits:1})+' plantes actives</div><div class="chain-recipe-meta">Débit moyen : '+node.ratePerPlant.toLocaleString("fr-FR",{maximumFractionDigits:2})+' fruits/min/plante · consommation des tours en activité : '+(node.energyW/1000).toLocaleString("fr-FR",{maximumFractionDigits:1})+' kW</div><div class="chain-recipe-meta">Estimation en régime établi, avec des sols adaptés, des graines et des plantes mûres. Les temps de déplacement, les récoltes par lots et les ruptures de graines ne sont pas simulés.</div>';
  }else if(method?.kind==="extraction"){
    details='<div class="chain-machine-stats">Extraction : <b>'+chainEsc(method.extractor.nameFr||method.extractor.nameEn)+'</b></div><div class="chain-recipe-meta">Rendement exact à calculer selon le gisement et les paramètres de la foreuse.</div>';
  }else if(!methods.length){
@@ -119,9 +120,9 @@ function renderProductionTree(existing){
  host.innerHTML='<div class="tree-summary"><strong>'+chainEsc(chainName(selectedProductId))+'</strong><span>'+chainQuantityPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' / minute</span></div><div class="tree-list">'+tree.nodes.map(n=>'<div class="tree-row" style="--depth:'+Math.min(n.depth,5)+'"><span class="tree-depth">'+(n.depth===0?'FINAL':'↳ '+n.depth)+'</span><b>'+chainEsc(chainName(n.itemId))+'</b><span>'+n.rate.toLocaleString("fr-FR",{maximumFractionDigits:3})+'/min</span><small>'+(n.method?.kind==="recipe"?chainEsc(n.method.recipe.nameFr||n.method.recipe.nameEn):n.method?.kind==="extraction"?"Extraction : "+chainEsc(n.method.extractor.nameFr):n.method?.kind==="harvest"?"Récolte par tour agricole":n.method?.kind==="spoilage"?"Péremption de "+chainEsc(n.method.sourceItem.nameFr||n.method.sourceItem.nameEn):"Méthode à choisir")+'</small></div>').join("")+'</div>';
 }
 async function loadProductionChain(){
- const [ir,rr,mr,er]=await Promise.all([fetch("./data/items.json"),fetch("./data/recipes.json"),fetch("./data/machines.json"),fetch("./data/extraction-machines.json")]);
- if(!ir.ok||!rr.ok||!mr.ok||!er.ok)throw new Error("Chargement des données de production impossible");
- chainItems=await ir.json();chainRecipes=await rr.json();chainMachines=await mr.json();chainExtractors=await er.json();
+ const [ir,rr,mr,er,ar]=await Promise.all([fetch("./data/items.json"),fetch("./data/recipes.json"),fetch("./data/machines.json"),fetch("./data/extraction-machines.json"),fetch("./data/agriculture.json")]);
+ if(!ir.ok||!rr.ok||!mr.ok||!er.ok||!ar.ok)throw new Error("Chargement des données de production impossible");
+ chainItems=await ir.json();chainRecipes=await rr.json();chainMachines=await mr.json();chainExtractors=await er.json();chainAgriculture=await ar.json();
  document.querySelectorAll("[data-planet]").forEach(b=>b.addEventListener("click",()=>setPlannerPlanet(b.dataset.planet)));
  const selectedHost=document.getElementById("selected-product");
  if(selectedHost)new MutationObserver(()=>{if(selectedProductId)ensureQuantityControl();}).observe(selectedHost,{childList:true,subtree:true});
