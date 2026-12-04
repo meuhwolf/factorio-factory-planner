@@ -509,7 +509,9 @@
     "nameEn": "Copper bacteria",
     "type": "item",
     "icon": "./assets/icons/copper-bacteria.png",
-    "raw": false
+    "raw": false,
+    "spoilResult": "copper-ore",
+    "spoilTicks": 3600
   },
   {
     "id": "copper-cable",
@@ -1181,7 +1183,9 @@
     "nameEn": "Iron bacteria",
     "type": "item",
     "icon": "./assets/icons/iron-bacteria.png",
-    "raw": false
+    "raw": false,
+    "spoilResult": "iron-ore",
+    "spoilTicks": 3600
   },
   {
     "id": "iron-chest",
