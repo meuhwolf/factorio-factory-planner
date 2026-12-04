@@ -17,7 +17,7 @@
     "iconSource": "https://wiki.factorio.com/api.php",
     "attribution": "Catalogue de prototypes communautaire construit depuis la distribution officielle headless; ce dépôt conserve la provenance."
   },
-  "note": "Import brut structuré du catalogue Factorio 2.0.77. Les champs source sont conservés. Les recettes Space Age avec surfaceConditions nécessitent une planète/environnement compatible. Les recettes cachées sont conservées et marquées hidden. Les noms français existants sont préservés; les autres noms restent dans la langue source. Les propriétés natives de péremption des objets (spoilResult et spoilTicks) sont conservées dans les données des objets; elles ne sont pas modélisées comme des recettes artificielles. Le catalogue inclut les 13 objets périssables de Space Age avec leur durée native en ticks, leur résultat de péremption ou leur effet d'entité, ainsi que le bonus de durée lié à la qualité.",
+  "note": "Import brut structuré du catalogue Factorio 2.0.77. Les champs source sont conservés. Les recettes Space Age avec surfaceConditions nécessitent une planète/environnement compatible. Les recettes cachées sont conservées et marquées hidden. Les noms français existants sont préservés; les autres noms restent dans la langue source. Les propriétés natives de péremption des objets (spoilResult et spoilTicks) sont conservées dans les données des objets; elles ne sont pas modélisées comme des recettes artificielles. Le catalogue inclut les 13 objets périssables de Space Age avec leur durée native en ticks, leur résultat de péremption ou leur effet d'entité, ainsi que le bonus de durée lié à la qualité. Les données de culture de Gleba (tour agricole, capacité pratique, croissance et rendement des yumako/jellynuts) sont dans data/agriculture.json; le débit calculé est une moyenne théorique en régime établi.",
   "rawMaterialIds": [
     "ammoniacal-solution",
     "calcite",
@@ -84,7 +84,8 @@
     "data/power-machines.json",
     "data/logistics-equipment.json",
     "data/storage-modules-network.json",
-    "data/machine-recipe-compatibility.json"
+    "data/machine-recipe-compatibility.json",
+    "data/agriculture.json"
   ],
   "extractionMachineNote": "Les extracteurs sont séparés des machines de fabrication car leurs vitesses et leurs règles de production diffèrent.",
   "logisticsNote": "Débits de convoyeurs et pompes documentés. Les tuyaux n'ont pas de débit fixe universel : leur débit dépend du réseau et de sa configuration. Le débit réel des bras dépend des distances, objets, bonus de capacité et contexte de transfert.",
