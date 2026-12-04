@@ -22,6 +22,7 @@ Les 17 machines correspondent aux bâtiments de fabrication associés aux catég
 - `data/items.json` : objets, fluides, noms source, icônes référencées, indicateur de matière première et propriétés natives de péremption (`spoilResult`, `spoilTicks`, `spoilEffect`, bonus de qualité).
 - `data/recipes.json` : recettes, ingrédients, quantités, produits, temps, catégorie, extension, déblocage, productivité, qualité et conditions de surface.
 - `data/machines.json` : machines, vitesse de fabrication, catégories compatibles, emplacements de modules et dimensions.
+- `data/agriculture.json` : tour agricole, cultures de Gleba, temps de croissance, rendements par plante et limites de capacité.
 - `data/extraction-machines.json` : foreuses, chevalet de pompage et pompe côtière, avec vitesses, zones, énergie, modules, pollution et règles d'extraction.
 - `data/power-machines.json` : chaudières, générateurs vapeur, solaire, accumulateurs, nucléaire, échangeurs, tuyaux de chaleur, tour de chauffage et fusion.
 - `data/logistics-equipment.json` : convoyeurs, souterrains, répartiteurs, bras, tuyaux, pompes, réservoirs, véhicules ferroviaires et robots logistiques.
