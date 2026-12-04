@@ -27,7 +27,7 @@ function chainMethodsFor(id){
    if(chainPlanet==="gleba"&&["yumako","jellynut"].includes(id))methods.push({kind:"harvest",id:"agricultural-harvest:"+id,label:"Récolte par tour agricole",crop:id});
    const extractors=chainExtractors.filter(m=>{
      if(item.type==="fluid")return id==="crude-oil"?m.id==="pumpjack":m.id==="offshore-pump"&&(id==="water"||id==="lava"||id==="heavy-oil"||id==="ammoniacal-solution");
-     if(chainPlanet==="gleba")return false;
+     if(chainPlanet==="gleba")return id==="stone"&&m.kind==="solid-resource-drill";
      if(["iron-ore","copper-ore","coal","stone","uranium-ore","tungsten-ore"].includes(id))return m.kind==="solid-resource-drill";
      return false;
    });
