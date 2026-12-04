@@ -25150,6 +25150,52 @@
             "Heating tower output is 40 MW at normal quality, from the official Factorio Wiki.",
             "Do not infer a demand for entities absent from entityDemandKW."
           ]
+        },
+        "recipeAvailability": {
+          "source": "verified-game-reference",
+          "scope": "recipes that can be crafted on Aquilo's surface, including recipes also craftable elsewhere",
+          "recipeIds": [
+            "ammonia-rocket-fuel",
+            "ammoniacal-solution-separation",
+            "captive-biter-spawner",
+            "carbon",
+            "cryogenic-plant",
+            "cryogenic-science-pack",
+            "fluoroketone",
+            "fluoroketone-cooling",
+            "fusion-generator",
+            "fusion-power-cell",
+            "fusion-reactor",
+            "ice-melting",
+            "lithium",
+            "lithium-plate",
+            "quantum-processor",
+            "railgun",
+            "railgun-turret",
+            "solid-fuel-from-ammonia",
+            "steam-condensation"
+          ],
+          "excludedRecipes": [
+            {
+              "id": "acid-neutralisation",
+              "reason": "Requires pressure 4000; Aquilo surface pressure is 300."
+            },
+            {
+              "id": "promethium-science-pack",
+              "reason": "Requires zero gravity; it is a space-platform recipe, not an Aquilo surface recipe."
+            }
+          ],
+          "notes": [
+            "The list is based on the Space Age 2.x recipe categories and Aquilo surface conditions.",
+            "This list identifies recipes whose machine category and surface conditions allow crafting on Aquilo; it does not assert that every ingredient is locally obtainable.",
+            "Ingredients such as iron, copper, stone, coal, holmium plate, tungsten products, biter eggs and other off-planet items may need to be imported or produced from imported materials.",
+            "Recipes already in the catalog were not altered; this is a planet-availability index."
+          ],
+          "sources": [
+            "https://teemo.dev/game-design/factorio/systems/recipes-and-intermediates-reference/",
+            "https://wiki.factorio.com/Aquilo",
+            "https://wiki.factorio.com/Chemical_plant"
+          ]
         }
       }
     },
