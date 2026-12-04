@@ -59,18 +59,24 @@ function buildProductionTree(rootId,rootRate){
    }
    const recipe=method.recipe,output=recipe.products.find(p=>p.id===itemId);
    if(!output||!(output.amount>0)){nodes.push({itemId,rate,depth,method:null,path,error:"Rendement indisponible"});return;}
-   // Catalytic recipes consume part of the same item they produce. Calculate the net gain,
-   // otherwise the planner incorrectly treats the catalyst as a fresh external input.
+   // A catalyst is returned by the recipe: only the net gain feeds the target rate.
+   // Factorio normally applies productivity to that net gain. Bacteria cultivation is
+   // the documented exception: productivity duplicates the full output of 4 bacteria.
    const catalystInput=(recipe.ingredients||[]).filter(x=>x.id===itemId).reduce((sum,x)=>sum+x.amount,0);
    const netOutput=output.amount-catalystInput;
    if(!(netOutput>0)){nodes.push({itemId,rate,depth,method:null,path,error:"Rendement net nul ou négatif"});return;}
-   const craftsPerMinute=rate*recipe.time/netOutput;
    const machines=chainMachineOptions(recipe);
    const machine=machines.find(m=>m.id===chainMachineChoices[itemId])||null;
+   const productivityBonus=recipe.allowProductivity?Number(machine?.baseProductivityBonus||0):0;
+   const fullOutputProductivity=["copper-bacteria-cultivation","iron-bacteria-cultivation"].includes(recipe.id);
+   const effectiveNetOutput=fullOutputProductivity
+     ? output.amount*(1+productivityBonus)-catalystInput
+     : netOutput*(1+productivityBonus);
+   const craftsPerMinute=rate*recipe.time/effectiveNetOutput;
    const cyclesPerMinutePerMachine=60/(recipe.time||1)*(machine?.speed||1);
    const machineCount=machine?craftsPerMinute/cyclesPerMinutePerMachine:null;
    const fuelPerMinute=machine?.nutrientConsumptionPerSecond?machine.nutrientConsumptionPerSecond*60*machineCount:0;
-   const node={itemId,rate,depth,method,recipe,machine,machines,machineCount,fuelPerMinute,craftsPerMinute,netOutput,catalystInput,path};
+   const node={itemId,rate,depth,method,recipe,machine,machines,machineCount,fuelPerMinute,craftsPerMinute,netOutput,catalystInput,productivityBonus,effectiveNetOutput,fullOutputProductivity,path};
    nodes.push(node);visiting.add(itemId);
    (recipe.ingredients||[]).filter(ingredient=>ingredient.id!==itemId).forEach(ingredient=>visit(ingredient.id,craftsPerMinute*ingredient.amount,depth+1,path.concat(itemId)));
    visiting.delete(itemId);
@@ -109,7 +115,7 @@ function renderChainNode(node){
    details='<div class="chain-machine-stats">Transformation native par péremption : <b>'+chainEsc(node.sourceItem.nameFr||node.sourceItem.nameEn||node.sourceItem.id)+' → '+chainEsc(chainName(node.itemId))+'</b></div><div class="chain-recipe-meta">Durée de péremption : '+node.spoilSeconds.toLocaleString("fr-FR",{maximumFractionDigits:2})+' s · Stock moyen en transit (fraîcheur 100 %) : '+node.spoilBuffer.toLocaleString("fr-FR",{maximumFractionDigits:2})+' '+chainEsc(node.sourceItem.nameFr||node.sourceItem.nameEn||node.sourceItem.id)+'</div>';
  }else if(method?.kind==="recipe"){
    const recipe=method.recipe,machines=chainMachineOptions(recipe),machine=node.machine;
-   details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div>'+(machine?.energySource==="nutrients"?'<div class="chain-recipe-meta">Carburant biologique : <b>'+node.fuelPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' nutriments/min</b> (la Biochambre ne consomme pas le réseau électrique)</div>':'')+'<div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle'+(node.catalystInput>0?' · rendement net : '+node.netOutput.toLocaleString("fr-FR",{maximumFractionDigits:3})+' '+chainEsc(chainName(node.itemId))+'/cycle (après restitution du catalyseur)':'')+'</div>';
+   details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div>'+(machine?.energySource==="nutrients"?'<div class="chain-recipe-meta">Carburant biologique : <b>'+node.fuelPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' nutriments/min</b> (la Biochambre ne consomme pas le réseau électrique)</div>':'')+'<div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle'+(node.catalystInput>0?' · catalyseur restitué : '+node.catalystInput.toLocaleString("fr-FR",{maximumFractionDigits:3})+' '+chainEsc(chainName(node.itemId))+'/cycle':'')+(node.productivityBonus>0?' · productivité intégrée : +'+(node.productivityBonus*100).toLocaleString("fr-FR",{maximumFractionDigits:1})+' %':'')+(node.catalystInput>0?' · rendement net effectif : '+node.effectiveNetOutput.toLocaleString("fr-FR",{maximumFractionDigits:3})+' '+chainEsc(chainName(node.itemId))+'/cycle':'')+(!machine&&machines.some(m=>Number(m.baseProductivityBonus)>0)?' · calcul provisoire sans bonus machine (machine à choisir)':'')+'</div>';
  }else if(method?.kind==="harvest"){
    details='<div class="chain-machine-stats">Tour agricole : <b>'+node.towersRequired+' tour(s)</b> · '+node.plantsRequired.toLocaleString("fr-FR",{maximumFractionDigits:1})+' plantes actives</div><div class="chain-recipe-meta">Débit moyen : '+node.ratePerPlant.toLocaleString("fr-FR",{maximumFractionDigits:2})+' fruits/min/plante · puissance nominale des tours lorsqu’elles travaillent : '+(node.energyW/1000).toLocaleString("fr-FR",{maximumFractionDigits:1})+' kW</div><div class="chain-recipe-meta">La tour ne consomme pas d’électricité pendant l’attente de la pousse. Estimation en régime établi, avec des sols adaptés, des graines et des plantes mûres. Les temps de déplacement, les récoltes par lots et les ruptures de graines ne sont pas simulés.</div>';
  }else if(method?.kind==="extraction"){
