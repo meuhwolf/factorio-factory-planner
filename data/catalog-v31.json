@@ -24930,7 +24930,146 @@
     {
       "id": "aquilo",
       "name": "Aquilo",
-      "status": "planned"
+      "status": "planned",
+      "details": {
+        "source": "verified-game-reference",
+        "sources": [
+          "https://wiki.factorio.com/Aquilo",
+          "https://wiki.factorio.com/Ammonia",
+          "https://wiki.factorio.com/Cryogenic_plant",
+          "https://wiki.factorio.com/Power_production"
+        ],
+        "surfaceProperties": {
+          "pressure": 300,
+          "gravity": 15,
+          "magneticField": 10,
+          "solarPowerPercent": 1,
+          "dayNightCycleMinutes": 20,
+          "pollutionType": "none"
+        },
+        "naturalResources": [
+          {
+            "materialId": "ammoniacal-solution",
+            "method": "offshore-pump",
+            "location": "ammoniacal-sea-edge",
+            "renewable": true
+          },
+          {
+            "materialId": "lithium-brine",
+            "method": "pumpjack",
+            "renewable": false
+          },
+          {
+            "materialId": "fluorine",
+            "method": "pumpjack",
+            "renewable": true
+          },
+          {
+            "materialId": "crude-oil",
+            "method": "pumpjack",
+            "renewable": false
+          },
+          {
+            "materialId": "lithium",
+            "method": "lithium-ice-formation",
+            "availability": "limited"
+          },
+          {
+            "materialId": "ice",
+            "method": "lithium-ice-formation",
+            "availability": "limited"
+          }
+        ],
+        "unavailableLocalResources": [
+          "iron-ore",
+          "copper-ore",
+          "stone",
+          "coal"
+        ],
+        "logistics": {
+          "importedResources": [
+            "iron-ore",
+            "copper-ore",
+            "stone",
+            "coal",
+            "holmium-plate"
+          ],
+          "notes": [
+            "Iron ore, copper ore, stone and coal are not naturally available on the surface and must be imported.",
+            "Holmium plate is required for lithium processing and must be imported from Fulgora."
+          ]
+        },
+        "terrain": {
+          "primarySurface": "ammoniacal-ocean",
+          "buildableExpansion": "ice-platform",
+          "icePlatformRecipeId": "ice-platform",
+          "notes": [
+            "Most of the surface is liquid-ammonia ocean; the initial land area is limited.",
+            "Ice platforms are made from ice and ammonia and can be placed over the ocean.",
+            "Foundation and landfill do not replace ice platforms for extending terrain.",
+            "Most buildings placed on ice terrain or ice platforms require insulating concrete flooring; stone bricks cannot pave ice."
+          ]
+        },
+        "freezing": {
+          "requiresHeating": true,
+          "heatSources": [
+            "heat-pipe",
+            "heating-tower",
+            "nuclear-reactor"
+          ],
+          "minimumAdjacentHeatCelsius": 30,
+          "adjacency": "one tile orthogonally or diagonally",
+          "notes": [
+            "Most buildings freeze and stop working unless heated.",
+            "Heat-producing and burner entities are immune to freezing.",
+            "Heat pipes do not lose heat to the environment; they transfer heat to entities that require it."
+          ]
+        },
+        "power": {
+          "solarOutputPercent": 1,
+          "orbitalSolarOutputPercent": 60,
+          "robotEnergyUsageMultiplier": 5,
+          "notes": [
+            "Solar power on the surface is only 1% of Nauvis output.",
+            "Water can be obtained by separating ammoniacal solution into ice and ammonia, then melting the ice.",
+            "Heating towers or nuclear reactors can heat heat exchangers to produce steam for turbines.",
+            "Fusion power requires fusion power cells and cold fluoroketone; fusion reactors also require an initial electrical supply."
+          ]
+        },
+        "orbitalAsteroids": {
+          "spawnRatios": {
+            "metallic": 1,
+            "carbonic": 2,
+            "oxide": 20,
+            "promethium": 0
+          },
+          "spawnSizes": {
+            "chunk": 0.1,
+            "medium": 0,
+            "big": 0.25,
+            "huge": 0
+          }
+        },
+        "routes": [
+          {
+            "planetId": "gleba",
+            "distanceKm": 30000
+          },
+          {
+            "planetId": "fulgora",
+            "distanceKm": 30000
+          },
+          {
+            "destination": "solar-system-edge",
+            "distanceKm": 100000
+          }
+        ],
+        "dataQualityNotes": [
+          "Natural resource extraction, planet conditions and terrain/freezing mechanics are recorded from the cited Factorio Wiki page.",
+          "This metadata does not add or alter recipes; recipe ingredients, products and crafting times remain in the catalog recipes array.",
+          "The catalog does not yet model the detailed per-entity heat consumption table or the full placement/insulation rules for every entity."
+        ]
+      }
     },
     {
       "id": "space-platform",
