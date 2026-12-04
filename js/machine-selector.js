@@ -7,7 +7,10 @@ let chainPlanet="nauvis";
 const chainEsc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chainItem=id=>chainItems.find(x=>x.id===id);
 const chainName=id=>chainItem(id)?.nameFr||chainItem(id)?.nameEn||id;
-const chainPlanetProperties={nauvis:{pressure:1000,gravity:10}};
+const chainPlanetProperties={nauvis:{pressure:1000,gravity:10},gleba:{pressure:2000,gravity:10}};
+const chainPlanetNames={nauvis:"Nauvis",gleba:"Gleba"};
+function chainRecipeAvailable(recipe){const props=chainPlanetProperties[chainPlanet]||{};return (recipe.surfaceConditions||[]).every(c=>props[c.property]!==undefined&&props[c.property]>=c.min&&props[c.property]<=c.max);}
+function setPlannerPlanet(id){if(!chainPlanetProperties[id])return;chainPlanet=id;document.querySelectorAll("[data-planet]").forEach(b=>b.classList.toggle("active",b.dataset.planet===id));const status=document.querySelector(".status");if(status)status.innerHTML='<span></span> '+chainEsc(chainPlanetNames[id].toUpperCase())+' / 2.0 + SPACE AGE';if(selectedRecipeId&&!chainRecipeAvailable(chainRecipes.find(r=>r.id===selectedRecipeId)||{}))selectedRecipeId="";if(typeof renderProducts==="function")renderProducts(document.getElementById("product-search")?.value||"");if(typeof renderSelected==="function")renderSelected();if(typeof renderRecipePicker==="function")renderRecipePicker();if(typeof renderProductionChain==="function")renderProductionChain();if(typeof renderProductionTree==="function")renderProductionTree();}
 function chainRecipeAvailable(recipe){
  const props=chainPlanetProperties[chainPlanet]||{};
  return (recipe.surfaceConditions||[]).every(c=>props[c.property]!==undefined&&props[c.property]>=c.min&&props[c.property]<=c.max);
@@ -18,12 +21,14 @@ function chainMethodsFor(id){
  const methods=chainRecipesFor(id).map(r=>({kind:"recipe",id:r.id,label:r.nameFr||r.nameEn||r.id,recipe:r}));
  const item=chainItem(id);
  // Native Factorio item spoilage: this is an item transformation, not a crafting recipe.
- chainItems.filter(source=>source.spoilResult===id&&Number(source.spoilTicks)>0).forEach(source=>{
+ chainItems.filter(source=>source.spoilResult===id&&Number(source.spoilTicks)>0&&chainRecipesFor(source.id).length>0).forEach(source=>{
    methods.push({kind:"spoilage",id:"spoil:"+source.id,label:(source.nameFr||source.nameEn||source.id)+" → "+(item?.nameFr||item?.nameEn||id)+" (péremption)",sourceItem:source});
  });
  if(item?.raw){
+   if(chainPlanet==="gleba"&&["yumako","jellynut"].includes(id))methods.push({kind:"harvest",id:"agricultural-harvest:"+id,label:"Récolte par tour agricole",crop:id});
    const extractors=chainExtractors.filter(m=>{
-     if(item.type==="fluid")return id==="crude-oil"?m.id==="pumpjack":m.id==="offshore-pump"&&id==="water";
+     if(item.type==="fluid")return id==="crude-oil"?m.id==="pumpjack":m.id==="offshore-pump"&&(id==="water"||id==="lava"||id==="heavy-oil"||id==="ammoniacal-solution");
+     if(chainPlanet==="gleba")return false;
      if(["iron-ore","copper-ore","coal","stone","uranium-ore","tungsten-ore"].includes(id))return m.kind==="solid-resource-drill";
      return false;
    });
@@ -41,7 +46,7 @@ function buildProductionTree(rootId,rootRate){
    if(visiting.has(itemId)){nodes.push({itemId,rate,depth,cycle:true});return;}
    const method=forcedRecipe?{kind:"recipe",id:forcedRecipe.id,recipe:forcedRecipe}:chainChosenMethod(itemId);
    if(!method){nodes.push({itemId,rate,depth,method:null,path});return;}
-   if(method.kind==="extraction"){nodes.push({itemId,rate,depth,method,extractor:method.extractor,path});return;}
+   if(method.kind==="extraction"||method.kind==="harvest"){nodes.push({itemId,rate,depth,method,extractor:method.extractor,path});return;}
    if(method.kind==="spoilage"){
      const source=method.sourceItem;
      const spoilSeconds=source.spoilTicks/60;
@@ -99,6 +104,8 @@ function renderChainNode(node){
  }else if(method?.kind==="recipe"){
    const recipe=method.recipe,machines=chainMachineOptions(recipe),machine=node.machine;
    details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div><div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle</div>';
+ }else if(method?.kind==="harvest"){
+   details='<div class="chain-machine-stats">Culture : <b>tour agricole</b></div><div class="chain-recipe-meta">Le débit dépend du sol, de la disposition des cultures et des paramètres de la tour. Le catalogue ne fournit pas encore de rendement certifié : aucun nombre de tours n’est inventé.</div>';
  }else if(method?.kind==="extraction"){
    details='<div class="chain-machine-stats">Extraction : <b>'+chainEsc(method.extractor.nameFr||method.extractor.nameEn)+'</b></div><div class="chain-recipe-meta">Rendement exact à calculer selon le gisement et les paramètres de la foreuse.</div>';
  }else if(!methods.length){
@@ -110,12 +117,13 @@ function renderProductionTree(existing){
  const host=document.getElementById("tree-content");if(!host)return;
  if(!selectedProductId||!selectedRecipeId){host.innerHTML='<p class="muted">Choisis un produit et une recette pour construire l’arbre.</p>';return;}
  const tree=existing||buildProductionTree(selectedProductId,chainQuantityPerMinute);
- host.innerHTML='<div class="tree-summary"><strong>'+chainEsc(chainName(selectedProductId))+'</strong><span>'+chainQuantityPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' / minute</span></div><div class="tree-list">'+tree.nodes.map(n=>'<div class="tree-row" style="--depth:'+Math.min(n.depth,5)+'"><span class="tree-depth">'+(n.depth===0?'FINAL':'↳ '+n.depth)+'</span><b>'+chainEsc(chainName(n.itemId))+'</b><span>'+n.rate.toLocaleString("fr-FR",{maximumFractionDigits:3})+'/min</span><small>'+(n.method?.kind==="recipe"?chainEsc(n.method.recipe.nameFr||n.method.recipe.nameEn):n.method?.kind==="extraction"?"Extraction : "+chainEsc(n.method.extractor.nameFr):n.method?.kind==="spoilage"?"Péremption de "+chainEsc(n.method.sourceItem.nameFr||n.method.sourceItem.nameEn):"Méthode à choisir")+'</small></div>').join("")+'</div>';
+ host.innerHTML='<div class="tree-summary"><strong>'+chainEsc(chainName(selectedProductId))+'</strong><span>'+chainQuantityPerMinute.toLocaleString("fr-FR",{maximumFractionDigits:2})+' / minute</span></div><div class="tree-list">'+tree.nodes.map(n=>'<div class="tree-row" style="--depth:'+Math.min(n.depth,5)+'"><span class="tree-depth">'+(n.depth===0?'FINAL':'↳ '+n.depth)+'</span><b>'+chainEsc(chainName(n.itemId))+'</b><span>'+n.rate.toLocaleString("fr-FR",{maximumFractionDigits:3})+'/min</span><small>'+(n.method?.kind==="recipe"?chainEsc(n.method.recipe.nameFr||n.method.recipe.nameEn):n.method?.kind==="extraction"?"Extraction : "+chainEsc(n.method.extractor.nameFr):n.method?.kind==="harvest"?"Récolte par tour agricole":n.method?.kind==="spoilage"?"Péremption de "+chainEsc(n.method.sourceItem.nameFr||n.method.sourceItem.nameEn):"Méthode à choisir")+'</small></div>').join("")+'</div>';
 }
 async function loadProductionChain(){
  const [ir,rr,mr,er]=await Promise.all([fetch("./data/items.json"),fetch("./data/recipes.json"),fetch("./data/machines.json"),fetch("./data/extraction-machines.json")]);
  if(!ir.ok||!rr.ok||!mr.ok||!er.ok)throw new Error("Chargement des données de production impossible");
  chainItems=await ir.json();chainRecipes=await rr.json();chainMachines=await mr.json();chainExtractors=await er.json();
+ document.querySelectorAll("[data-planet]").forEach(b=>b.addEventListener("click",()=>setPlannerPlanet(b.dataset.planet)));
  const selectedHost=document.getElementById("selected-product");
  if(selectedHost)new MutationObserver(()=>{if(selectedProductId)ensureQuantityControl();}).observe(selectedHost,{childList:true,subtree:true});
  document.addEventListener("click",event=>{
