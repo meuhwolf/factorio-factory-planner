@@ -12,7 +12,13 @@ const chainPlanetNames={nauvis:"Nauvis",gleba:"Gleba"};
 function setPlannerPlanet(id){if(!chainPlanetProperties[id])return;chainPlanet=id;document.querySelectorAll("[data-planet]").forEach(b=>b.classList.toggle("active",b.dataset.planet===id));const status=document.querySelector(".status");if(status)status.innerHTML='<span></span> '+chainEsc(chainPlanetNames[id].toUpperCase())+' / 2.0 + SPACE AGE';if(selectedRecipeId&&!chainRecipeAvailable(chainRecipes.find(r=>r.id===selectedRecipeId)||{}))selectedRecipeId="";if(typeof renderProducts==="function")renderProducts(document.getElementById("product-search")?.value||"");if(typeof renderSelected==="function")renderSelected();if(typeof renderRecipePicker==="function")renderRecipePicker();if(typeof renderProductionChain==="function")renderProductionChain();if(typeof renderProductionTree==="function")renderProductionTree();}
 function chainRecipeAvailable(recipe){
  const props=chainPlanetProperties[chainPlanet]||{};
- return (recipe.surfaceConditions||[]).every(c=>props[c.property]!==undefined&&props[c.property]>=c.min&&props[c.property]<=c.max);
+ return (recipe.surfaceConditions||[]).every(c=>{
+   const value=props[c.property];
+   if(value===undefined||!Number.isFinite(Number(value)))return false;
+   const min=c.min===undefined?-Infinity:Number(c.min);
+   const max=c.max===undefined?Infinity:Number(c.max);
+   return value>=min&&value<=max;
+ });
 }
 const chainRecipesFor=id=>chainRecipes.filter(r=>!r.isParameter&&!r.hidden&&chainRecipeAvailable(r)&&r.products?.some(p=>p.id===id));
 const chainMachineOptions=recipe=>chainMachines.filter(m=>(m.categories||[]).includes(recipe.category)&&(!Array.isArray(m.placeableOn)||m.placeableOn.includes(chainPlanet)));
