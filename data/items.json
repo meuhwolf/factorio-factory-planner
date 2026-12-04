@@ -29,7 +29,10 @@
     "nameEn": "Agricultural science pack",
     "type": "item",
     "icon": "./assets/icons/agricultural-science-pack.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 216000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "agricultural-tower",
@@ -237,7 +240,10 @@
     "nameEn": "Bioflux",
     "type": "item",
     "icon": "./assets/icons/bioflux.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 432000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "biolab",
@@ -253,7 +259,10 @@
     "nameEn": "Biter egg",
     "type": "item",
     "icon": "./assets/icons/biter-egg.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 108000,
+    "spoilResultEntity": "big-biter",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "blueprint",
@@ -349,7 +358,10 @@
     "nameEn": "Captive biter spawner",
     "type": "item",
     "icon": "./assets/icons/captive-biter-spawner.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 108000,
+    "spoilResultEntity": "behemoth-biter",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "capture-robot-rocket",
@@ -511,7 +523,8 @@
     "icon": "./assets/icons/copper-bacteria.png",
     "raw": false,
     "spoilResult": "copper-ore",
-    "spoilTicks": 3600
+    "spoilTicks": 3600,
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "copper-cable",
@@ -1185,7 +1198,8 @@
     "icon": "./assets/icons/iron-bacteria.png",
     "raw": false,
     "spoilResult": "iron-ore",
-    "spoilTicks": 3600
+    "spoilTicks": 3600,
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "iron-chest",
@@ -1241,7 +1255,10 @@
     "nameEn": "Jelly",
     "type": "item",
     "icon": "./assets/icons/jelly.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 14400,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "jellynut",
@@ -1249,7 +1266,10 @@
     "nameEn": "Jellynut",
     "type": "item",
     "icon": "./assets/icons/jellynut.png",
-    "raw": true
+    "raw": true,
+    "spoilTicks": 216000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "jellynut-seed",
@@ -1545,7 +1565,10 @@
     "nameEn": "Nutrients",
     "type": "item",
     "icon": "./assets/icons/nutrients.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 18000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "offshore-pump",
@@ -1617,7 +1640,10 @@
     "nameEn": "Pentapod egg",
     "type": "item",
     "icon": "./assets/icons/pentapod-egg.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 54000,
+    "spoilResultEntity": "small-wriggler",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "personal-laser-defense-equipment",
@@ -1937,7 +1963,10 @@
     "nameEn": "Raw fish",
     "type": "item",
     "icon": "./assets/icons/raw-fish.png",
-    "raw": true
+    "raw": true,
+    "spoilTicks": 453000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "recycler",
@@ -2649,7 +2678,10 @@
     "nameEn": "Yumako",
     "type": "item",
     "icon": "./assets/icons/yumako.png",
-    "raw": true
+    "raw": true,
+    "spoilTicks": 216000,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "yumako-mash",
@@ -2657,7 +2689,10 @@
     "nameEn": "Yumako mash",
     "type": "item",
     "icon": "./assets/icons/yumako-mash.png",
-    "raw": false
+    "raw": false,
+    "spoilTicks": 10800,
+    "spoilResult": "spoilage",
+    "spoilQualityBonusPerLevel": 0.3
   },
   {
     "id": "yumako-seed",
