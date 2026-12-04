@@ -15,11 +15,11 @@ Import du catalogue complet de prototypes, sans filtrer les recettes par planèt
 - **23 éléments de stockage et réseau** (coffres, roboports, diffuseur et modules)
 - **26 matières premières identifiées par la source**
 
-Les 17 machines correspondent aux bâtiments de fabrication associés aux catégories de recettes. Les équipements d'extraction sont dans `data/extraction-machines.json`. Les centrales et les consommateurs d'énergie devront être ajoutés dans un catalogue séparé, avec leurs propres propriétés.\n\nLes recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
+Les 17 machines correspondent aux bâtiments de fabrication associés aux catégories de recettes. Les équipements d'extraction sont dans `data/extraction-machines.json`. Les centrales et les consommateurs d'énergie devront être ajoutés dans un catalogue séparé, avec leurs propres propriétés.\n\nLes propriétés de péremption des objets sont conservées séparément des recettes : un objet qui se gâte n'est pas transformé en recette artificielle. Les recettes cachées sont conservées avec `hidden: true`. Les recettes Space Age gardent leurs `surfaceConditions` afin de pouvoir les filtrer par planète/environnement plus tard.
 
 ## Fichiers
 
-- `data/items.json` : objets, fluides, noms source, icônes référencées et indicateur de matière première.
+- `data/items.json` : objets, fluides, noms source, icônes référencées, indicateur de matière première et propriétés natives de péremption (`spoilResult`, `spoilTicks`).
 - `data/recipes.json` : recettes, ingrédients, quantités, produits, temps, catégorie, extension, déblocage, productivité, qualité et conditions de surface.
 - `data/machines.json` : machines, vitesse de fabrication, catégories compatibles, emplacements de modules et dimensions.
 - `data/extraction-machines.json` : foreuses, chevalet de pompage et pompe côtière, avec vitesses, zones, énergie, modules, pollution et règles d'extraction.
