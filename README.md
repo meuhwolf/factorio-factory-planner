@@ -51,3 +51,5 @@ Auditer et compléter les données par planète et vérifier les chaînes de pro
 ## Données de péremption Space Age
 
 Les 13 objets périssables du jeu sont renseignés avec leur durée native en ticks (`spoilTicks`) et leur résultat (`spoilResult`) ou effet d'entité (`spoilEffect`). Les bactéries de fer et de cuivre deviennent respectivement du minerai de fer et de cuivre; les autres objets concernés deviennent du spoilage, sauf les œufs et le spawner captif qui déclenchent un effet d'apparition d'ennemi. Le bonus de durée lié à la qualité est également stocké. Ces transformations restent des propriétés d'objets, jamais des recettes de fabrication ajoutées artificiellement.
+
+Le moteur de chaîne calcule également le besoin en nutriments/minute des Biochambres à partir de la consommation de carburant du catalogue. Ce besoin est distinct de la consommation électrique du réseau.
