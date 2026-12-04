@@ -19,7 +19,7 @@ Les 17 machines correspondent aux bâtiments de fabrication associés aux catég
 
 ## Fichiers
 
-- `data/items.json` : objets, fluides, noms source, icônes référencées, indicateur de matière première et propriétés natives de péremption (`spoilResult`, `spoilTicks`).
+- `data/items.json` : objets, fluides, noms source, icônes référencées, indicateur de matière première et propriétés natives de péremption (`spoilResult`, `spoilTicks`, `spoilEffect`, bonus de qualité).
 - `data/recipes.json` : recettes, ingrédients, quantités, produits, temps, catégorie, extension, déblocage, productivité, qualité et conditions de surface.
 - `data/machines.json` : machines, vitesse de fabrication, catégories compatibles, emplacements de modules et dimensions.
 - `data/extraction-machines.json` : foreuses, chevalet de pompage et pompe côtière, avec vitesses, zones, énergie, modules, pollution et règles d'extraction.
@@ -45,3 +45,8 @@ La source indique Factorio **2.0.77**, distribution **official-headless**, avec 
 ## Étape suivante
 
 Auditer et compléter les données par planète et vérifier les chaînes de production avant de reconstruire l'interface et le moteur de calcul.
+
+
+## Données de péremption Space Age
+
+Les 13 objets périssables du jeu sont renseignés avec leur durée native en ticks (`spoilTicks`) et leur résultat (`spoilResult`) ou effet d'entité (`spoilEffect`). Les bactéries de fer et de cuivre deviennent respectivement du minerai de fer et de cuivre; les autres objets concernés deviennent du spoilage, sauf les œufs et le spawner captif qui déclenchent un effet d'apparition d'ennemi. Le bonus de durée lié à la qualité est également stocké. Ces transformations restent des propriétés d'objets, jamais des recettes de fabrication ajoutées artificiellement.
