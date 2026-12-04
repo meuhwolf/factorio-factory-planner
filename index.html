@@ -612,7 +612,8 @@ function calculate(){
  $('belt').closest('.field').style.display=isFluidTarget?'none':'';
  $('belts').closest('.kpi').style.display=isFluidTarget?'none':'';
  const root=producerFor(target,$('recipeChoice').value);
- if(!root){$('summary').textContent='Aucune recette visible ne produit cet objet.';return;}
+ const rawFluidTarget=catalog.rawMaterialIds.includes(target)&&mat(target).type==='fluid';
+ if(!root&&!rawFluidTarget){$('summary').textContent='Aucune recette visible ne produit cet objet.';return;}
  const raw={}, machineTotals={}, itemTotals={}, outputs={}, graphWarnings=[];
  function expand(materialId,needed,depth=0,path=[],forcedRecipe=null){
   itemTotals[materialId]=(itemTotals[materialId]||0)+needed;
@@ -674,7 +675,8 @@ function calculate(){
   }
   return {recipe,materialId,needed,crafts,machine,machineCount,children,products:recipe.products};
  }
- const rootNode=expand(target,rate,0,[],root);
+ const rootNode=rawFluidTarget?{raw:true,materialId:target,needed:rate}:expand(target,rate,0,[],root);
+ if(rawFluidTarget){raw[target]=rate;itemTotals[target]=rate;}
  currentPlan={rootNode,raw,machineTotals,itemTotals,outputs,rate,target,graphWarnings};
  renderRecipeMachineSettings(rootNode);
  renderQualityTab(rootNode);
@@ -770,6 +772,10 @@ function calculate(){
 }
 function renderGraph(node,isRoot=false){
  if(!node)return '<div class="graph-empty">Ressource brute ou recette indisponible</div>';
+ if(node.raw){
+  const id=node.materialId, exId=fluidMachineChoices[id]||defaultFluidExtractor(id), ex=FLUID_EXTRACTORS[exId], count=node.needed/ex.rate;
+  return `<div class="graph-root"><div class="graph-node graph-leaf final"><div class="graph-node-head"><img src="${icon(id)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(id).name)}</b><small>${fmt(node.needed)} / min · ressource fluide naturelle d’Aquilo</small></div><span class="graph-node-qty">BRUT</span></div><div class="graph-leaf-tag">RESSOURCE À EXTRAIRE</div><div class="${graphMachineClass(exId)}"><img src="${icon(ex.icon)}" onerror="this.style.display='none'"><span>${safe(ex.name)}<small>${fmt(count)} machine(s) · ${Math.ceil(count-1e-9)} à construire</small></span></div></div></div>`;
+ }
  if(node.cycle)return `<div class="graph-node graph-leaf"><div class="graph-node-head"><img src="${icon(node.materialId)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(node.materialId).name)}</b><small>${fmt(node.needed)} / min · ${safe(node.reason||'Dépendance circulaire')}</small></div><span class="graph-node-qty">CYCLE</span></div><div class="graph-leaf-tag">BOUCLE À RÉSOUDRE · PAS UNE RESSOURCE À EXTRAIRE</div></div>`;
  const recipe=node.recipe, material=mat(node.materialId), machine=node.machine;
  const children=(node.children||[]).map(c=>{
