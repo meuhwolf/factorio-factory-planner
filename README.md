@@ -35,6 +35,13 @@ Catalogue source : [catalog-2.0.77.json](https://raw.githubusercontent.com/0sdkn
 
 La source indique Factorio **2.0.77**, distribution **official-headless**, avec les mods `base`, `elevated-rails`, `quality` et `space-age`. Les données sont importées et normalisées pour le projet; les noms français précédemment présents sont conservés. Les autres noms gardent le nom de la source.
 
+## Règles de calcul documentées
+
+- Les bonus de productivité intégrés aux machines sont pris en compte uniquement lorsqu'une machine est sélectionnée et que la recette autorise la productivité. Sans machine choisie, le rendement affiché reste provisoire et n'inclut aucun bonus de machine.
+- Pour les recettes catalytiques ordinaires, le bonus s'applique au gain net après restitution du catalyseur.
+- Exception documentée par le wiki officiel : les recettes de culture des bactéries de cuivre et de fer appliquent la productivité à la sortie complète de 4 bactéries, et non au seul gain net. Le catalyseur consommé est ensuite retranché pour obtenir le rendement net.
+- Références de vérification : [Biochambre — wiki Factorio](https://wiki.factorio.com/Biochamber), [Productivité — wiki Factorio](https://wiki.factorio.com/Productivity), [Bactéries de cuivre — wiki Factorio](https://wiki.factorio.com/Copper_bacteria), [prototypes officiels Wube](https://github.com/wube/factorio-data/blob/master/space-age/prototypes/recipe.lua).
+
 ## Vérifications effectuées à l'import
 
 - Chaque ingrédient et chaque produit d'une recette doit correspondre à un objet ou fluide du catalogue.
