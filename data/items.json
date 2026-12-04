@@ -261,8 +261,8 @@
     "icon": "./assets/icons/biter-egg.png",
     "raw": false,
     "spoilTicks": 108000,
-    "spoilResultEntity": "big-biter",
-    "spoilQualityBonusPerLevel": 0.3
+    "spoilQualityBonusPerLevel": 0.3,
+    "spoilEffect": "spawn-big-biter"
   },
   {
     "id": "blueprint",
@@ -360,8 +360,8 @@
     "icon": "./assets/icons/captive-biter-spawner.png",
     "raw": false,
     "spoilTicks": 108000,
-    "spoilResultEntity": "behemoth-biter",
-    "spoilQualityBonusPerLevel": 0.3
+    "spoilQualityBonusPerLevel": 0.3,
+    "spoilEffect": "spawn-behemoth-biter"
   },
   {
     "id": "capture-robot-rocket",
@@ -1642,8 +1642,8 @@
     "icon": "./assets/icons/pentapod-egg.png",
     "raw": false,
     "spoilTicks": 54000,
-    "spoilResultEntity": "small-wriggler",
-    "spoilQualityBonusPerLevel": 0.3
+    "spoilQualityBonusPerLevel": 0.3,
+    "spoilEffect": "spawn-premature-wriggler"
   },
   {
     "id": "personal-laser-defense-equipment",
