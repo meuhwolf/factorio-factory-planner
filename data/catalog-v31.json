@@ -24951,23 +24951,19 @@
           {
             "materialId": "ammoniacal-solution",
             "method": "offshore-pump",
-            "location": "ammoniacal-sea-edge",
-            "renewable": true
+            "location": "ammoniacal-sea-edge"
           },
           {
             "materialId": "lithium-brine",
-            "method": "pumpjack",
-            "renewable": false
+            "method": "pumpjack"
           },
           {
             "materialId": "fluorine",
-            "method": "pumpjack",
-            "renewable": true
+            "method": "pumpjack"
           },
           {
             "materialId": "crude-oil",
-            "method": "pumpjack",
-            "renewable": false
+            "method": "pumpjack"
           },
           {
             "materialId": "lithium",
