@@ -105,7 +105,7 @@ function renderChainNode(node){
    const recipe=method.recipe,machines=chainMachineOptions(recipe),machine=node.machine;
    details='<label class="chain-label">Machine<select data-chain-machine="'+chainEsc(node.itemId)+'"><option value="">— Choisir une machine —</option>'+machines.map(m=>'<option value="'+chainEsc(m.id)+'" '+(machine?.id===m.id?'selected':'')+'>'+chainEsc(m.nameFr||m.nameEn||m.id)+' · ×'+m.speed+'</option>').join("")+'</select></label><div class="chain-machine-stats">'+(machine?'Machines nécessaires : <b>'+node.machineCount.toLocaleString("fr-FR",{maximumFractionDigits:2})+'</b>':'Choisis une machine compatible')+'</div><div class="chain-recipe-meta">'+chainEsc(recipe.category)+' · '+recipe.time+' s/cycle</div>';
  }else if(method?.kind==="harvest"){
-   details='<div class="chain-machine-stats">Culture : <b>tour agricole</b></div><div class="chain-recipe-meta">Le débit dépend du sol, de la disposition des cultures et des paramètres de la tour. Le catalogue ne fournit pas encore de rendement certifié : aucun nombre de tours n’est inventé.</div>';
+   details='<div class="chain-machine-stats">Culture : <b>tour agricole</b></div><div class="chain-recipe-meta">Le débit dépend du sol, de la disposition des cultures et des paramètres de la tour. Le catalogue ne fournit pas encore de rendement certifié : aucun nombre de tours ne sera estimé sans données fiables.</div>';
  }else if(method?.kind==="extraction"){
    details='<div class="chain-machine-stats">Extraction : <b>'+chainEsc(method.extractor.nameFr||method.extractor.nameEn)+'</b></div><div class="chain-recipe-meta">Rendement exact à calculer selon le gisement et les paramètres de la foreuse.</div>';
  }else if(!methods.length){
