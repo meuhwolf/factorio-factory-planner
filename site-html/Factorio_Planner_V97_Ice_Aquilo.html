@@ -1,0 +1,1480 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Factorio Planner V81 — Nauvis</title>
+<style>
+:root{--bg:#111417;--panel:#1b2024;--panel2:#242b30;--line:#39434a;--text:#e9e5d9;--muted:#a6aaa6;--orange:#f08b35;--gold:#e6b45e;--green:#80b78b;--blue:#79aeca}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#394047 0,#171c20 42%,#0e1114 100%);color:var(--text);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px clamp(14px,3vw,34px);border-bottom:1px solid #41494e;background:#171c20eF;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:10px;background:linear-gradient(145deg,#f6a64d,#a84c1f);display:grid;place-items:center;color:#24170d;font-size:23px;font-weight:900;box-shadow:inset 0 2px 3px #ffd69a,0 4px 14px #0008}
+h1{font-size:18px;letter-spacing:.08em;margin:0;text-transform:uppercase}header small{color:var(--muted);letter-spacing:.12em;font-size:10px}
+.status{font-size:11px;color:#b8d5bc;border:1px solid #48614e;background:#203126;padding:6px 9px;border-radius:99px;white-space:nowrap}
+main{max-width:1180px;margin:auto;padding:22px clamp(12px,3vw,30px) 50px}
+.hero{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:6px 0 20px}.eyebrow{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h2{font-size:clamp(23px,4vw,34px);margin:4px 0 2px}.hero p{margin:0;color:var(--muted);max-width:650px}
+.grid{display:grid;grid-template-columns: minmax(280px,360px) 1fr;gap:16px}.panel{background:linear-gradient(150deg,#252c31,#191e22);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #0003;overflow:hidden}.panel-head{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.panel-head strong{font-size:12px;text-transform:uppercase;letter-spacing:.1em}.panel-body{padding:16px}
+label{display:block;color:#c3c4bd;font-size:12px;margin:0 0 6px}select,input{width:100%;background:#101518;color:var(--text);border:1px solid #4a555b;border-radius:7px;padding:11px;font:inherit;outline:none}select:focus,input:focus{border-color:var(--orange);box-shadow:0 0 0 2px #f08b3528}
+.field{margin-bottom:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.unit{position:relative}.unit span{position:absolute;right:11px;top:10px;color:#929a9c;font-size:12px;pointer-events:none}
+button{border:1px solid #a95f2b;background:linear-gradient(#f3a34d,#bd642a);color:#1e1711;font-weight:800;border-radius:7px;padding:11px 14px;cursor:pointer;width:100%;box-shadow:inset 0 1px #ffd39b}button:hover{filter:brightness(1.08)}button.secondary{background:#293238;border-color:#53616a;color:#e3e3dc;box-shadow:none}
+.product-choice{display:flex;align-items:center;gap:10px;background:#141a1e;border:1px solid #465158;border-radius:8px;padding:9px;margin-bottom:14px}.product-choice img{width:36px;height:36px;image-rendering:pixelated}.product-choice-info{flex:1;min-width:0}.product-choice #changeProductBtn{width:auto;flex:0 0 auto;align-self:center;margin:0;white-space:nowrap;padding:9px 13px;font-size:13px}.product-choice b{display:block}.product-choice small{color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}.kpi{background:#13191d;border:1px solid #3c464c;border-radius:8px;padding:11px}.kpi small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.08em}.kpi b{font-size:21px;color:#f2c17c;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{width:auto;padding:7px 10px;background:#161c20;color:#b9c0c1;border:1px solid #465158;box-shadow:none;font-size:11px}.tab.active{background:#49301f;color:#ffd29b;border-color:#b56b37}
+.table{width:100%;border-collapse:collapse;font-size:12px}.table th{text-align:left;color:#aeb5b4;font-weight:600;padding:9px 7px;border-bottom:1px solid #465158}.table td{padding:9px 7px;border-bottom:1px solid #303a40}.item{display:flex;align-items:center;gap:8px}.item img{width:26px;height:26px;object-fit:contain;image-rendering:pixelated;background:#30383d;border:1px solid #4c565b;border-radius:4px;padding:2px}.num{font-variant-numeric:tabular-nums;text-align:right}
+.tree{display:flex;flex-direction:column;gap:10px}.node{border:1px solid #465159;border-radius:9px;background:#171e22;padding:11px}.node-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.node-title{display:flex;align-items:center;gap:8px;font-weight:700}.node-title img{width:30px;height:30px;image-rendering:pixelated}.node-meta{font-size:11px;color:#aeb7b6}.machine-chip{display:inline-flex;align-items:center;gap:8px;margin:8px 0 0 3px;padding:6px 9px;border:1px solid #6c5138;background:#30251d;border-radius:7px}.machine-chip img{width:34px;height:34px;image-rendering:pixelated}.machine-chip b{display:block;color:#f0c28a;font-size:11px}.machine-chip small{display:block;color:#b5aaa0;font-size:10px}.children{margin:10px 0 0 16px;padding-left:13px;border-left:2px solid #8a552f;display:grid;gap:7px}.leaf{font-size:12px;color:#c4c9c5;display:flex;align-items:center;gap:7px}.leaf img{width:21px;height:21px;image-rendering:pixelated}
+.note{color:#9da6a6;font-size:11px;margin-top:12px}.planetbar{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.planet{width:auto;padding:7px 11px;background:#20282d;border:1px solid #4b5960;color:#d4d7d1;box-shadow:none;font-size:11px}.planet.active{border-color:#d58a45;color:#ffc77f;background:#38291e}
+footer{color:#8f999b;text-align:center;font-size:11px;margin-top:22px}
+
+.graph-toolbar{display:flex;justify-content:space-between;gap:8px;color:#b6bfbd;font-size:10px;letter-spacing:.1em;margin:2px 0 12px}
+.graph-canvas{overflow:auto;padding:12px;min-height:180px;background:linear-gradient(180deg,#13191d,#171e22);border:1px solid #354148;border-radius:9px}
+.graph-root{width:100%;min-width:280px;display:block}
+.graph-children{min-width:280px}
+.graph-branch{min-width:280px;position:relative}
+.graph-node{display:block;width:100%;max-width:none;min-width:260px;background:linear-gradient(145deg,#293238,#1c2327);border:1px solid #59666b;border-radius:9px;padding:10px;box-shadow:0 3px 9px #0004;text-align:left}
+.graph-node.final{border-color:#d58a45;box-shadow:inset 3px 0 #d58a45,0 4px 12px #0005}
+.graph-node-head{display:flex;align-items:center;gap:9px;min-width:0}
+.graph-node-head>img{width:38px;height:38px;flex:0 0 38px;object-fit:contain;image-rendering:pixelated;background:#343e43;border:1px solid #566168;border-radius:6px;padding:3px}
+.graph-node-info{min-width:0;flex:1}
+.graph-node-info b{display:block;font-size:12px;color:#f0eee5;overflow-wrap:anywhere}
+.graph-node-info small{display:block;color:#aab4b4;font-size:10px;overflow-wrap:anywhere}
+.graph-node-qty{font-size:11px;font-weight:700;color:#f2c38c;white-space:nowrap}
+.graph-machine{display:flex;align-items:center;gap:7px;margin-top:8px;padding:7px 8px;border:1px solid var(--machine-border,#6c5138);border-left:3px solid var(--machine-accent,#d58a45);background:var(--machine-bg,#30251d);border-radius:7px;width:100%;text-align:left}
+.graph-machine img{width:27px;height:27px;object-fit:contain;image-rendering:pixelated}
+.graph-machine span{font-size:10px;color:var(--machine-text,#f0c28a)}.graph-machine small{display:block;color:#b5c0bd;font-size:9px}
+.graph-machine.furnace{--machine-accent:#d98a54;--machine-border:#81543c;--machine-bg:#33251f;--machine-text:#f0b58b}
+.graph-machine.assembler{--machine-accent:#70a9d1;--machine-border:#466b89;--machine-bg:#1e2c38;--machine-text:#a9d2f0}
+.graph-machine.chemical{--machine-accent:#b58ad8;--machine-border:#71518e;--machine-bg:#2b2235;--machine-text:#d4b5ef}
+.graph-machine.refinery{--machine-accent:#d2ae65;--machine-border:#806b3e;--machine-bg:#332d20;--machine-text:#ecd18f}
+.graph-machine.metallurgy{--machine-accent:#e08b55;--machine-border:#89563a;--machine-bg:#35251e;--machine-text:#f2b48a}
+.graph-machine.special{--machine-accent:#65b8ad;--machine-border:#39776f;--machine-bg:#1d302e;--machine-text:#a0ddd4}
+.graph-machine.mining{--machine-accent:#83ad78;--machine-border:#526f4d;--machine-bg:#263226;--machine-text:#b7d6a9}
+.graph-machine.pump{--machine-accent:#69aeca;--machine-border:#3f7185;--machine-bg:#1d2c34;--machine-text:#a9d8e9}
+
+.graph-children{display:grid;grid-template-columns:1fr;gap:7px;margin:8px 0 0 14px;padding-left:12px;border-left:2px solid #8a5a36}
+.graph-branch{min-width:280px;position:relative}
+.graph-branch:before{content:"";position:absolute;left:-14px;top:21px;width:12px;height:2px;background:#8a5a36}
+.graph-qty{display:inline-block;font-size:9px;color:#e4b47d;background:#38291e;border:1px solid #725033;border-radius:99px;padding:2px 7px;margin:0 0 4px}
+.graph-leaf{border-color:#64765f;background:linear-gradient(145deg,#273329,#1c2420)}
+.graph-leaf .graph-node-head>img{background:#29392e;border-color:#536b55}
+.graph-leaf-tag{color:#a7d2a7;font-size:9px;letter-spacing:.08em;margin-top:5px}
+.graph-expand{width:100%;padding:0;background:transparent;border:0;color:inherit;box-shadow:none;text-align:left}
+.graph-expand summary{list-style:none;cursor:pointer}
+.graph-expand summary::-webkit-details-marker{display:none}
+.graph-expand summary:after{content:"＋ Détails";display:inline-block;margin-top:7px;color:#e5ad70;font-size:10px}
+.graph-expand[open]>summary:after{content:"－ Réduire"}
+.graph-branch .graph-expand{margin-top:0}
+.graph-tools{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
+.graph-tools button{padding:7px 10px;border:1px solid #4b585f;border-radius:7px;background:#252e33;color:#dce1dc;font-size:10px;box-shadow:none}
+.graph-legend{display:flex;gap:12px;flex-wrap:wrap;color:#aab4b4;font-size:10px;margin-bottom:10px}
+.graph-legend span{display:flex;align-items:center;gap:5px}
+.graph-legend i{width:8px;height:8px;border-radius:2px;background:#d58a45}
+.graph-legend .raw-dot{background:#7fa77c}
+.graph-empty{color:#9ba5a5;padding:20px;text-align:center;font-size:12px}
+
+.native-hidden{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}
+.picker-block{margin:0 0 14px}.picker-heading{display:flex;justify-content:space-between;align-items:center}.mini-count{font-size:10px;color:#aab2b0}
+.category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:6px 0 9px}
+.category-btn{width:100%;min-height:57px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:6px 3px;background:#151c20;border:1px solid #414d53;border-radius:7px;color:#c5cbc7;box-shadow:none;font-size:10px;font-weight:650}
+.category-btn img{width:25px;height:25px;object-fit:contain;image-rendering:pixelated}
+.category-btn.active{background:#3a2a1e;border-color:#d58a45;color:#ffd19a}
+.item-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-height:300px;overflow:auto;padding:2px}
+.item-card{width:100%;min-width:0;min-height:73px;padding:7px 3px;background:#141a1e;border:1px solid #3e494f;border-radius:7px;box-shadow:none;color:#dfe1d9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.item-card img{width:33px;height:33px;object-fit:contain;image-rendering:pixelated}
+.item-card span{font-size:9px;line-height:1.15;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.item-card.active{border-color:#e89a4c;background:#3a2b20;box-shadow:inset 0 0 0 1px #e89a4c55}
+.recipe-cards{display:grid;gap:7px;max-height:235px;overflow:auto}
+.recipe-card{width:100%;padding:8px;background:#151b1f;border:1px solid #3d484e;border-radius:8px;color:#dce0d9;box-shadow:none;text-align:left}
+.recipe-card.active{border-color:#d98a45;background:#35291f}
+.recipe-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:700}
+.recipe-flow{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:6px}
+.recipe-flow img{width:22px;height:22px;object-fit:contain;image-rendering:pixelated}
+.recipe-flow .arrow{font-size:10px;color:#d69a60;margin:0 2px}
+.recipe-flow small{font-size:9px;color:#b5bfbb}
+.machine-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}
+.machine-option{width:100%;min-height:73px;padding:6px 3px;background:#151b1f;border:1px solid #424e54;border-radius:7px;color:#dce0d9;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.machine-option img{width:34px;height:34px;object-fit:contain;image-rendering:pixelated}
+.machine-option span{font-size:9px;line-height:1.15;text-align:center}
+.machine-option small{font-size:8px;color:#aeb8b5}
+.machine-option.active{border-color:#dc914d;background:#392a1f;color:#ffd19a}
+@media(max-width:780px){.item-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-height:260px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+@media(max-width:780px){header{position:relative}.grid{grid-template-columns:1fr}.hero{display:block}.status{display:none}.kpis{grid-template-columns:repeat(3,1fr)}.kpi b{font-size:18px}.panel-body{padding:13px}.table{font-size:11px}.table th,.table td{padding:8px 4px}}
+
+.machine-settings{display:grid;gap:9px}
+.machine-setting{background:#151b1f;border:1px solid #3d484e;border-radius:9px;padding:10px}
+.machine-setting-title{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:7px}
+.machine-setting-title b{font-size:12px}
+.machine-setting-title small{color:var(--muted);font-size:10px}
+.machine-setting label{display:block;color:var(--muted);font-size:10px;margin-bottom:5px}
+.machine-setting select{width:100%;background:#252e33;color:var(--text);border:1px solid #4b585f;border-radius:6px;padding:9px;font:inherit}
+.machine-choice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:7px;margin-top:7px}
+.machine-choice{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:96px;padding:9px 6px;background:#20282d;border:1px solid #46535a;border-radius:8px;color:var(--text);cursor:pointer;text-align:center}
+.machine-choice.selected{border:2px solid #e9b477;background:#30332f;box-shadow:0 0 0 1px #e9b477 inset}
+.machine-choice:disabled{opacity:.35;cursor:not-allowed}
+.machine-choice img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated}
+.machine-choice b{font-size:10px;line-height:1.2}
+.machine-choice small{font-size:9px;color:var(--muted)}
+.machine-choice .selected-mark{font-size:9px;color:#e9b477;font-weight:700;min-height:11px}
+.fluid-setting{display:flex;align-items:center;gap:10px;padding:9px;background:#151b1f;border:1px solid #3d484e;border-radius:8px}
+.fluid-setting>img{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}
+.fluid-setting .fluid-label{flex:1;min-width:0}
+.fluid-setting b{display:block;font-size:11px}
+.fluid-setting small{display:block;color:var(--muted);font-size:10px}
+.fluid-setting select{max-width:190px;width:50%;background:#252e33;color:var(--text);border:1px solid #4b585f;border-radius:6px;padding:8px;font:inherit;font-size:11px}
+.mining-setting{display:flex;align-items:center;gap:10px;padding:9px;background:#151b1f;border:1px solid #3d484e;border-radius:8px}
+.mining-setting>img{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}
+.mining-setting .mining-label{flex:1;min-width:0}
+.mining-setting b{display:block;font-size:11px}
+.mining-setting small{display:block;color:var(--muted);font-size:10px}
+.mining-setting select{max-width:180px;width:48%;background:#252e33;color:var(--text);border:1px solid #4b585f;border-radius:6px;padding:8px;font:inherit;font-size:11px}
+.quality-tiers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-top:10px}.quality-tier{background:#171e22;border:1px solid #39454b;border-radius:7px;padding:8px 4px;text-align:center;min-width:0}.quality-tier span,.quality-tier small{display:block;color:#aeb8b5;font-size:10px}.quality-tier b{display:block;color:#e8c58c;font-size:12px;margin:4px 0}.quality-tier small{font-size:9px}@media(max-width:500px){.quality-tiers{grid-template-columns:repeat(3,minmax(0,1fr))}}\n.module-config{margin-top:12px;padding-top:10px;border-top:1px solid #3d484e}
+.module-config-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
+.module-config-head b{font-size:11px}
+.module-config-head small{color:var(--muted);font-size:10px}
+.module-slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:7px}
+.module-slot{background:#12181c;border:1px solid #3d484e;border-radius:7px;padding:7px}
+.module-slot label{font-size:10px;margin-bottom:4px}
+.module-slot select{font-size:11px;padding:8px}
+.module-effects{font-size:10px;color:#c5c9c3;margin-top:7px;line-height:1.5}
+.module-effects strong{color:#e9b477}
+
+.subheading{font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin:8px 0;color:#e9b477}
+
+
+
+
+
+
+
+
+
+@media(max-width:520px){}
+
+.workflow-note{display:flex;gap:9px;align-items:flex-start;padding:10px 12px;margin:0 0 12px;background:#20282d;border:1px solid #3c484e;border-radius:8px;color:#c5cbc5;font-size:11px}
+.workflow-note b{color:#f0b879}
+.panel-head strong{font-size:13px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:3px 0 8px;border-bottom:1px solid #39434a}
+.tab{white-space:nowrap;flex:0 0 auto}
+.kpis{margin-bottom:13px}
+
+.main-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0 16px;position:sticky;top:0;z-index:4;padding:8px 0;background:#14191deF;backdrop-filter:blur(12px);border-bottom:1px solid #3c464d}
+.main-tab{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;padding:11px 8px;background:#20272c;border:1px solid #414c53;border-radius:9px;color:#c9d0cc;box-shadow:none}
+.main-tab .step{font-size:10px;color:#aab3ae;opacity:.8}
+.main-tab .tab-icon{font-size:17px}
+.main-tab .tab-label{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.main-tab.active{background:linear-gradient(145deg,#4a301f,#30251d);border-color:#e49a50;color:#ffd19a;box-shadow:inset 0 0 0 1px #e49a5040}
+.main-tab.active .step{color:#f3b879}
+.workspace{display:block;min-height:65vh}
+.workspace>.panel{width:100%;max-width:none}
+.workspace>.panel .panel-body{padding:clamp(14px,2.4vw,25px)}
+#productPanel .picker-block{max-width:980px}
+#productPanel .item-grid{max-height:min(42vh,430px)}
+#reportPanel .panel-body{min-height:60vh}
+#reportPanel .kpis{margin-bottom:18px}
+#resources,#tree,#machinesTab{max-width:1200px;margin-left:auto;margin-right:auto}
+#tree{width:100%}
+#machinesTab .machine-settings{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:680px){
+ .main-tabs{gap:4px;padding:6px 0}
+ .main-tab{flex-direction:column;gap:2px;padding:8px 2px;border-radius:7px}
+ .main-tab .step{font-size:8px}
+ .main-tab .tab-icon{font-size:18px}
+ .main-tab .tab-label{font-size:9px;white-space:normal;line-height:1.1;text-align:center}
+ #machinesTab .machine-settings{grid-template-columns:1fr}
+ #productPanel .item-grid{max-height:42vh}
+}
+
+/* Long-handed inserter: reuse the regular inserter icon with a red tint. */
+img[src$="#long-arm-red"]{filter:sepia(1) saturate(6) hue-rotate(315deg) brightness(.92) contrast(1.05)}
+</style></head>
+<body>
+<header><div class="brand"><div class="logo">⚙</div><div><h1>Factorio Planner</h1><small>NAUVIS · PRODUCTION ENGINEERING</small></div></div><div class="status">● VANILLA 2.0 · PROTOTYPE</div></header>
+<main>
+<div class="hero"><div><div class="eyebrow">Atelier de planification</div><h2>Conçois ton usine.</h2><p>Définis ce que tu veux produire, choisis comment le fabriquer, puis consulte les besoins de ton usine.</p></div></div>
+<div class="planetbar" id="planets">
+ <button class="planet active" data-planet="Nauvis" type="button">🌍 Nauvis</button>
+ <button class="planet" data-planet="Espace" type="button">🚀 Espace</button>
+ <button class="planet" data-planet="Vulcanus" type="button">🌋 Vulcanus</button>
+ <button class="planet" data-planet="Fulgora" type="button">⚡ Fulgora</button>
+ <button class="planet" data-planet="Gleba" type="button">🌿 Gleba</button>
+ <button class="planet" data-planet="Aquilo" type="button">❄️ Aquilo</button>
+</div>
+<div class="main-tabs" role="tablist" aria-label="Étapes du planificateur">
+ <button class="main-tab active" data-tab="product"><span class="step">01</span><span class="tab-icon">📦</span><span class="tab-label">Produit & recette</span></button>
+ <button class="main-tab" data-tab="machines"><span class="step">02</span><span class="tab-icon">🏭</span><span class="tab-label">Machines</span></button>
+ <button class="main-tab" data-tab="quality"><span class="step">03</span><span class="tab-icon">💎</span><span class="tab-label">Qualité</span></button>
+ <button class="main-tab" data-tab="tree"><span class="step">04</span><span class="tab-icon">🔗</span><span class="tab-label">Arbre</span></button>
+ <button class="main-tab" data-tab="energy"><span class="step">05</span><span class="tab-icon">⚡</span><span class="tab-label">Énergie</span></button>
+ <button class="main-tab" data-tab="resources"><span class="step">06</span><span class="tab-icon">📊</span><span class="tab-label">Besoins</span></button>
+</div>
+<div class="grid workspace">
+<section class="panel" id="productPanel"><div class="panel-head"><strong>1. Choisir le produit</strong><span class="eyebrow">PRODUIT & OBJECTIF</span></div><div class="panel-body">
+<div class="field"><label>Rechercher un objet ou un fluide</label><input id="productSearch" type="search" placeholder="Ex. circuit, plaque, bioflux…"></div>
+<div class="picker-block">
+  <div class="picker-heading"><label>Catégories d'objets</label><span id="itemCount" class="mini-count"></span></div>
+  <div id="itemCategories" class="category-grid"></div>
+  <div id="itemGrid" class="item-grid"></div>
+</div>
+<select id="product" class="native-hidden" aria-label="Objet à produire"></select>
+<div class="field"><label>Recettes disponibles pour cet objet</label><div id="recipeCards" class="recipe-cards"></div><select id="recipeChoice" class="native-hidden" aria-label="Recette utilisée"></select></div>
+<div class="product-choice"><img id="productIcon" src="https://wiki.factorio.com/images/thumb/Electronic_circuit.png/64px-Electronic_circuit.png" onerror="this.style.opacity=.15"><div class="product-choice-info"><b id="productName">Circuit électronique</b><small>Produit final sélectionné</small></div><button type="button" class="secondary" id="changeProductBtn">Changer</button></div>
+<div class="field"><label id="rateLabel">Objectif de production</label><div class="unit"><input id="rate" type="number" min=".1" step="1" value="60"><span id="rateUnit">objets/min</span></div><small class="note" id="rateHint">Pour les objets, indique une quantité par minute.</small></div>
+<p class="note">Les machines se choisissent séparément pour chaque recette dans l’onglet « Machines ».</p><button type="button" class="secondary-btn" id="resetRecipeConfigBtn" style="margin:10px 0 4px">↺ Réinitialiser toute la configuration de cette recette</button><p class="note">À utiliser avant de passer à un autre produit : cela efface les choix de recettes intermédiaires, machines, modules, foreuses, astéroïdes et pompes.</p>
+<div class="field"><label>Tapis de sortie</label><select id="belt"><option value="15">Jaune · 900 objets/min</option><option value="30">Rouge · 1 800 objets/min</option><option value="45">Bleu · 2 700 objets/min</option></select></div>
+<p class="note">Catalogue Factorio 2.0.77 + Space Age. Le calcul se met à jour automatiquement lorsque tu modifies le produit, la recette, la quantité, les machines ou les modules.</p>
+</div></section>
+<section class="panel" id="reportPanel"><div class="panel-head"><strong>Plan de production</strong><span class="eyebrow">BESOINS · CHAÎNE · MACHINES</span></div><div class="panel-body">
+<div class="kpis"><div class="kpi"><small>Machines finales</small><b id="machines">—</b></div><div class="kpi"><small>Production</small><b id="actual">—</b></div><div class="kpi"><small>Tapis utilisés</small><b id="belts">—</b></div></div>
+
+<div id="qualityTab" style="display:none;margin-top:13px">
+ <h3 class="subheading">Qualité des fabrications</h3>
+ <p class="note">Ajoute des modules de qualité dans l’onglet Machines, sur les recettes et machines qui les acceptent. Ici tu vois la répartition moyenne estimée des objets produits à chaque niveau de qualité.</p>
+ <div class="kpis"><div class="kpi"><small>Bonus qualité configuré</small><b id="qualityChanceTotal">0 %</b></div><div class="kpi"><small>Recettes concernées</small><b id="qualityRecipeCount">0</b></div></div>
+ <div id="qualityResults" class="machine-settings"><div class="graph-empty">Choisis un produit et configure des modules de qualité dans l’onglet Machines.</div></div>
+ <p class="note">Estimation statistique : les probabilités sont calculées à partir du bonus de qualité des modules sélectionnés. Les résultats réels varient d’une fabrication à l’autre. Cette première version ne crée pas encore de chaînes séparées pour les ingrédients de qualité supérieure.</p>
+</div>
+<div id="energyTab" style="display:none;margin-top:13px">
+ <h3 class="subheading">Bilan électrique de l'usine</h3>
+ <div class="kpis"><div class="kpi"><small>Consommation estimée</small><b id="powerTotal">—</b></div><div class="kpi"><small>Machines électriques</small><b id="powerMachines">—</b></div><div class="kpi"><small>Machines à combustible</small><b id="fuelMachines">—</b></div></div>
+ <p class="note">Consommation en fonctionnement, avec les effets des modules, foreuses et pompes.</p>
+ <table class="table"><thead><tr><th>Machine</th><th class="num">Puissance / machine</th><th class="num">Total</th></tr></thead><tbody id="powerRows"></tbody></table>
+ <p class="note">Le calculateur indique uniquement la consommation électrique des machines. La production et le stockage de l'énergie restent à gérer par le joueur, quelle que soit la planète.</p>
+</div>
+<div id="resources" style="margin-top:13px">
+ <h3 class="subheading" id="rawSectionTitle">1. Ressources brutes</h3><p class="note" id="rawSectionNote">Ce qu’il faut extraire ou récolter par minute.</p>
+ <table class="table"><thead><tr><th>Ressource</th><th class="num">Besoin/min</th></tr></thead><tbody id="rawRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:14px">Mineurs nécessaires</h3>
+ <p class="note">Les foreuses choisies dans l’onglet Machines sont utilisées ici pour calculer les quantités et l’électricité.</p>
+ <table class="table"><thead><tr><th>Ressource</th><th class="num">Débit / mineur</th><th class="num">Mineurs</th></tr></thead><tbody id="minerRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:14px">Pompage des fluides</h3>
+ <p class="note">Les pompes et extracteurs nécessaires sont calculés à partir du débit demandé.</p>
+ <table class="table"><thead><tr><th>Fluide</th><th class="num">Débit / machine</th><th class="num">Machines</th></tr></thead><tbody id="fluidPumpRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:20px">2. Plaques et matériaux de base</h3>
+ <table class="table"><thead><tr><th>Matériau</th><th class="num">Besoin/min</th></tr></thead><tbody id="plateRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:20px">3. Composants</h3>
+ <table class="table"><thead><tr><th>Composant</th><th class="num">Besoin/min</th></tr></thead><tbody id="componentRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:20px">4. Items intermédiaires</h3>
+ <table class="table"><thead><tr><th>Item</th><th class="num">Besoin/min</th></tr></thead><tbody id="itemRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:20px">5. Résultat final</h3>
+ <table class="table"><thead><tr><th>Produit</th><th class="num">Production/min</th></tr></thead><tbody id="finalRows"></tbody></table>
+ <h3 class="subheading" style="margin-top:20px">Machines à construire</h3><p class="note">Total regroupé sur toute la chaîne. Le nombre à construire est arrondi à l’unité supérieure.</p>
+ <table class="table"><thead><tr><th>Machine</th><th class="num">Besoin exact</th><th class="num">À construire</th></tr></thead><tbody id="needsMachineRows"></tbody></table>
+</div>
+<div id="tree" class="tree" style="display:none;margin-top:13px">
+  <div class="graph-toolbar"><span>CHAÎNE DE FABRICATION</span><span id="graphDepth">Déplie chaque ingrédient pour explorer sa fabrication</span></div>
+  <div class="graph-legend"><span><i></i> Étape fabriquée</span><span><i class="raw-dot"></i> Ressource brute</span><span><i style="background:#70a9d1"></i> Assemblage</span><span><i style="background:#b58ad8"></i> Chimie</span><span><i style="background:#d98a54"></i> Four / métallurgie</span></div>
+  <div class="graph-tools"><button type="button" id="graphExpandAll">Tout développer</button><button type="button" id="graphCollapseAll">Tout réduire</button></div>
+  <div id="graphCanvas" class="graph-canvas"></div>
+</div>
+<div id="machinesTab" style="display:none;margin-top:13px"><h3 class="subheading">Configure chaque étape</h3><p class="note">Pour chaque produit intermédiaire, choisis d’abord la recette (par exemple câble de cuivre classique ou moulage), puis la machine compatible. Ainsi, tu peux choisir une recette classique pour utiliser un assembleur au lieu d’être forcé vers une recette de fonderie.</p><div id="machineSettings" class="machine-settings"></div><h3 class="subheading" style="margin-top:18px">Extraction des ressources</h3><p class="note">Choisis une foreuse classique ou, lorsque le catalogue contient une recette directe depuis un fragment d’astéroïde, l’option Astéroïdes. Le débit du collecteur est une estimation réglable.</p><div id="miningSettings" class="machine-settings"></div><h3 class="subheading" style="margin-top:18px">Pompage des fluides</h3><p class="note">Choisis le bâtiment qui récupère chaque fluide brut.</p><div id="fluidSettings" class="machine-settings"></div><h3 class="subheading" style="margin-top:18px">Total des machines nécessaires</h3><table class="table"><thead><tr><th>Machine</th><th class="num">Quantité</th><th class="num">Utilisation</th></tr></thead><tbody id="machineRows"></tbody></table></div>
+<div class="note" id="summary">Choisis un produit et lance le calcul pour afficher le détail.</div>
+</div></section>
+</div>
+<footer>FACTORY PLANNER V94 · Modes Nauvis, Espace, Vulcanus, Fulgora, Gleba et Aquilo.</footer>
+</main>
+<script>
+const CATALOG_URL='https://raw.githubusercontent.com/meuhwolf/factorio-factory-planner/main/data/catalog-v31.json';
+let catalog=null, fullCatalog=null, currentMode='Nauvis', materialMap=new Map(), recipesByProduct=new Map(), currentPlan=null;
+let fulgoraScrapRecoveryMaterials=new Set(['scrap']);
+const $=id=>document.getElementById(id);
+const fmt=n=>Number((n||0).toFixed(2)).toLocaleString('fr-FR',{maximumFractionDigits:2});
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CUSTOM_ICONS={
+ 'fluoroketone-hot':'https://wiki.factorio.com/images/Fluoroketone_%28hot%29.png',
+ 'fluoroketone-cold':'https://wiki.factorio.com/images/Fluoroketone_%28cold%29.png',
+ 'discharge-defense-equipment':'https://assets-mod.factorio.com/assets/f718c8451544901de37f73d7a3bcdbec6838003b.thumb.png',
+ 'discharge-defense':'https://assets-mod.factorio.com/assets/f718c8451544901de37f73d7a3bcdbec6838003b.thumb.png',
+ 'power-armor-mk2':'https://static.wikia.nocookie.net/factorio/images/2/26/Power-armor-mk2.png/revision/latest/thumbnail/width/360/height/450?cb=20200606092230&path-prefix=ru',
+ 'power-armor-mk2-equipment':'https://static.wikia.nocookie.net/factorio/images/2/26/Power-armor-mk2.png/revision/latest/thumbnail/width/360/height/450?cb=20200606092230&path-prefix=ru'
+};
+function wikiIcon(id){
+ const key=String(id).split(':').pop().split('/').pop();
+ if(CUSTOM_ICONS[key])return CUSTOM_ICONS[key];
+ const file=key.replace(/-/g,'_');
+ const title=file.charAt(0).toUpperCase()+file.slice(1);
+ return `https://wiki.factorio.com/images/${title}.png`;
+}
+function mat(id){return materialMap.get(id)||{id,name:id.replace(/-/g,' ').replace(/\b\w/g,x=>x.toUpperCase()),type:'item'};}
+function icon(id){const key=String(id).split(':').pop().split('/').pop();if(key==='long-handed-inserter')return wikiIcon('inserter')+'#long-arm-red';return wikiIcon(id);}
+function machineIcon(m){return icon(m.itemId||m.id);}
+function machineVisualClass(id=''){
+ id=String(id).toLowerCase();
+ if(/furnace/.test(id))return 'furnace';
+ if(/assembling-machine/.test(id))return 'assembler';
+ if(/chemical-plant|cryogenic-plant/.test(id))return 'chemical';
+ if(/oil-refinery/.test(id))return 'refinery';
+ if(/foundry/.test(id))return 'metallurgy';
+ if(/centrifuge|electromagnetic-plant|biochamber|recycler|crusher|rocket-silo|captive-biter-spawner/.test(id))return 'special';
+ if(/offshore-pump|pump/.test(id))return 'pump';
+ if(/drill|mining|asteroid-collector/.test(id))return 'mining';
+ return 'special';
+}
+function graphMachineClass(id){return `graph-machine ${machineVisualClass(id)}`;}
+let activeCategory='all', activeFilter='';
+const recipeMachineChoices={};
+const materialRecipeChoices={};
+const recipeModuleChoices={};
+const miningMachineChoices={};
+const asteroidExtractionChoices={};
+const asteroidCollectorRateChoices={};
+const fluidMachineChoices={};
+let currentFluidRequirements=new Map();
+const FLUID_EXTRACTORS={
+ 'pumpjack':{name:'Chevalet de pompage',rate:600,powerKW:90,icon:'pumpjack'},
+ 'offshore-pump':{name:'Pompe côtière',rate:72000,powerKW:0,icon:'offshore-pump'},
+ 'pump':{name:'Pompe',rate:1200,powerKW:30,icon:'pump'}
+};
+function defaultFluidExtractor(id){
+ if(id==='ammoniacal-solution')return 'offshore-pump';
+ if(id==='lithium-brine'||id==='fluorine')return 'pumpjack';
+ if(id==='lava')return 'offshore-pump';
+ if(id==='sulfuric-acid'||/crude-oil|oil/i.test(id))return 'pumpjack';
+ if(/water/i.test(id))return 'offshore-pump';
+ return 'pump';
+}
+function allowedFluidExtractors(id){
+ // Aquilo : le chevalet de pompage est explicitement autorisé
+ // pour les deux ressources fluides extraites des gisements.
+ if(currentMode==='Aquilo'){
+  if(id==='lithium-brine'||id==='fluorine')return ['pumpjack'];
+  if(id==='ammoniacal-solution')return ['offshore-pump'];
+ }
+ return Object.keys(FLUID_EXTRACTORS);
+}
+
+let currentMinerRequirements=new Map();
+let currentAsteroidRequirements=[];
+
+const MODULES=[
+ {id:'speed-module',name:'Vitesse 1',speed:.20,energy:.50,prod:0,icon:'speed-module'},
+ {id:'speed-module-2',name:'Vitesse 2',speed:.30,energy:.60,prod:0,icon:'speed-module-2'},
+ {id:'speed-module-3',name:'Vitesse 3',speed:.50,energy:.70,prod:0,icon:'speed-module-3'},
+ {id:'productivity-module',name:'Productivité 1',speed:-.05,energy:.40,prod:.04,icon:'productivity-module'},
+ {id:'productivity-module-2',name:'Productivité 2',speed:-.10,energy:.60,prod:.06,icon:'productivity-module-2'},
+ {id:'productivity-module-3',name:'Productivité 3',speed:-.15,energy:.80,prod:.10,icon:'productivity-module-3'},
+ {id:'efficiency-module',name:'Efficacité 1',speed:0,energy:-.30,prod:0,icon:'efficiency-module'},
+ {id:'efficiency-module-2',name:'Efficacité 2',speed:0,energy:-.40,prod:0,icon:'efficiency-module-2'},
+ {id:'efficiency-module-3',name:'Efficacité 3',speed:0,energy:-.50,prod:0,icon:'efficiency-module-3'},
+ {id:'quality-module',name:'Qualité 1',speed:-.05,energy:.40,prod:0,quality:.01,icon:'quality-module'},
+ {id:'quality-module-2',name:'Qualité 2',speed:-.10,energy:.60,prod:0,quality:.02,icon:'quality-module-2'},
+ {id:'quality-module-3',name:'Qualité 3',speed:-.15,energy:.80,prod:0,quality:.025,icon:'quality-module-3'}
+];
+const MACHINE_SLOTS={
+ 'assembling-machine-1':0,'assembling-machine-2':2,'assembling-machine-3':4,
+ 'stone-furnace':0,'steel-furnace':0,'electric-furnace':2,
+ 'chemical-plant':3,'oil-refinery':3,'centrifuge':2,'rocket-silo':4,
+ 'foundry':4,'biochamber':4,'electromagnetic-plant':5,'cryogenic-plant':8,
+ 'recycler':4,'crusher':0,'agricultural-tower':0
+};
+function moduleSlots(machine){
+ if(!machine)return 0;
+ return Number(machine.moduleSlots??machine.module_slots??MACHINE_SLOTS[machine.id]??0);
+}
+const BASE_MACHINE_PRODUCTIVITY={
+ 'biochamber':.50,
+ 'electromagnetic-plant':.50,
+ 'foundry':.50
+};
+function moduleEffects(recipe,machine){
+ const chosen=recipeModuleChoices[recipe.id]||[];
+ let speed=0,productivity=recipe.allowProductivity!==false?(BASE_MACHINE_PRODUCTIVITY[machine?.id]||0):0,energy=0,quality=0;
+ chosen.slice(0,moduleSlots(machine)).forEach(id=>{
+  const mod=MODULES.find(m=>m.id===id); if(!mod)return;
+  speed+=mod.speed; energy+=mod.energy; quality+=(mod.quality||0);
+  if(recipe.allowProductivity!==false)productivity+=mod.prod;
+ });
+ return {speed,productivity,energy,quality,count:chosen.filter(Boolean).length};
+}
+
+const categoryDefs=[
+ {id:'all',name:'Tout',icon:'assembling-machine-1'},
+ {id:'logistics',name:'Logistique',icon:'transport-belt'},
+ {id:'production',name:'Production',icon:'assembling-machine-1'},
+ {id:'intermediate',name:'Intermédiaires',icon:'electronic-circuit'},
+ {id:'combat',name:'Combat',icon:'gun-turret'},
+ {id:'fluids',name:'Fluides',icon:'pipe'},
+ {id:'resources',name:'Ressources',icon:'iron-ore'},
+ {id:'space',name:'Espace',icon:'space-platform-foundation'},
+ {id:'science',name:'Science',icon:'automation-science-pack'}
+];
+function categoryFor(m){
+ const id=(m.id||'').toLowerCase(), n=(m.name||'').toLowerCase();
+ if(m.type==='fluid')return 'fluids';
+ if(/science|pack/.test(id)||/science pack/.test(n))return 'science';
+ if(/ore|coal|stone|wood|raw-fish|scrap|lava|brine|jellynut|yumako|asteroid/.test(id))return 'resources';
+ if(/assembling-machine|furnace|chemical-plant|refinery|centrifuge|foundry|biochamber|cryogenic|electromagnetic|rocket-silo|crusher|recycler|agricultural-tower|machine/.test(id))return 'production';
+ if(/belt|inserter|splitter|underground|pipe|rail|train|locomotive|wagon|chest|robot|roboport|logistic|platform-foundation/.test(id))return 'logistics';
+ if(/turret|ammo|weapon|armor|wall|grenade|mine|rocket|artillery|tank|spidertron/.test(id))return 'combat';
+ if(/space|thruster|promethium|holmium|tungsten|lithium|fluorine|bioflux|carbon-fiber|supercapacitor|superconductor|quantum/.test(id))return 'space';
+ return 'intermediate';
+}
+function renderCategories(){
+ $('itemCategories').innerHTML=categoryDefs.map(c=>`<button class="category-btn ${activeCategory===c.id?'active':''}" data-category="${c.id}"><img src="${icon(c.icon)}" onerror="this.style.opacity='.15'"><span>${c.name}</span></button>`).join('');
+ $('itemCategories').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{activeCategory=b.dataset.category;renderCategories();loadProductOptions(activeFilter);}));
+}
+function loadProductOptions(filter=''){
+ activeFilter=filter.trim().toLocaleLowerCase('fr');
+ const select=$('product'), previous=select.value;
+ // Aquilo : les fluides naturels bruts n'ont pas de recette de fabrication,
+ // mais doivent tout de même apparaître dans la catégorie « Fluides ».
+ const rawFluidIds=currentMode==='Aquilo'
+  ?catalog.rawMaterialIds.filter(id=>mat(id).type==='fluid')
+  :[];
+ const ids=[...new Set([...recipesByProduct.keys(),...rawFluidIds])].filter(id=>{
+   const m=mat(id), cat=categoryFor(m);
+   const matches=!activeFilter||m.name.toLocaleLowerCase('fr').includes(activeFilter)||id.includes(activeFilter);
+   return matches&&(activeCategory==='all'||cat===activeCategory);
+ });
+ ids.sort((a,b)=>mat(a).name.localeCompare(mat(b).name,'fr'));
+ select.innerHTML=ids.map(id=>`<option value="${safe(id)}">${safe(mat(id).name)}</option>`).join('');
+ if(ids.includes(previous))select.value=previous;
+ else if(ids.includes('electronic-circuit'))select.value='electronic-circuit';
+ else if(ids.length)select.value=ids[0];
+ else if(activeCategory!=='all'){activeCategory='all';renderCategories();loadProductOptions(filter);return;}
+ updateRecipeOptions();renderItems();
+}
+function renderItems(){
+ const selected=$('product').value;
+ const ids=[...$('product').options].map(o=>o.value);
+ $('itemCount').textContent=`${ids.length} objets`;
+ $('itemGrid').innerHTML=ids.map(id=>`<button class="item-card ${id===selected?'active':''}" data-item="${safe(id)}" title="${safe(mat(id).name)}"><img src="${icon(id)}" onerror="this.style.opacity='.12'"><span>${safe(mat(id).name)}</span></button>`).join('')||'<div class="graph-empty">Aucun objet dans cette catégorie.</div>';
+ $('itemGrid').querySelectorAll('[data-item]').forEach(b=>b.addEventListener('click',()=>{$('product').value=b.dataset.item;updateRecipeOptions();renderItems();calculate();}));
+}
+function updateRecipeOptions(){
+ const id=$('product').value, list=recipesByProduct.get(id)||[];
+ const select=$('recipeChoice');
+ const visible=list.filter(r=>!r.hidden);
+ const choices=visible.length?visible:list;
+ const remembered=materialRecipeChoices[id];
+ const current=choices.some(r=>r.id===select.value)?select.value:null;
+ const preferred=choices.some(r=>r.id===remembered)?remembered:current;
+ select.innerHTML=choices.map(r=>`<option value="${safe(r.id)}">${safe(r.name)}</option>`).join('');
+ if(preferred)select.value=preferred;
+ else if(choices.length)select.value=choices[0].id;
+ if(select.value)materialRecipeChoices[id]=select.value;
+ updateProductCard();renderRecipeCards(choices);
+}
+function renderRecipeCards(recipes){
+ const chosen=$('recipeChoice').value;
+ $('recipeCards').innerHTML=recipes.map(r=>{
+  const ins=(r.ingredients||[]).map(x=>`<span title="${safe(mat(x.materialId).name)}"><img src="${icon(x.materialId)}" onerror="this.style.display='none'"><small>×${fmt(x.amount)}</small></span>`).join('');
+  const outs=(r.products||[]).map(x=>`<span title="${safe(mat(x.materialId).name)}"><img src="${icon(x.materialId)}" onerror="this.style.display='none'"><small>×${fmt(x.amount)}</small></span>`).join('');
+  return `<button type="button" class="recipe-card ${r.id===chosen?'active':''}" data-recipe="${safe(r.id)}"><div class="recipe-card-head"><span>${safe(r.name)}</span><small>${fmt(r.energy)} s</small></div><div class="recipe-flow">${ins}<span class="arrow">➜</span>${outs}</div></button>`;
+ }).join('')||'<div class="graph-empty">Pas de recette disponible.</div>';
+}
+function updateProductCard(){
+ const id=$('product').value, m=mat(id);
+ $('productName').textContent=m.name;
+ $('productIcon').src=icon(id);
+ $('productIcon').onerror=()=>{$('productIcon').style.opacity='.18'};
+}
+function compatibleMachines(recipe){
+ return catalog.machines.filter(m=>(m.categories||[]).includes(recipe.category));
+}
+function chooseMachine(recipe){
+ const compatible=compatibleMachines(recipe);
+ if(!compatible.length)return null;
+ const chosen=recipeMachineChoices[recipe.id];
+ const exact=compatible.find(m=>m.id===chosen);
+ if(exact)return exact;
+ // Default to a conventional/basic machine, not the fastest Space Age machine.
+ const priorities=[
+  'assembling-machine-1','stone-furnace','steel-furnace','electric-furnace',
+  'cryogenic-plant','chemical-plant','oil-refinery','centrifuge','rocket-silo',
+  'assembling-machine-2','assembling-machine-3'
+ ];
+ for(const id of priorities){const found=compatible.find(m=>m.id===id);if(found)return found;}
+ return compatible.slice().sort((a,b)=>(a.craftingSpeed||1)-(b.craftingSpeed||1))[0];
+}
+function populateMachines(){
+ const sel=$('machine');
+ if(sel){
+  const list=catalog.machines.slice().sort((a,b)=>a.name.localeCompare(b.name));
+  sel.innerHTML=list.map(m=>`<option value="${safe(m.id)}">${safe(m.name)} · vitesse ${fmt(m.craftingSpeed)}</option>`).join('');
+ }
+}
+function renderMachinePicker(){
+ const selected=$('machine').value;
+ $('machinePicker').innerHTML=catalog.machines.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(m=>`<button class="machine-option ${m.id===selected?'active':''}" data-machine="${safe(m.id)}"><img src="${machineIcon(m)}" onerror="this.style.opacity='.12'"><span>${safe(m.name)}</span><small>×${fmt(m.craftingSpeed)}</small></button>`).join('');
+ $('machinePicker').querySelectorAll('[data-machine]').forEach(b=>b.addEventListener('click',()=>{$('machine').value=b.dataset.machine;renderMachinePicker();calculate();}));
+}
+function isRecyclingRecipe(recipe){
+ const id=String(recipe?.id||'').toLowerCase();
+ const name=String(recipe?.name||'').toLowerCase();
+ return id.includes('recycling') || name.includes('recycling') || name.includes('recyclage');
+}
+function producerFor(id, preferredRecipeId=null){
+ const list=(recipesByProduct.get(id)||[]).filter(r=>!r.hidden);
+ if(preferredRecipeId){const exact=list.find(r=>r.id===preferredRecipeId);if(exact)return exact;}
+ if(!list.length)return null;
+ // Sur Vulcanus, le pétrole lourd est fabriqué par liquéfaction simple du charbon.
+ // La recette standard de liquéfaction consomme déjà du pétrole lourd : elle ne doit
+ // jamais être choisie comme recette source, sinon le calculateur le demande au pompage.
+ if(currentMode==='Vulcanus'&&id==='heavy-oil'){
+  const vulcanusSource=list.find(r=>r.id==='simple-coal-liquefaction');
+  if(vulcanusSource)return vulcanusSource;
+ }
+ // Fulgora : priorité générale aux matériaux récupérables par recyclage,
+ // en partant du scrap puis en suivant les objets eux-mêmes recyclables.
+ // Une recette explicitement choisie par l'utilisateur reste prioritaire.
+ if(currentMode==='Fulgora'){
+  // Priorité eau : sur Fulgora, produire l'eau en faisant fondre la glace
+  // récupérée du scrap. Le choix manuel reste prioritaire au-dessus.
+  if(id==='water'){
+   const iceToWater=list.find(r=>
+    (r.ingredients||[]).some(i=>i.materialId==='ice') &&
+    (r.products||[]).some(p=>p.materialId==='water'));
+   if(iceToWater)return iceToWater;
+  }
+  // Priorité circuits : les circuits électroniques viennent du recyclage
+  // des circuits avancés, eux-mêmes récupérés directement dans le scrap.
+  // Une recette choisie manuellement reste prioritaire grâce au test précédent.
+  if(id==='electronic-circuit'){
+   const advancedCircuitRecovery=list.find(r=>isRecyclingRecipe(r) &&
+    (r.ingredients||[]).some(i=>i.materialId==='advanced-circuit') &&
+    (r.products||[]).some(p=>p.materialId==='electronic-circuit'));
+   if(advancedCircuitRecovery)return advancedCircuitRecovery;
+  }
+  if(id==='advanced-circuit'){
+   const scrapRecovery=list.find(r=>isRecyclingRecipe(r) &&
+    (r.ingredients||[]).some(i=>i.materialId==='scrap') &&
+    (r.products||[]).some(p=>p.materialId==='advanced-circuit'));
+   if(scrapRecovery)return scrapRecovery;
+  }
+  // Priorité dédiée : pour les plaques de fer, récupérer les plaques en
+  // recyclant les engrenages en fer issus du scrap, plutôt que de fondre du fer.
+  // Le choix manuel (preferredRecipeId) reste prioritaire au-dessus.
+  if(id==='iron-plate'){
+   const gearRecovery=list.find(r=>isRecyclingRecipe(r) &&
+    (r.ingredients||[]).some(i=>i.materialId==='iron-gear-wheel') &&
+    (r.products||[]).some(p=>p.materialId==='iron-plate'));
+   if(gearRecovery)return gearRecovery;
+  }
+  const fromRecovery=list.find(r=>isRecyclingRecipe(r) &&
+   (r.ingredients||[]).length>0 &&
+   r.ingredients.every(i=>fulgoraScrapRecoveryMaterials.has(i.materialId)) &&
+   (r.products||[]).some(p=>p.materialId===id));
+  if(fromRecovery)return fromRecovery;
+ }
+ // Sinon, privilégier la fabrication normale. Le recyclage reste sélectionnable
+ // explicitement pour les objets qui ne sortent pas directement de la ferraille.
+ const normal=list.find(r=>r.enabled&&!isRecyclingRecipe(r))
+  ||list.find(r=>!isRecyclingRecipe(r));
+ if(normal)return normal;
+ // Certains objets ne sont disponibles que par recyclage : garder cette option.
+ return list.find(r=>r.enabled)||list[0];
+}
+const MACHINE_POWER_KW={
+ 'assembling-machine-1':75,'assembling-machine-2':150,'assembling-machine-3':375,
+ 'electric-furnace':180,'chemical-plant':210,'oil-refinery':420,'centrifuge':350,
+ 'rocket-silo':250,'foundry':2500,'electromagnetic-plant':2000,'cryogenic-plant':1500,
+ 'recycler':180,'crusher':540,'lab':60,'biolab':300,'agricultural-tower':100,
+ 'pumpjack':90,'electric-mining-drill':90,'big-mining-drill':300
+};
+const MINER_CONFIG={
+ 'electric-mining-drill':{name:'Foreuse électrique',speed:.5,powerKW:90,productivity:0},
+ 'big-mining-drill':{name:'Grande foreuse minière',speed:2,powerKW:300,productivity:.50}
+};
+const RESOURCE_MINING_TIME={
+ 'iron-ore':1,'copper-ore':1,'uranium-ore':2,
+ 'coal':.5,'stone':.5,'calcite':1,'tungsten-ore':1,
+ 'scrap':1,'lithium-brine':1,'fluorine':1
+};
+function miningTimeFor(id){
+ const material=mat(id);
+ const raw=material.miningTime??material.mining_time??material.resourceMiningTime;
+ if(typeof raw==='number'&&raw>0)return raw;
+ return RESOURCE_MINING_TIME[id]??1;
+}
+const FUEL_MACHINE_IDS=new Set(['stone-furnace','steel-furnace','biochamber','heating-tower','burner-mining-drill']);
+function machinePowerKW(machine){
+ if(!machine)return null;
+ const fields=['energyUsage','energy_usage','powerConsumption','power_consumption','energy'];
+ for(const key of fields){
+  const value=machine[key];
+  if(typeof value==='number'&&value>0)return value>1000?value/1000:value;
+  if(typeof value==='string'){
+   const m=value.match(/([\\d.]+)\\s*(kW|MW|W)/i);
+   if(m){const n=Number(m[1]);return /mw/i.test(m[2])?n*1000:/w$/i.test(m[2])&&!/kw/i.test(m[2])?n/1000:n;}
+  }
+ }
+ return MACHINE_POWER_KW[machine.id]??null;
+}
+let lastTotalPowerKW=0;
+function renderPowerMethod(totalKW){
+ // Le calculateur mesure la consommation uniquement ; la production électrique est laissée au joueur.
+ lastTotalPowerKW=Math.max(0,Number(totalKW)||0);
+}
+function calculate(){
+ if(!catalog)return;
+ const target=$('product').value, isFluidTarget=(mat(target).type==='fluid'||/crude-oil|water|steam|brine|lava|fluorine/i.test(target));
+ const enteredRate=Math.max(.001,Number($('rate').value)||60), rate=isFluidTarget?enteredRate*60:enteredRate;
+ $('rateUnit').textContent=isFluidTarget?'unités/s':'objets/min';
+ $('rateLabel').textContent=isFluidTarget?'Débit souhaité':'Objectif de production';
+ $('rateHint').textContent=isFluidTarget?'Indique le débit de fluide souhaité par seconde. Les calculs internes et les besoins restent affichés par minute.':'Pour les objets, indique une quantité par minute.';
+ $('belt').closest('.field').style.display=isFluidTarget?'none':'';
+ $('belts').closest('.kpi').style.display=isFluidTarget?'none':'';
+ const root=producerFor(target,$('recipeChoice').value);
+ const rawFluidTarget=catalog.rawMaterialIds.includes(target)&&mat(target).type==='fluid';
+ if(!root&&!rawFluidTarget){$('summary').textContent='Aucune recette visible ne produit cet objet.';return;}
+ const raw={}, machineTotals={}, itemTotals={}, outputs={}, graphWarnings=[];
+ function expand(materialId,needed,depth=0,path=[],forcedRecipe=null){
+  itemTotals[materialId]=(itemTotals[materialId]||0)+needed;
+  if(depth>18){if(currentMode!=='Fulgora')raw[materialId]=(raw[materialId]||0)+needed;graphWarnings.push('Profondeur maximale atteinte');return currentMode==='Fulgora'?{cycle:true,materialId,needed,reason:'Limite de profondeur'}:null;}
+  const asteroidRecipe = asteroidExtractionChoices[materialId] ? asteroidRecipeFor(materialId) : null;
+  // Aquilo : l’Ice est obtenue par la recette de séparation ammoniacale,
+  // jamais par une foreuse classique, même si le catalogue la marque brute.
+  const aquiloIceRecipe=(currentMode==='Aquilo' && materialId==='ice')?producerFor(materialId,materialRecipeChoices[materialId]||null):null;
+  if(catalog.rawMaterialIds.includes(materialId) && !asteroidRecipe && !aquiloIceRecipe){raw[materialId]=(raw[materialId]||0)+needed;return null;}
+  const recipe=forcedRecipe||asteroidRecipe||producerFor(materialId,materialRecipeChoices[materialId]||null);
+  if(!recipe){
+   if(currentMode==='Fulgora')graphWarnings.push('Aucune recette ni source de recyclage trouvée pour : '+mat(materialId).name);
+   else raw[materialId]=(raw[materialId]||0)+needed;
+   return null;
+  }
+  if(path.includes(recipe.id)){if(currentMode!=='Fulgora')raw[materialId]=(raw[materialId]||0)+needed;graphWarnings.push('Cycle détecté : '+recipe.name);return currentMode==='Fulgora'?{cycle:true,materialId,needed,reason:'Boucle de recettes'}:null;}
+  const primary=recipe.primaryProductId||recipe.products[0]?.materialId;
+  // Une recette de recyclage peut produire plusieurs matériaux. Pour le calcul,
+  // on divise par le rendement de l'objet demandé, pas par le premier produit listé.
+  const requestedOutput=recipe.products.find(x=>x.materialId===materialId);
+  const primaryOutput=requestedOutput?.amount||(recipe.products.find(x=>x.materialId===primary)?.amount||1);
+  const catalystInput=(recipe.ingredients||[]).filter(x=>x.materialId===materialId).reduce((sum,x)=>sum+x.amount,0);
+  const netOutput=primaryOutput-catalystInput;
+  if(!(netOutput>0)){graphWarnings.push('Rendement net nul ou négatif : '+recipe.name);return {cycle:true,materialId,needed,reason:'Rendement net nul ou négatif'};}
+  const usesProductivity=recipe.allowProductivity!==false;
+  const machine=chooseMachine(recipe);
+  const mods=moduleEffects(recipe,machine);
+  const fullOutputProductivity=['copper-bacteria-cultivation','iron-bacteria-cultivation'].includes(recipe.id);
+  const effectiveYield=fullOutputProductivity
+   ?primaryOutput*(usesProductivity?(1+mods.productivity):1)-catalystInput
+   :netOutput*(usesProductivity?(1+mods.productivity):1);
+  const crafts=needed/effectiveYield;
+  const machineSpeed=(machine?.craftingSpeed||1)*Math.max(.2,1+mods.speed);
+  const machineCount=recipe.spoilageSource?0:recipe.energy*crafts/(60*machineSpeed);
+  const key=machine?.id||('manual:'+recipe.category);
+  const basePower=machinePowerKW(machine);
+  const energyMultiplier=Math.max(.2,1+mods.energy);
+  const powerPerMachine=(basePower===null||FUEL_MACHINE_IDS.has(machine?.id))?null:basePower*energyMultiplier;
+  if(!recipe.spoilageSource){
+   if(!machineTotals[key])machineTotals[key]={machine,category:recipe.category,count:0,recipes:{},powerKW:0,powerKnown:powerPerMachine!==null,fuel:FUEL_MACHINE_IDS.has(machine?.id)};
+   machineTotals[key].count+=machineCount;
+   if(powerPerMachine!==null){machineTotals[key].powerKW+=machineCount*powerPerMachine;machineTotals[key].powerKnown=true;}
+   machineTotals[key].recipes[recipe.name]=(machineTotals[key].recipes[recipe.name]||0)+machineCount;
+  }
+  recipe.products.forEach(p=>{outputs[p.materialId]=(outputs[p.materialId]||0)+p.amount*crafts;});
+  const children=[];
+  for(const ing of recipe.ingredients){
+    // Un catalyseur restitué est déjà compté dans le rendement net : ne pas le refabriquer.
+    if(ing.materialId===materialId)continue;
+    const amount=ing.amount*crafts;
+    // Fulgora : une recette de recyclage consomme un objet déjà disponible.
+    // On le considère comme l'objet apporté au recycleur : surtout ne pas
+    // développer sa propre fabrication, ce qui créait des boucles artificielles.
+    if(currentMode==='Fulgora' && isRecyclingRecipe(recipe) && !fulgoraScrapRecoveryMaterials.has(ing.materialId)){
+      // Si l'objet à recycler ne provient pas du scrap, le joueur est réputé le posséder.
+      // S'il fait partie des récupérations du scrap, on développe sa vraie source depuis le scrap.
+      children.push({materialId:ing.materialId,amount,child:{provided:true,materialId:ing.materialId,needed:amount}});
+      continue;
+    }
+    const child=expand(ing.materialId,amount,depth+1,[...path,recipe.id]);
+    children.push({materialId:ing.materialId,amount,child});
+  }
+  return {recipe,materialId,needed,crafts,machine,machineCount,children,products:recipe.products};
+ }
+ const rootNode=rawFluidTarget?{raw:true,materialId:target,needed:rate}:expand(target,rate,0,[],root);
+ if(rawFluidTarget){raw[target]=rate;itemTotals[target]=rate;}
+ currentPlan={rootNode,raw,machineTotals,itemTotals,outputs,rate,target,graphWarnings};
+ renderRecipeMachineSettings(rootNode);
+ renderQualityTab(rootNode);
+ $('machines').textContent=fmt(rootNode?.machineCount||0);
+ $('actual').textContent=fmt(isFluidTarget?enteredRate:rate)+(isFluidTarget?' /s':' /min');
+ const belt=Number($('belt').value)||15;
+ $('belts').textContent=fmt(rate/belt*100)+'%';
+ $('productName').textContent=mat(target).name;
+ $('productIcon').src=icon(target);
+ const entries=Object.entries(itemTotals);
+ const isRaw=id=>catalog.rawMaterialIds.includes(id);
+ const isPlate=id=>/plate|brick|ingot|steel|copper|iron|iron-stick|plastic-bar|sulfur|stone-brick/i.test(id) && !isRaw(id);
+ const isComponent=id=>/wire|gear|circuit|battery|pipe|engine|motor|cable|low-density|rocket-control|processing-unit|electronic-circuit|advanced-circuit|flying-robot|module|explosives/i.test(id);
+ const rows=(list,empty)=>list.sort((a,b)=>mat(a[0]).name.localeCompare(mat(b[0]).name,'fr')).map(([id,q])=>{const imported=currentMode==='Aquilo'&&(catalog.importedMaterialIds||[]).includes(id);return `<tr><td><div class="item"><img src="${icon(id)}" onerror="this.style.visibility='hidden'">${safe(mat(id).name)}${imported?'<small> · À importer</small>':''}</div></td><td class="num">${fmt(q)}</td></tr>`}).join('')||`<tr><td colspan="2">${empty}</td></tr>`;
+ $('rawRows').innerHTML=rows(entries.filter(([id])=>isRaw(id)),'Aucune ressource brute');
+ $('plateRows').innerHTML=rows(entries.filter(([id])=>id!==target&&!isRaw(id)&&isPlate(id)),'Aucune plaque ou matériau de base');
+ $('componentRows').innerHTML=rows(entries.filter(([id])=>id!==target&&!isRaw(id)&&!isPlate(id)&&isComponent(id)),'Aucun composant');
+ $('itemRows').innerHTML=rows(entries.filter(([id])=>id!==target&&!isRaw(id)&&!isPlate(id)&&!isComponent(id)),'Aucun item intermédiaire');
+ $('finalRows').innerHTML=rows([[target,rate]],'Aucun produit final');
+ const glebaCropIds=currentMode==='Gleba'?new Set(['yumako','jellynut']):new Set();
+ const importedMaterialSet=new Set(catalog.importedMaterialIds||[]);
+ const solidRawEntries=Object.entries(raw).filter(([id,q])=>q>0&&!importedMaterialSet.has(id)&&!glebaCropIds.has(id)&&!(currentMode==='Aquilo'&&id==='ice')&&mat(id).type!=='fluid'&&!/crude-oil|water|steam|brine/i.test(id)&&!isAsteroidChunk(id)&&!asteroidExtractionChoices[id]);
+ const agricultureRows=[...glebaCropIds].filter(id=>(raw[id]||0)>0).map(id=>{
+  const ratePerPlant=50*60/300,plantsRequired=raw[id]/ratePerPlant,towersRequired=Math.ceil(plantsRequired/47);
+  return {id,needed:raw[id],plantsRequired,towersRequired,powerKW:towersRequired*100};
+ });
+ renderMiningSettings(raw);
+ const asteroidChunkEntries=Object.entries(raw).filter(([id,q])=>q>0&&isAsteroidChunk(id));
+ currentAsteroidRequirements=asteroidChunkEntries.map(([id,q])=>({id,needed:q,rate:asteroidCollectorRateChoices[id]||30,count:q/(asteroidCollectorRateChoices[id]||30),powerKW:q/(asteroidCollectorRateChoices[id]||30)*72}));
+ const asteroidCollectorCount=currentAsteroidRequirements.reduce((s,v)=>s+v.count,0);
+ const minerRows=solidRawEntries.map(([id,q])=>{
+  const minerId=miningMachineChoices[id]||'electric-mining-drill';
+  const miner=MINER_CONFIG[minerId]||MINER_CONFIG['electric-mining-drill'];
+  const time=miningTimeFor(id);
+  const outputPerMinute=miner.speed*60/time*(1+miner.productivity);
+  const count=q/outputPerMinute;
+  const row={id,minerId,minerName:miner.name,needed:q,outputPerMinute,count,powerKW:count*miner.powerKW};
+  currentMinerRequirements.set(id,row);
+  return row;
+ });
+ currentMinerRequirements=new Map(minerRows.map(v=>[v.id,v]));
+ const fluidRawEntries=Object.entries(raw).filter(([id,q])=>{
+  if(q<=0||importedMaterialSet.has(id))return false;
+  // Sur Aquilo, seules les matières déclarées comme ressources locales
+  // peuvent être pompées. Un fluide fabriqué (ex. Fluoroketone Cold)
+  // ne doit jamais être traité comme une ressource à extraire.
+  if(currentMode==='Aquilo')return (catalog.rawMaterialIds||[]).includes(id)&&mat(id).type==='fluid';
+  return mat(id).type==='fluid'||/crude-oil|water|steam|brine|lava|fluorine/i.test(id);
+ });
+ renderFluidSettings(raw);
+ const fluidRows=fluidRawEntries.map(([id,q])=>{
+  const allowed=allowedFluidExtractors(id);
+  const machineId=allowed.includes(fluidMachineChoices[id])?fluidMachineChoices[id]:defaultFluidExtractor(id);
+  const machine=FLUID_EXTRACTORS[machineId];
+  const count=q/machine.rate;
+  return {id,machineId,machineName:machine.name,rate:machine.rate,count,powerKW:count*machine.powerKW};
+ });
+ currentFluidRequirements=new Map(fluidRows.map(v=>[v.id,v]));
+ $('fluidPumpRows').innerHTML=fluidRows.map(v=>`<tr><td><div class="item"><img src="${icon(v.id)}" onerror="this.style.visibility='hidden'">${safe(mat(v.id).name)}<small> · ${safe(v.machineName)}</small></div></td><td class="num">${fmt(v.rate)}</td><td class="num">${fmt(v.count)} <small>(${Math.ceil(v.count-1e-9)} à construire)</small></td></tr>`).join('')||'<tr><td colspan="3">Aucun fluide brut à pomper</td></tr>';
+ $('minerRows').innerHTML=minerRows.map(v=>`<tr><td><div class="item"><img src="${icon(v.id)}" onerror="this.style.visibility='hidden'">${safe(mat(v.id).name)}<small> · ${safe(v.minerName)}</small></div></td><td class="num">${fmt(v.outputPerMinute)}</td><td class="num">${fmt(v.count)} <small>(${Math.ceil(v.count-1e-9)} à construire)</small></td></tr>`).join('')||'<tr><td colspan="3">Aucun mineur requis</td></tr>';
+
+ const combinedMachineTotals=Object.values(machineTotals).map(v=>({...v}));
+ const minerGrouped=new Map();
+ minerRows.forEach(v=>{
+  if(!minerGrouped.has(v.minerId))minerGrouped.set(v.minerId,{machine:{id:v.minerId,name:v.minerName},category:'mining',count:0,recipes:{},powerKW:0,powerKnown:true,fuel:false});
+  const g=minerGrouped.get(v.minerId);g.count+=v.count;g.powerKW+=v.powerKW;
+ });
+ combinedMachineTotals.push(...minerGrouped.values());
+ if(agricultureRows.length){
+  combinedMachineTotals.push({machine:{id:'agricultural-tower',name:'Tour agricole'},category:'agriculture',count:agricultureRows.reduce((sum,v)=>sum+v.towersRequired,0),recipes:{},powerKW:agricultureRows.reduce((sum,v)=>sum+v.powerKW,0),powerKnown:true,fuel:false});
+ }
+ if(asteroidCollectorCount>0)combinedMachineTotals.push({machine:{id:'asteroid-collector',name:'Collecteur d’astéroïdes'},category:'asteroid-collection',count:asteroidCollectorCount,recipes:{},powerKW:asteroidCollectorCount*72,powerKnown:true,fuel:false});
+ const fluidGrouped=new Map();
+ fluidRows.forEach(v=>{
+  const m=FLUID_EXTRACTORS[v.machineId];
+  if(!fluidGrouped.has(v.machineId))fluidGrouped.set(v.machineId,{machine:{id:m.icon,name:m.name},category:'fluid-extraction',count:0,recipes:{},powerKW:0,powerKnown:true,fuel:false});
+  const g=fluidGrouped.get(v.machineId);g.count+=v.count;g.powerKW+=v.powerKW;
+ });
+ combinedMachineTotals.push(...fluidGrouped.values());
+ $('needsMachineRows').innerHTML=combinedMachineTotals.sort((a,b)=>(a.machine?.name||a.category).localeCompare(b.machine?.name||b.category,'fr')).map(v=>`<tr><td><div class="item">${v.machine?`<img src="${machineIcon(v.machine)}" onerror="this.style.visibility='hidden'">`:''}${safe(v.machine?.name||('Catégorie '+v.category))}</div></td><td class="num">${fmt(v.count)}</td><td class="num">${Math.ceil(v.count-1e-9)}</td></tr>`).join('')||'<tr><td colspan="3">Aucune machine calculée</td></tr>';
+ const minerPowerKW=minerRows.reduce((sum,v)=>sum+v.powerKW,0);
+ const powerEntries=Object.values(machineTotals);
+ const electricEntries=powerEntries.filter(v=>v.powerKnown);
+ const fluidPowerKW=fluidRows.reduce((sum,v)=>sum+v.powerKW,0);
+ const asteroidPowerKW=currentAsteroidRequirements.reduce((sum,v)=>sum+v.powerKW,0);
+ const agriculturePowerKW=agricultureRows.reduce((sum,v)=>sum+v.powerKW,0);
+ const totalPowerKW=electricEntries.reduce((sum,v)=>sum+v.powerKW,0)+minerPowerKW+fluidPowerKW+asteroidPowerKW+agriculturePowerKW;
+ const electricCount=electricEntries.reduce((sum,v)=>sum+v.count,0);
+ const fuelCount=powerEntries.filter(v=>v.fuel).reduce((sum,v)=>sum+v.count,0);
+ $('powerTotal').textContent=totalPowerKW>=1000?fmt(totalPowerKW/1000)+' MW':fmt(totalPowerKW)+' kW';
+ $('powerMachines').textContent=fmt(electricCount+minerRows.reduce((s,v)=>s+v.count,0)+fluidRows.filter(v=>FLUID_EXTRACTORS[v.machineId].powerKW>0).reduce((s,v)=>s+v.count,0)+agricultureRows.reduce((s,v)=>s+v.towersRequired,0));
+ $('fuelMachines').textContent=fmt(fuelCount);
+ $('powerRows').innerHTML=[...new Set(minerRows.map(v=>v.minerId))].map(id=>{const m=MINER_CONFIG[id],total=minerRows.filter(v=>v.minerId===id).reduce((s,v)=>s+v.powerKW,0),count=minerRows.filter(v=>v.minerId===id).reduce((s,v)=>s+v.count,0);return `<tr><td><div class="item"><img src="${icon(id)}" onerror="this.style.visibility='hidden'">${safe(m.name)} · extraction</div></td><td class="num">${fmt(m.powerKW)} kW</td><td class="num">${total>=1000?fmt(total/1000)+' MW':fmt(total)+' kW'}</td></tr>`}).join('')+[...new Set(fluidRows.map(v=>v.machineId))].map(id=>{const m=FLUID_EXTRACTORS[id],total=fluidRows.filter(v=>v.machineId===id).reduce((s,v)=>s+v.powerKW,0);return `<tr><td><div class="item"><img src="${icon(m.icon)}" onerror="this.style.visibility='hidden'">${safe(m.name)} · fluides</div></td><td class="num">${fmt(m.powerKW)} kW</td><td class="num">${total>=1000?fmt(total/1000)+' MW':fmt(total)+' kW'}</td></tr>`}).join('')+electricEntries.sort((a,b)=>(a.machine?.name||'').localeCompare(b.machine?.name||'','fr')).map(v=>`<tr><td><div class="item"><img src="${machineIcon(v.machine)}" onerror="this.style.visibility='hidden'">${safe(v.machine?.name||'Machine')}</div></td><td class="num">${fmt(v.powerKW/Math.max(v.count,.000001))} kW</td><td class="num">${v.powerKW>=1000?fmt(v.powerKW/1000)+' MW':fmt(v.powerKW)+' kW'}</td></tr>`).join('')||'<tr><td colspan="3">Aucune consommation électrique calculée</td></tr>';
+ if(agricultureRows.length)$('powerRows').insertAdjacentHTML('beforeend',`<tr><td><div class="item"><img src="${icon('agricultural-tower')}" onerror="this.style.visibility='hidden'">Tour agricole · récolte Gleba</div></td><td class="num">100 kW</td><td class="num">${agriculturePowerKW>=1000?fmt(agriculturePowerKW/1000)+' MW':fmt(agriculturePowerKW)+' kW'}</td></tr>`);
+ renderPowerMethod(totalPowerKW);
+ $('machineRows').innerHTML=combinedMachineTotals.sort((a,b)=>(a.machine?.name||a.category).localeCompare(b.machine?.name||b.category,'fr')).map(v=>`<tr><td><div class="item">${v.machine?`<img src="${machineIcon(v.machine)}" onerror="this.style.visibility='hidden'">`:''}${safe(v.machine?.name||('Catégorie '+v.category))}</div></td><td class="num">${fmt(v.count)}</td><td class="num">${fmt(v.count/Math.max(1,Math.ceil(v.count))*100)}%</td></tr>`).join('');
+ $('graphCanvas').innerHTML=renderGraph(rootNode,true);
+ document.querySelectorAll('#graphCanvas details.graph-expand').forEach(d=>d.open=false);
+ $('summary').textContent=`${catalog.recipes.length} recettes chargées · ${catalog.materials.length} matériaux · ${Object.keys(raw).length} ressources brutes pour ${fmt(isFluidTarget?enteredRate:rate)} ${mat(target).name}/${isFluidTarget?'s':'min'}.`+(graphWarnings.length?' Attention : '+[...new Set(graphWarnings)].join(' ; '):'');
+}
+function renderGraph(node,isRoot=false){
+ if(!node)return '<div class="graph-empty">Ressource brute ou recette indisponible</div>';
+ if(node.raw){
+  const id=node.materialId, exId=fluidMachineChoices[id]||defaultFluidExtractor(id), ex=FLUID_EXTRACTORS[exId], count=node.needed/ex.rate;
+  return `<div class="graph-root"><div class="graph-node graph-leaf final"><div class="graph-node-head"><img src="${icon(id)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(id).name)}</b><small>${fmt(node.needed)} / min · ressource fluide naturelle d’Aquilo</small></div><span class="graph-node-qty">BRUT</span></div><div class="graph-leaf-tag">RESSOURCE À EXTRAIRE</div><div class="${graphMachineClass(exId)}"><img src="${icon(ex.icon)}" onerror="this.style.display='none'"><span>${safe(ex.name)}<small>${fmt(count)} machine(s) · ${Math.ceil(count-1e-9)} à construire</small></span></div></div></div>`;
+ }
+ if(node.cycle)return `<div class="graph-node graph-leaf"><div class="graph-node-head"><img src="${icon(node.materialId)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(node.materialId).name)}</b><small>${fmt(node.needed)} / min · ${safe(node.reason||'Dépendance circulaire')}</small></div><span class="graph-node-qty">CYCLE</span></div><div class="graph-leaf-tag">BOUCLE À RÉSOUDRE · PAS UNE RESSOURCE À EXTRAIRE</div></div>`;
+ const recipe=node.recipe, material=mat(node.materialId), machine=node.machine;
+ const children=(node.children||[]).map(c=>{
+  if(c.child?.provided){
+   return `<div class="graph-branch"><div class="graph-qty">Besoin : ${fmt(c.amount)} / min</div><div class="graph-node graph-leaf"><div class="graph-node-head"><img src="${icon(c.materialId)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(c.materialId).name)}</b><small>${fmt(c.amount)} / min · objet fourni au recycleur</small></div><span class="graph-node-qty">FOURNI</span></div><div class="graph-leaf-tag">OBJET À RECYCLER · FABRICATION NON CALCULÉE</div></div></div>`;
+  }
+  if(c.child){
+   return `<div class="graph-branch"><div class="graph-qty">Besoin : ${fmt(c.amount)} / min</div>${renderGraph(c.child,false)}</div>`;
+  }
+  const isImported=currentMode==='Aquilo'&&(catalog.importedMaterialIds||[]).includes(c.materialId);
+  const isExtractable=catalog.rawMaterialIds.includes(c.materialId)&&!isImported;
+  return `<div class="graph-branch"><div class="graph-qty">Besoin : ${fmt(c.amount)} / min</div>
+   <div class="graph-node graph-leaf"><div class="graph-node-head"><img src="${icon(c.materialId)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(mat(c.materialId).name)}</b><small>${fmt(c.amount)} / min · ${isImported?'importation nécessaire':(isExtractable?'matière première':'recette indisponible')}</small></div><span class="graph-node-qty">${isImported?'IMPORT':(isExtractable?'BRUT':'?')}</span></div><div class="graph-leaf-tag">${isImported?'À IMPORTER DEPUIS UNE AUTRE PLANÈTE':(isExtractable?'RESSOURCE À EXTRAIRE':'AUCUNE EXTRACTION AUTORISÉE')}</div>${isExtractable&&currentMode==='Gleba'&&['yumako','jellynut'].includes(c.materialId)?(()=>{const plants=c.amount/(50*60/300),towers=Math.ceil(plants/47);return `<div class="${graphMachineClass('agricultural-tower')}"><img src="${icon('agricultural-tower')}" onerror="this.style.display='none'"><span>Tour agricole<small>Plantation et récolte · ${fmt(plants)} plantes actives · ${fmt(towers)} tour(s) à construire</small></span></div>`})():''}${isExtractable&&currentMinerRequirements.has(c.materialId)?`<div class="${graphMachineClass(currentMinerRequirements.get(c.materialId).minerId)}"><img src="${icon(currentMinerRequirements.get(c.materialId).minerId)}" onerror="this.style.display='none'"><span>${safe(currentMinerRequirements.get(c.materialId).minerName)}<small>${fmt(currentMinerRequirements.get(c.materialId).count)} foreuse(s) · ${Math.ceil(currentMinerRequirements.get(c.materialId).count-1e-9)} à construire</small></span></div>`:''}${isExtractable&&(mat(c.materialId).type==='fluid'||/crude-oil|water|steam|brine|lava|fluorine|sulfuric-acid/i.test(c.materialId))?(()=>{const exId=fluidMachineChoices[c.materialId]||defaultFluidExtractor(c.materialId),ex=FLUID_EXTRACTORS[exId],count=c.amount/ex.rate;return `<div class="${graphMachineClass(exId)}"><img src="${icon(ex.icon)}" onerror="this.style.display='none'"><span>${safe(ex.name)}<small>${fmt(count)} machine(s) · ${Math.ceil(count-1e-9)} à construire</small></span></div>`})():''}</div></div>`;
+ }).join('');
+ const condition=recipe.surfaceConditions?.length?' · Conditions spéciales':'';
+ const card=`<div class="graph-node ${isRoot?'final':''}">
+  <div class="graph-node-head"><img src="${icon(node.materialId)}" onerror="this.style.display='none'"><div class="graph-node-info"><b>${safe(material.name)}</b><small>${safe(recipe.name)} · ${fmt(node.needed)} / min</small></div><span class="graph-node-qty">${fmt(node.machineCount)}×</span></div>
+  <div class="${graphMachineClass(machine?.id||'')}">${machine?`<img src="${machineIcon(machine)}" onerror="this.style.display='none'">`:''}<span>${safe(machine?.name||('Catégorie '+recipe.category))}<small>${fmt(node.machineCount)} machine(s) · ${fmt(recipe.energy)} s / fabrication${condition}</small></span></div>
+ </div>`;
+ if(!children)return `<div class="graph-root">${card}</div>`;
+ return `<div class="graph-root">${isRoot?card:`<details class="graph-expand"><summary>${card}</summary><div class="graph-children">${children}</div></details>`}${isRoot?`<div class="graph-children">${children}</div>`:''}</div>`;
+}
+
+function renderFluidSettings(raw){
+ const host=$('fluidSettings'); if(!host)return;
+ const ids=Object.keys(raw).filter(id=>raw[id]>0&&(mat(id).type==='fluid'||/crude-oil|water|steam|brine|lava|fluorine/i.test(id))).sort((a,b)=>mat(a).name.localeCompare(mat(b).name,'fr'));
+ host.innerHTML=ids.map(id=>{
+  const allowed=allowedFluidExtractors(id);
+  const selected=allowed.includes(fluidMachineChoices[id])?fluidMachineChoices[id]:defaultFluidExtractor(id);
+  const options=allowed.map(key=>[key,FLUID_EXTRACTORS[key]]).filter(([,v])=>v).map(([key,v])=>`<option value="${key}" ${selected===key?'selected':''}>${v.name}</option>`).join('');
+  return `<div class="fluid-setting"><img src="${icon(id)}" onerror="this.style.opacity='.15'"><div class="fluid-label"><b>${safe(mat(id).name)}</b><small>${fmt(raw[id])} / min à pomper</small></div><select data-fluid-resource="${safe(id)}">${options}</select></div>`;
+ }).join('')||'<div class="graph-empty">Aucun fluide brut à pomper dans cette chaîne.</div>';
+ host.querySelectorAll('[data-fluid-resource]').forEach(sel=>sel.addEventListener('change',()=>{
+  fluidMachineChoices[sel.dataset.fluidResource]=sel.value;
+  calculate();
+ }));
+}
+function isAsteroidChunk(id){
+ return /(?:metallic|carbonic|oxide|promethium)-asteroid-chunk/.test(id);
+}
+function asteroidRecipeFor(resourceId){
+ const candidates=(recipesByProduct.get(resourceId)||[]).filter(r=>
+  !r.hidden && r.ingredients?.some(ing=>isAsteroidChunk(ing.materialId))
+ );
+ return candidates.find(r=>r.enabled) || candidates[0] || null;
+}
+function asteroidResourceIds(){
+ return catalog.rawMaterialIds.filter(id=>asteroidRecipeFor(id));
+}
+function resetRecipeConfiguration(){
+ for(const choices of [recipeMachineChoices,materialRecipeChoices,recipeModuleChoices,miningMachineChoices,asteroidExtractionChoices,asteroidCollectorRateChoices,fluidMachineChoices]){
+  Object.keys(choices).forEach(key=>delete choices[key]);
+ }
+ updateRecipeOptions();
+ calculate();
+}
+function renderMiningSettings(raw){
+ const host=$('miningSettings'); if(!host)return;
+ const cropIds=currentMode==='Gleba'?new Set(['yumako','jellynut']):new Set();
+ const importedIds=new Set(catalog.importedMaterialIds||[]);
+ const limitedAquiloIds=new Set(currentMode==='Aquilo'?['lithium','ice']:[]);
+ const ids=[...new Set([...Object.keys(raw),...Object.keys(asteroidExtractionChoices).filter(id=>asteroidExtractionChoices[id])])].filter(id=>!importedIds.has(id)&&!limitedAquiloIds.has(id)&&!cropIds.has(id)&&mat(id).type!=='fluid'&&!isAsteroidChunk(id)&&!/crude-oil|water|steam|brine/i.test(id)).sort((a,b)=>mat(a).name.localeCompare(mat(b).name,'fr'));
+ host.innerHTML=ids.map(id=>{
+  const asteroidAvailable=!!asteroidRecipeFor(id);
+  const selected=asteroidExtractionChoices[id]?'asteroid':(miningMachineChoices[id]||'electric-mining-drill');
+  const required=raw[id]??currentPlan?.itemTotals?.[id]??0;
+  return `<div class="mining-setting"><img src="${icon(id)}" onerror="this.style.opacity='.15'"><div class="mining-label"><b>${safe(mat(id).name)}</b><small>${fmt(required)} / min à obtenir</small></div><select data-mining-resource="${safe(id)}"><option value="electric-mining-drill" ${selected==='electric-mining-drill'?'selected':''}>Foreuse électrique</option><option value="big-mining-drill" ${selected==='big-mining-drill'?'selected':''}>Grande foreuse minière</option>${asteroidAvailable?`<option value="asteroid" ${selected==='asteroid'?'selected':''}>Astéroïdes</option>`:''}</select></div>`;
+ }).join('')||'<div class="graph-empty">Aucune ressource solide à extraire.</div>';
+ if(currentMode==='Aquilo'){
+  const imports=Object.keys(raw).filter(id=>importedIds.has(id)&&raw[id]>0).sort((a,b)=>mat(a).name.localeCompare(mat(b).name,'fr'));
+  if(imports.length)host.insertAdjacentHTML('beforeend',`<div class="graph-empty">À importer : ${imports.map(id=>safe(mat(id).name)+' ('+fmt(raw[id])+'/min)').join(' · ')}</div>`);
+  if(['lithium','ice'].some(id=>(raw[id]||0)>0))host.insertAdjacentHTML('beforeend','<div class="graph-empty">Lithium et glace : récupération limitée sur les formations de glace au lithium, pas par foreuse classique.</div>');
+ }
+ if(currentMode==='Gleba'){
+  const cropRows=['yumako','jellynut'].filter(id=>(raw[id]||0)>0).map(id=>{
+   const ratePerPlant=50*60/300,plants=(raw[id]||0)/ratePerPlant,towers=Math.ceil(plants/47);
+   return `<div class="mining-setting"><img src="${icon(id)}" onerror="this.style.opacity='.15'"><div class="mining-label"><b>${safe(mat(id).name)}</b><small>${fmt(raw[id])} / min · récolte agricole : ${fmt(plants)} plantes actives · ${towers} tour(s) agricole(s)</small></div><span class="status">Récolte</span></div>`;
+  }).join('');
+  if(cropRows)host.insertAdjacentHTML('beforeend',cropRows);
+ }
+ const chunkRows=Object.keys(raw).filter(id=>raw[id]>0&&isAsteroidChunk(id));
+ if(chunkRows.length){
+  host.insertAdjacentHTML('beforeend',chunkRows.map(id=>`<div class="mining-setting"><img src="${icon(id)}" onerror="this.style.opacity='.15'"><div class="mining-label"><b>${safe(mat(id).name)}</b><small>${fmt(raw[id])} fragments / min à collecter</small><label>Débit estimé par collecteur (fragments/min)<input type="number" min="0.1" step="1" value="${asteroidCollectorRateChoices[id]||30}" data-asteroid-rate="${safe(id)}" style="width:100%;margin-top:5px;background:#252e33;color:var(--text);border:1px solid #4b585f;border-radius:6px;padding:7px"></label></div></div>`).join(''));
+  host.querySelectorAll('[data-asteroid-rate]').forEach(input=>input.addEventListener('change',()=>{asteroidCollectorRateChoices[input.dataset.asteroidRate]=Math.max(.1,Number(input.value)||30);calculate();}));
+ }
+ host.querySelectorAll('[data-mining-resource]').forEach(sel=>sel.addEventListener('change',()=>{
+  const id=sel.dataset.miningResource;
+  if(sel.value==='asteroid'){asteroidExtractionChoices[id]=true;}
+  else {delete asteroidExtractionChoices[id];miningMachineChoices[id]=sel.value;}
+  calculate();
+ }));
+}
+
+function renderModuleConfig(recipe,machine){
+ const slots=moduleSlots(machine);
+ if(!slots)return `<div class="module-config"><div class="module-config-head"><b>Modules</b><small>Cette machine n’a pas d’emplacement</small></div></div>`;
+ const chosen=(recipeModuleChoices[recipe.id]||[]).slice(0,slots);
+ while(chosen.length<slots)chosen.push('');
+ const options=MODULES.filter(m=>recipe.allowProductivity!==false||!m.prod).map(m=>`<option value="${m.id}">${m.name}</option>`).join('');
+ const fields=chosen.map((id,i)=>`<div class="module-slot"><label>Emplacement ${i+1}</label><select data-module-slot="${safe(recipe.id)}" data-slot-index="${i}"><option value="">Vide</option>${options}</select></div>`).join('');
+ const effects=moduleEffects(recipe,machine);
+ const pct=n=>(n>=0?'+':'')+fmt(n*100)+'%';
+ return `<div class="module-config"><div class="module-config-head"><b>Modules installés</b><small>${chosen.filter(Boolean).length} / ${slots} emplacements</small></div><div class="module-slots">${fields}</div><div class="module-effects">Effets des modules : <strong>Vitesse ${pct(effects.speed)}</strong> · <strong>Productivité ${pct(effects.productivity)}</strong> · Énergie ${pct(effects.energy)} · Qualité +${pct(effects.quality)}</div></div>`;
+}
+function renderQualityTab(root){
+ const host=$('qualityResults'); if(!host)return;
+ if(!root){host.innerHTML='<div class="graph-empty">Aucune production calculée.</div>';return;}
+ const seen=new Map();
+ function walk(node){
+  if(!node||!node.recipe)return;
+  const recipe=node.recipe, machine=node.machine||chooseMachine(recipe);
+  const effects=moduleEffects(recipe,machine);
+  if(!seen.has(recipe.id))seen.set(recipe.id,{recipe,machine,materialId:node.materialId,quality:effects.quality,needed:node.needed});
+  else seen.get(recipe.id).needed+=node.needed;
+  (node.children||[]).forEach(c=>walk(c.child));
+ }
+ walk(root);
+ const rows=[...seen.values()].filter(x=>x.quality>0);
+ const maxQuality=rows.reduce((m,x)=>Math.max(m,x.quality),0);
+ $('qualityChanceTotal').textContent='+'+fmt(maxQuality*100)+' %';
+ $('qualityRecipeCount').textContent=String(rows.length);
+ if(!rows.length){
+  host.innerHTML='<div class="graph-empty">Aucun module de qualité installé. Va dans Machines et remplace un module par Qualité 1, 2 ou 3 sur une recette compatible.</div>';
+  return;
+ }
+ const tiers=[['Normal',0],['Inhabituel',1],['Rare',2],['Épique',3],['Légendaire',4]];
+ host.innerHTML=rows.map(row=>{
+  const p=Math.min(1,Math.max(0,row.quality));
+  const probs=[1-p,p*(1-p),p*p*(1-p),p*p*p*(1-p),p*p*p*p];
+  const outputs=tiers.map((t,i)=>`<div class="quality-tier"><span>${t[0]}</span><b>${fmt(probs[i]*100)} %</b><small>${fmt(row.needed*probs[i])} / min</small></div>`).join('');
+  return `<div class="machine-setting"><div class="machine-setting-title"><b>${safe(mat(row.materialId).name)}</b><small>${safe(row.recipe.name)} · ${safe(row.machine?.name||'Machine non définie')}</small></div><div class="module-effects">Bonus qualité : <strong>+${fmt(p*100)} %</strong> · Production de référence : ${fmt(row.needed)} / min</div><div class="quality-tiers">${outputs}</div></div>`;
+ }).join('');
+}
+function renderRecipeMachineSettings(root){
+ const seen=new Map();
+ function walk(node){
+  if(!node||!node.recipe)return;
+  if(!seen.has(node.materialId))seen.set(node.materialId,node);
+  (node.children||[]).forEach(c=>walk(c.child));
+ }
+ walk(root);
+ const host=$('machineSettings');
+ if(!host)return;
+ host.innerHTML=[...seen.values()].map(node=>{
+  const materialId=node.materialId, recipe=node.recipe;
+  const recipes=(recipesByProduct.get(materialId)||[]).filter(r=>!r.hidden);
+  const recipeOptions=recipes.map(r=>`<option value="${safe(r.id)}" ${r.id===recipe.id?'selected':''}>${safe(r.name)}</option>`).join('');
+  const compatible=compatibleMachines(recipe).slice().sort((a,b)=>(a.name||'').localeCompare(b.name||'','fr'));
+  const selected=chooseMachine(recipe);
+  const machineCards=compatible.map(m=>`<button type="button" class="machine-choice ${m.id===selected?.id?'selected':''}" data-machine-choice="${safe(recipe.id)}" data-machine-id="${safe(m.id)}">
+    <img src="${machineIcon(m)}" alt="" onerror="this.style.opacity='.18'">
+    <b>${safe(m.name)}</b><small>Vitesse ×${fmt(m.craftingSpeed)}</small>
+    <span class="selected-mark">${m.id===selected?.id?'✓ Sélectionnée':''}</span>
+   </button>`).join('');
+  return `<div class="machine-setting">
+   <div class="machine-setting-title"><b>${safe(mat(materialId).name)}</b><small>${safe(recipe.category||'')}</small></div>
+   <label>Recette utilisée</label>
+   <select data-material-recipe="${safe(materialId)}">${recipeOptions||`<option value="${safe(recipe.id)}">${safe(recipe.name)}</option>`}</select>
+   <label style="margin-top:9px">Choisis ta machine compatible</label>
+   <div class="machine-choice-grid">${machineCards||'<p class="note">Aucune machine compatible avec cette recette.</p>'}</div>
+   ${renderModuleConfig(recipe,selected)}
+  </div>`;
+ }).join('')||'<div class="graph-empty">Choisis un produit et lance le calcul pour configurer chaque étape.</div>';
+ host.querySelectorAll('[data-module-slot]').forEach(sel=>{
+  const list=recipeModuleChoices[sel.dataset.moduleSlot]||[];
+  sel.value=list[Number(sel.dataset.slotIndex)]||'';
+  sel.addEventListener('change',()=>{
+   const recipeId=sel.dataset.moduleSlot, index=Number(sel.dataset.slotIndex);
+   const values=(recipeModuleChoices[recipeId]||[]).slice();
+   values[index]=sel.value;
+   recipeModuleChoices[recipeId]=values;
+   calculate();
+  });
+ });
+ host.querySelectorAll('[data-material-recipe]').forEach(sel=>sel.addEventListener('change',()=>{
+  materialRecipeChoices[sel.dataset.materialRecipe]=sel.value;
+  calculate();
+ }));
+ host.querySelectorAll('[data-machine-choice]').forEach(btn=>btn.addEventListener('click',()=>{
+  recipeMachineChoices[btn.dataset.machineChoice]=btn.dataset.machineId;
+  calculate();
+ }));
+}
+
+function setTab(tab){
+ const valid=['product','machines','quality','tree','energy','resources'];
+ if(!valid.includes(tab))tab='product';
+ document.querySelectorAll('.main-tab').forEach(x=>x.classList.toggle('active',x.dataset.tab===tab));
+ $('productPanel').style.display=tab==='product'?'block':'none';
+ $('reportPanel').style.display=tab==='product'?'none':'block';
+ $('resources').style.display=tab==='resources'?'block':'none';
+ $('tree').style.display=tab==='tree'?'flex':'none';
+ $('energyTab').style.display=tab==='energy'?'block':'none';
+ $('machinesTab').style.display=tab==='machines'?'block':'none';
+ $('qualityTab').style.display=tab==='quality'?'block':'none';
+ document.querySelectorAll('.main-tab').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.tab===tab)));
+ window.currentPlannerTab=tab;
+}
+// Filtrage strict du catalogue pour une partie installée sur Nauvis.
+// Les recherches restent toutes considérées comme terminées : seules les limites de planète sont appliquées.
+function filterCatalogForNauvis(){
+ const nauvisRawIds=new Set([
+  'iron-ore','copper-ore','coal','stone','crude-oil','water','uranium-ore','wood','raw-fish'
+ ]);
+ const nauvisMachineIds=new Set([
+  'assembling-machine-1','assembling-machine-2','assembling-machine-3',
+  'stone-furnace','steel-furnace','electric-furnace',
+  'chemical-plant','oil-refinery','centrifuge','rocket-silo'
+ ]);
+ const allMachines=catalog.machines||[];
+ const allowedMachines=allMachines.filter(m=>nauvisMachineIds.has(m.id));
+ const nauvisCategories=new Set(allowedMachines.flatMap(m=>m.categories||[]));
+ const allMachineCategories=new Set(allMachines.flatMap(m=>m.categories||[]));
+ const nauvisProperties={pressure:1000,gravity:1,'magnetic-field':0};
+ const meetsNauvisConditions=recipe=>(recipe.surfaceConditions||[]).every(c=>{
+  const value=nauvisProperties[c.property];
+  if(value===undefined)return false;
+  return (c.min===undefined||value>=c.min)&&(c.max===undefined||value<=c.max);
+ });
+ const hasNauvisMachine=recipe=>{
+  const category=recipe.category;
+  // Une catégorie sans machine déclarée reste autorisée (fabrication manuelle / cas spéciaux).
+  if(!allMachineCategories.has(category))return true;
+  return nauvisCategories.has(category);
+ };
+ // Écarte d'abord les recettes impossibles selon les conditions de surface et les machines disponibles.
+ const candidates=(catalog.recipes||[]).filter(r=>meetsNauvisConditions(r)&&hasNauvisMachine(r));
+ // Puis calcule les matériaux réellement accessibles depuis les ressources naturelles de Nauvis.
+ // Cela retire aussi les chaînes dépendant indirectement du tungstène, de l'holmium, du bioflux, etc.
+ const reachable=new Set(nauvisRawIds);
+ const reachableRecipes=new Set();
+ let changed=true;
+ while(changed){
+  changed=false;
+  for(const recipe of candidates){
+   if(reachableRecipes.has(recipe.id))continue;
+   const ingredients=recipe.ingredients||[];
+   if(!ingredients.every(i=>reachable.has(i.materialId)))continue;
+   reachableRecipes.add(recipe.id);
+   for(const product of recipe.products||[]){
+    if(!reachable.has(product.materialId)){reachable.add(product.materialId);changed=true;}
+   }
+   changed=true;
+  }
+ }
+ catalog.recipes=candidates.filter(r=>reachableRecipes.has(r.id));
+ catalog.machines=allowedMachines;
+ // Seules les vraies ressources extractibles sur Nauvis restent des matières premières.
+ // Les fluides fabriqués (ex. pétrole lourd, acide sulfurique) doivent passer par leurs recettes.
+ catalog.rawMaterialIds=[...nauvisRawIds];
+ catalog.recipes.forEach(recipe=>{recipe.enabled=true;});
+ return {recipeCount:catalog.recipes.length,materialCount:reachable.size,machineCount:catalog.machines.length};
+}
+
+
+function filterCatalogForSpace(){
+ // Une plateforme spatiale n'est pas une planète : on ne garde que les machines
+ // réellement utilisables sur une plateforme, et aucune recette de fusion.
+ // En mode Espace, on part des trois matières réellement exploitées
+ // dans la chaîne autonome : minerai de fer, carbone et glace.
+ // Le cuivre, le soufre et la calcite sont des dérivés issus du concassage avancé.
+ const spaceRawIds=new Set([
+  // Sur une plateforme, les seules ressources de départ sont les fragments
+  // collectés dans l'espace. Fer, carbone et glace viennent de leur concassage.
+  'metallic-asteroid-chunk','carbonic-asteroid-chunk','oxide-asteroid-chunk'
+ ]);
+ const spaceMachineIds=new Set([
+  'assembling-machine-1','assembling-machine-2','assembling-machine-3',
+  'electric-furnace','chemical-plant','crusher'
+ ]);
+ const allMachines=catalog.machines||[];
+ const allowedMachines=allMachines.filter(m=>spaceMachineIds.has(m.id));
+ const allowedCategories=new Set(allowedMachines.flatMap(m=>m.categories||[]));
+ const allCategories=new Set(allMachines.flatMap(m=>m.categories||[]));
+ // Gravité nulle : seules les recettes dont les conditions sont compatibles
+ // avec une plateforme sont conservées.
+ const meetsSpaceConditions=recipe=>(recipe.surfaceConditions||[]).every(c=>{
+  if(c.property==='gravity')return (c.min===undefined||c.min<=0)&&(c.max===undefined||c.max>=0);
+  return false;
+ });
+ const copperIds=new Set(['copper-ore','copper-plate','copper-cable']);
+ const candidates=(catalog.recipes||[]).filter(r=>{
+  const ingredients=r.ingredients||[], products=r.products||[];
+  // En Espace, aucune recette cachée ou gratuite. Le cuivre est autorisé
+  // lorsqu'il provient du concassage avancé des astéroïdes métalliques.
+  if(r.hidden || ingredients.length===0 || products.length===0)return false;
+  if(!meetsSpaceConditions(r))return false;
+  // La recette doit correspondre à une machine autorisée sur plateforme.
+  if(!allCategories.has(r.category)||!allowedCategories.has(r.category))return false;
+  return true;
+ });
+ // Catalogue fermé : seules les trois familles de fragments sont des entrées.
+ // Les recettes avancées sont incluses ; leurs produits (cuivre, soufre, calcite)
+ // et leurs dérivés sont admis uniquement s'ils restent issus de cette chaîne.
+ const reachable=new Set(spaceRawIds), reachableRecipes=new Set();
+ let changed=true;
+ while(changed){
+  changed=false;
+  for(const recipe of candidates){
+   if(reachableRecipes.has(recipe.id))continue;
+   const ingredients=recipe.ingredients||[];
+   if(!ingredients.length || !ingredients.every(i=>reachable.has(i.materialId)))continue;
+   reachableRecipes.add(recipe.id);
+   for(const product of recipe.products||[]){
+    if(!reachable.has(product.materialId)){
+     reachable.add(product.materialId);
+     changed=true;
+    }
+   }
+  }
+ }
+ catalog.recipes=candidates.filter(r=>reachableRecipes.has(r.id));
+ catalog.machines=allowedMachines;
+ catalog.rawMaterialIds=[...spaceRawIds];
+ catalog.recipes.forEach(recipe=>{recipe.enabled=true;});
+ return {recipeCount:catalog.recipes.length,materialCount:reachable.size,machineCount:allowedMachines.length};
+}
+
+// Vulcanus : catalogue fermé aux ressources naturellement disponibles sur la planète.
+// Les minerais de fer/cuivre issus des roches volcaniques sont volontairement exclus :
+// ils ne font pas partie des matières premières retenues pour les chaînes de production.
+function filterCatalogForVulcanus(){
+ const vulcanusRawIds=new Set([
+  'coal','calcite','tungsten-ore','sulfuric-acid','lava'
+ ]);
+ const vulcanusMachineIds=new Set([
+  'assembling-machine-1','assembling-machine-2','assembling-machine-3',
+  'stone-furnace','steel-furnace','electric-furnace',
+  'chemical-plant','oil-refinery','foundry'
+ ]);
+ const allMachines=catalog.machines||[];
+ const allowedMachines=allMachines.filter(m=>vulcanusMachineIds.has(m.id));
+ const allowedCategories=new Set(allowedMachines.flatMap(m=>m.categories||[]));
+ const allCategories=new Set(allMachines.flatMap(m=>m.categories||[]));
+ const vulcanusProperties={pressure:4000,gravity:1,temperature:500,'magnetic-field':0};
+ const meetsVulcanusConditions=recipe=>(recipe.surfaceConditions||[]).every(c=>{
+  const value=vulcanusProperties[c.property];
+  if(value===undefined)return false;
+  return (c.min===undefined||value>=c.min)&&(c.max===undefined||value<=c.max);
+ });
+ const candidates=(catalog.recipes||[]).filter(r=>{
+  const ingredients=r.ingredients||[],products=r.products||[];
+  if(r.hidden||!ingredients.length||!products.length)return false;
+  if(!meetsVulcanusConditions(r))return false;
+  if(!allCategories.has(r.category)||!allowedCategories.has(r.category))return false;
+  // Pas de recettes de récupération du fer/cuivre depuis les roches volcaniques.
+  if((r.id||'').includes('volcanic-rock') || (r.id||'').includes('volcanic-rock-dissolving'))return false;
+  return true;
+ });
+ const reachable=new Set(vulcanusRawIds),reachableRecipes=new Set();
+ let changed=true;
+ while(changed){
+  changed=false;
+  for(const recipe of candidates){
+   if(reachableRecipes.has(recipe.id))continue;
+   const ingredients=recipe.ingredients||[];
+   if(!ingredients.length||!ingredients.every(i=>reachable.has(i.materialId)))continue;
+   // On interdit explicitement les minerais de fer/cuivre issus d'une extraction secondaire.
+   const products=recipe.products||[];
+   if(products.some(p=>['iron-ore','copper-ore'].includes(p.materialId)) &&
+      !['iron-ore','copper-ore'].every(id=>!products.some(p=>p.materialId===id)))continue;
+   reachableRecipes.add(recipe.id);
+   for(const product of products){
+    if(!reachable.has(product.materialId)){reachable.add(product.materialId);changed=true;}
+   }
+  }
+ }
+ catalog.recipes=candidates.filter(r=>reachableRecipes.has(r.id));
+ catalog.machines=allowedMachines;
+ catalog.rawMaterialIds=[...vulcanusRawIds];
+ catalog.recipes.forEach(recipe=>{recipe.enabled=true;});
+ return {recipeCount:catalog.recipes.length,materialCount:reachable.size,machineCount:allowedMachines.length};
+}
+
+// Fulgora : on part uniquement de la ferraille et de ses produits de recyclage.
+function filterCatalogForFulgora(){
+ const fulgoraRawIds=new Set(['scrap']);
+ const fulgoraMachineIds=new Set([
+  'assembling-machine-1','assembling-machine-2','assembling-machine-3',
+  'electric-furnace','chemical-plant','recycler','electromagnetic-plant',
+  'electric-mining-drill'
+ ]);
+ const allMachines=catalog.machines||[];
+ const allowedMachines=allMachines.filter(m=>fulgoraMachineIds.has(m.id));
+ const allowedCategories=new Set(allowedMachines.flatMap(m=>m.categories||[]));
+ const allCategories=new Set(allMachines.flatMap(m=>m.categories||[]));
+ const candidates=(catalog.recipes||[]).filter(r=>{
+  const ingredients=r.ingredients||[],products=r.products||[];
+  const isRecycling=isRecyclingRecipe(r);
+  if((r.hidden&&!isRecycling)||!ingredients.length||!products.length)return false;
+  if(!allCategories.has(r.category)||!allowedCategories.has(r.category))return false;
+  return true;
+ });
+ // Les recettes de recyclage sont visibles dans le sélecteur de recettes de Fulgora.
+ candidates.forEach(r=>{if(isRecyclingRecipe(r))r.hidden=false;});
+ const reachable=new Set(fulgoraRawIds),reachableRecipes=new Set();
+ let changed=true;
+ while(changed){
+  changed=false;
+  for(const recipe of candidates){
+   if(reachableRecipes.has(recipe.id))continue;
+   const ingredients=recipe.ingredients||[];
+   if(!ingredients.length||!ingredients.every(i=>reachable.has(i.materialId)))continue;
+   reachableRecipes.add(recipe.id);
+   for(const product of (recipe.products||[])){
+    if(!reachable.has(product.materialId)){reachable.add(product.materialId);changed=true;}
+   }
+  }
+ }
+ catalog.recipes=candidates.filter(r=>reachableRecipes.has(r.id));
+ catalog.machines=allowedMachines;
+ catalog.rawMaterialIds=[...fulgoraRawIds];
+ catalog.recipes.forEach(recipe=>{recipe.enabled=true;});
+ return {recipeCount:catalog.recipes.length,materialCount:reachable.size,machineCount:allowedMachines.length};
+}
+
+// Gleba : ressources agricoles et minérales natives, puis chaînes biologiques.
+// Les recettes conditionnées par la pression de 2 000 sont spécifiques à Gleba.
+function filterCatalogForGleba(){
+ const glebaRawIds=new Set([
+  'yumako','jellynut','stone','water','wood'
+ ]);
+ // Le premier œuf est obtenu comme butin des pentapodes : c'est un stock
+ // de départ pour lancer la multiplication, jamais une ressource à miner.
+ const glebaStartingItemIds=new Set(['pentapod-egg']);
+ const glebaMachineIds=new Set([
+  'assembling-machine-1','assembling-machine-2','assembling-machine-3',
+  'stone-furnace','steel-furnace','electric-furnace',
+  'chemical-plant','oil-refinery','biochamber','agricultural-tower',
+  'electric-mining-drill','offshore-pump','heating-tower'
+ ]);
+ const allMachines=catalog.machines||[];
+ const allowedMachines=allMachines.filter(m=>glebaMachineIds.has(m.id));
+ // Le pourrissement est une transformation passive : on l'affiche comme
+ // un procédé dédié à débit temporel, sans machine ni consommation électrique.
+ allowedMachines.push({id:'natural-spoilage',name:'Pourrissement naturel',categories:['spoilage'],craftingSpeed:1,power:0,icon:null});
+ const allowedCategories=new Set(allowedMachines.flatMap(m=>m.categories||[]));
+ const allCategories=new Set(allMachines.flatMap(m=>m.categories||[]));
+ const glebaProperties={pressure:2000,gravity:20,'magnetic-field':25};
+ const meetsGlebaConditions=recipe=>(recipe.surfaceConditions||[]).every(c=>{
+  const value=glebaProperties[c.property];
+  if(value===undefined)return false;
+  return (c.min===undefined||value>=c.min)&&(c.max===undefined||value<=c.max);
+ });
+ const candidates=(catalog.recipes||[]).filter(r=>{
+  const ingredients=r.ingredients||[],products=r.products||[];
+  if(r.hidden||!ingredients.length||!products.length)return false;
+  if(!meetsGlebaConditions(r))return false;
+  if(!allCategories.has(r.category)||!allowedCategories.has(r.category))return false;
+  return true;
+ });
+ // Le jeu transforme automatiquement les bactéries fraîches en minerai
+ // lorsqu'elles pourrissent : ce n'est pas une recette de fabrication classique.
+ const spoilTransforms=(catalog.materials||[])
+  .filter(source=>source.spoilResult&&Number(source.spoilTicks)>0&&catalog.materials.some(m=>m.id===source.spoilResult))
+  .map(source=>({
+   id:'native-spoilage-'+source.id,
+   name:'Péremption : '+source.name,
+   category:'spoilage',
+   // Factorio uses 60 ticks per second. The passive process has no machine or power draw.
+   energy:Number(source.spoilTicks)/60,
+   ingredients:[{materialId:source.id,amount:1}],
+   products:[{materialId:source.spoilResult,amount:1}],
+   enabled:true,hidden:false,allowProductivity:false,primaryProductId:source.spoilResult,
+   spoilageSource:source.id
+  }));
+ candidates.push(...spoilTransforms);
+ // Gleba — source du minerai de fer : les bactéries de fer se transforment
+ // naturellement en minerai de fer après 3 600 ticks (60 secondes).
+ // On déclare explicitement cette transformation native afin qu'elle soit
+ // toujours sélectionnable comme recette du minerai, sans foreuse ni machine.
+ const ironBacteria=catalog.materials.find(m=>m.id==='iron-bacteria');
+ const ironOre=catalog.materials.find(m=>m.id==='iron-ore');
+ if(ironBacteria&&ironOre){
+  const ironSpoilId='native-spoilage-iron-bacteria';
+  const ironSpoil={
+   id:ironSpoilId,name:'Péremption naturelle des bactéries de fer',
+   category:'spoilage',energy:Number(ironBacteria.spoilTicks||3600)/60,
+   ingredients:[{materialId:'iron-bacteria',amount:1}],
+   products:[{materialId:'iron-ore',amount:1}],
+   enabled:true,hidden:false,allowProductivity:false,
+   primaryProductId:'iron-ore',spoilageSource:'iron-bacteria'
+  };
+  const existing=spoilTransforms.findIndex(r=>r.id===ironSpoilId);
+  if(existing>=0){
+   const candidateIndex=candidates.findIndex(r=>r.id===ironSpoilId);
+   if(candidateIndex>=0)candidates[candidateIndex]=ironSpoil;
+  }else candidates.push(ironSpoil);
+ }
+ // Gleba — source du minerai de cuivre : les bactéries de cuivre se transforment
+ // naturellement en minerai de cuivre après 3 600 ticks (60 secondes).
+ // On force cette transformation native comme recette sélectionnable, comme pour le fer.
+ const copperBacteria=catalog.materials.find(m=>m.id==='copper-bacteria');
+ const copperOre=catalog.materials.find(m=>m.id==='copper-ore');
+ if(copperBacteria&&copperOre){
+  const copperSpoilId='native-spoilage-copper-bacteria';
+  const copperSpoil={
+   id:copperSpoilId,name:'Péremption naturelle des bactéries de cuivre',
+   category:'spoilage',energy:Number(copperBacteria.spoilTicks||3600)/60,
+   ingredients:[{materialId:'copper-bacteria',amount:1}],
+   products:[{materialId:'copper-ore',amount:1}],
+   enabled:true,hidden:false,allowProductivity:false,
+   primaryProductId:'copper-ore',spoilageSource:'copper-bacteria'
+  };
+  const existing=spoilTransforms.findIndex(r=>r.id===copperSpoilId);
+  if(existing>=0){
+   const candidateIndex=candidates.findIndex(r=>r.id===copperSpoilId);
+   if(candidateIndex>=0)candidates[candidateIndex]=copperSpoil;
+  }else candidates.push(copperSpoil);
+ }
+ // Fermeture du catalogue : aucun minerai/fluide importé d'une autre planète
+ // n'est admis comme matière première. Tout doit partir des ressources de Gleba.
+ const reachable=new Set([...glebaRawIds,...glebaStartingItemIds]),reachableRecipes=new Set();
+ let changed=true;
+ while(changed){
+  changed=false;
+  for(const recipe of candidates){
+   if(reachableRecipes.has(recipe.id))continue;
+   const ingredients=recipe.ingredients||[];
+   if(!ingredients.length||!ingredients.every(i=>reachable.has(i.materialId)))continue;
+   reachableRecipes.add(recipe.id);
+   for(const product of (recipe.products||[])){
+    if(!reachable.has(product.materialId)){reachable.add(product.materialId);changed=true;}
+   }
+   changed=true;
+  }
+ }
+ // Sécurité Gleba : les deux recettes de plaques restent accessibles dès que
+ // leur minerai est atteignable par la chaîne officielle des bactéries.
+ // Les recettes et leurs paramètres sont repris du catalogue GitHub, jamais recréés ici.
+ for(const plateId of ['iron-plate','copper-plate']){
+  const plateRecipe=candidates.find(r=>r.id===plateId);
+  if(!plateRecipe)continue;
+  const inputsReachable=(plateRecipe.ingredients||[]).every(i=>reachable.has(i.materialId));
+  if(inputsReachable){
+   reachableRecipes.add(plateRecipe.id);
+   for(const product of (plateRecipe.products||[]))reachable.add(product.materialId);
+  }
+ }
+ catalog.recipes=candidates.filter(r=>reachableRecipes.has(r.id));
+ catalog.machines=allowedMachines;
+ catalog.rawMaterialIds=[...glebaRawIds];
+ catalog.startingMaterialIds=[...glebaStartingItemIds];
+ catalog.recipes.forEach(recipe=>{recipe.enabled=true;});
+ return {recipeCount:catalog.recipes.length,materialCount:reachable.size,machineCount:allowedMachines.length};
+}
+
+// Aquilo : une recette n'est retenue que si elle consomme directement
+// au moins une ressource exclusive à la planète. La disponibilité d'une
+// machine ne suffit pas à rendre une recette pertinente pour Aquilo.
+function filterCatalogForAquilo(){
+ const planet=(catalog.planets||[]).find(p=>p.id==='aquilo');
+ const availability=planet?.details?.recipeAvailability||{};
+ const recipeIds=new Set(availability.recipeIds||[]);
+ const machineIds=new Set(availability.machineIds||[]);
+ const allowedMachines=(catalog.machines||[]).filter(m=>machineIds.has(m.id));
+ const candidates=(catalog.recipes||[]).filter(r=>(recipeIds.has(r.id)||r.id==='pumpjack'||r.id==='fluoroketone-cooling')&&!r.hidden&&(r.ingredients||[]).length&&(r.products||[]).length);
+ // Ressources exclusives à Aquilo. Le pétrole brut est exclu car il existe
+ // aussi ailleurs et ne doit pas faire apparaître les recettes pétrolières.
+ const exclusiveIds=new Set(['ammoniacal-solution','lithium-brine','fluorine','lithium','ice']);
+ // Critère strict demandé : au moins un ingrédient exclusif dans la recette.
+ // Exception volontaire : la recette de fabrication de la centrale cryogénique
+ // doit rester visible sur Aquilo pour pouvoir construire la machine locale.
+ // Même exception pour le chevalet de pompage : ses composants sont importés,
+ // mais la recette de la machine doit être planifiable sur Aquilo.
+ // Ces exceptions n'ouvrent pas d'autres branches de recettes.
+ const selected=candidates.filter(recipe=>
+  (recipe.ingredients||[]).some(i=>exclusiveIds.has(i.materialId)) || recipe.id==='cryogenic-plant' || recipe.id==='pumpjack' || recipe.id==='fluoroketone-cooling'
+ );
+ // Les produits de ces recettes peuvent être fabriqués sur Aquilo ; les autres
+ // ingrédients sont signalés comme importations, sans ouvrir d'autres recettes.
+ const localProducts=new Set(exclusiveIds);
+ for(const recipe of selected){
+  for(const product of (recipe.products||[]))localProducts.add(product.materialId);
+  recipe.enabled=true;
+ }
+ const imported=new Set();
+ for(const recipe of selected){
+  for(const ingredient of (recipe.ingredients||[])){
+   if(!localProducts.has(ingredient.materialId))imported.add(ingredient.materialId);
+  }
+ }
+ catalog.recipes=selected;
+ catalog.machines=allowedMachines;
+ catalog.rawMaterialIds=[...exclusiveIds].filter(id=>!['lithium','fluoroketone-hot','fluoroketone-cold'].includes(id));
+ catalog.importedMaterialIds=[...imported];
+ return {recipeCount:selected.length,materialCount:localProducts.size,machineCount:allowedMachines.length,importCount:imported.size};
+}
+
+function activateMode(mode){
+ currentMode=mode;
+ catalog=JSON.parse(JSON.stringify(fullCatalog));
+ const stats=mode==='Aquilo'?filterCatalogForAquilo():(mode==='Espace'?filterCatalogForSpace():(mode==='Vulcanus'?filterCatalogForVulcanus():(mode==='Fulgora'?filterCatalogForFulgora():(mode==='Gleba'?filterCatalogForGleba():filterCatalogForNauvis()))));
+ // Dans le planner, on ignore le Fluoroketone Hot restitue comme sous-produit
+ // par la science cryogenique afin d'eviter une boucle artificielle Cold -> Hot.
+ const cryoScience=catalog.recipes.find(r=>r.id==='cryogenic-science-pack');
+ if(cryoScience)cryoScience.products=(cryoScience.products||[]).filter(p=>p.materialId!=='fluoroketone-hot');
+ const sulfuricAcid=catalog.materials.find(m=>m.id==='sulfuric-acid');
+ if(sulfuricAcid)sulfuricAcid.raw=false;
+ materialMap=new Map(catalog.materials.map(m=>[m.id,m]));
+ recipesByProduct=new Map();
+ catalog.recipes.forEach(r=>(r.products||[]).forEach(p=>{
+  if(!recipesByProduct.has(p.materialId))recipesByProduct.set(p.materialId,[]);
+  recipesByProduct.get(p.materialId).push(r);
+ }));
+ // Famille des matériaux récupérables depuis le scrap, en suivant
+ // récursivement les recettes de recyclage (scrap -> engrenages -> plaques...).
+ fulgoraScrapRecoveryMaterials=new Set(['scrap']);
+ if(mode==='Fulgora'){
+  let recoveryChanged=true;
+  while(recoveryChanged){
+   recoveryChanged=false;
+   for(const recipe of catalog.recipes){
+    if(!isRecyclingRecipe(recipe))continue;
+    const ingredients=recipe.ingredients||[];
+    if(!ingredients.length||!ingredients.every(i=>fulgoraScrapRecoveryMaterials.has(i.materialId)))continue;
+    for(const product of (recipe.products||[])){
+     if(!fulgoraScrapRecoveryMaterials.has(product.materialId)){
+      fulgoraScrapRecoveryMaterials.add(product.materialId);
+      recoveryChanged=true;
+     }
+    }
+   }
+  }
+ }
+ document.querySelectorAll('.planet').forEach(b=>b.classList.toggle('active',b.dataset.planet===mode));
+ const rawTitle=$('rawSectionTitle');if(rawTitle)rawTitle.textContent=mode==='Aquilo'?'1. Ressources locales':'1. Ressources brutes';
+ const rawNote=$('rawSectionNote');if(rawNote)rawNote.textContent=mode==='Aquilo'?'Débits des ressources réellement disponibles sur Aquilo.':'Ce qu’il faut extraire ou récolter par minute.';
+ populateMachines();renderCategories();loadProductOptions();calculate();setTab('product');
+ document.querySelector('.status').textContent=`● ${mode.toUpperCase()} · ${catalog.recipes.length} RECETTES`;
+ const footer=document.querySelector('footer');
+ if(footer)footer.textContent=`FACTORY PLANNER V96 · ${mode} · ${stats.recipeCount} recettes accessibles · ${stats.machineCount} machines · Toutes les recherches terminées`;
+ $('graphDepth').textContent=`${catalog.recipes.length} recettes disponibles en ${mode}`;
+}
+
+async function init(){
+ $('summary').textContent='Chargement du catalogue complet…';
+ try{
+  const response=await fetch(CATALOG_URL,{cache:'no-store'});
+  if(!response.ok)throw new Error('HTTP '+response.status);
+  fullCatalog=await response.json();
+  activateMode('Nauvis');
+ }catch(e){
+  $('summary').textContent='Impossible de charger le catalogue complet. Vérifie ta connexion Internet et ouvre le fichier avec Chrome. Détail : '+e.message;
+  document.querySelector('.status').textContent='● CATALOGUE NON CHARGÉ';
+ }
+}
+['rate','belt'].forEach(id=>$(id).addEventListener('input',calculate));
+['rate','belt'].forEach(id=>$(id).addEventListener('change',calculate));
+
+$('product').addEventListener('change',()=>{updateRecipeOptions();calculate();});
+$('recipeCards').addEventListener('click',e=>{
+ const card=e.target.closest('[data-recipe]');
+ if(!card)return;
+ e.preventDefault();e.stopPropagation();
+ const productId=$('product').value, recipeId=card.dataset.recipe;
+ const choices=recipesByProduct.get(productId)||[];
+ if(!choices.some(r=>r.id===recipeId&&!r.hidden))return;
+ $('recipeChoice').value=recipeId;
+ materialRecipeChoices[productId]=recipeId;
+ renderRecipeCards(choices.filter(r=>!r.hidden));
+ calculate();
+});
+$('recipeChoice').addEventListener('change',()=>{
+ const id=$('product').value;
+ materialRecipeChoices[id]=$('recipeChoice').value;
+ renderRecipeCards((recipesByProduct.get(id)||[]).filter(r=>!r.hidden));
+ calculate();
+});
+$('changeProductBtn').addEventListener('click',()=>{
+ activeCategory='all';
+ $('productSearch').value='';
+ renderCategories();
+ loadProductOptions('');
+ $('productSearch').scrollIntoView({behavior:'smooth',block:'center'});
+ $('productSearch').focus({preventScroll:true});
+}); 
+$('productSearch').addEventListener('input',e=>loadProductOptions(e.target.value));
+document.querySelectorAll('.main-tab').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
+$('graphExpandAll').addEventListener('click',()=>document.querySelectorAll('#graphCanvas details.graph-expand').forEach(d=>d.open=true));
+$('graphCollapseAll').addEventListener('click',()=>document.querySelectorAll('#graphCanvas details.graph-expand').forEach(d=>d.open=false));
+
+
+document.querySelectorAll('.planet').forEach(b=>b.addEventListener('click',()=>{
+ if(b.dataset.planet!==currentMode)activateMode(b.dataset.planet);
+}));
+const resetRecipeConfigBtn=$('resetRecipeConfigBtn');
+if(resetRecipeConfigBtn)resetRecipeConfigBtn.addEventListener('click',resetRecipeConfiguration);
+init();
+</script></body></html>
